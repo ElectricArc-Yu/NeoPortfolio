@@ -11,7 +11,7 @@
   "engine": "Other",
   "gameType": "Tool",
   "role": [
-    "Solo Creator"
+    "Owner"
   ],
   "techStack": [
     "Tool"
@@ -29,14 +29,14 @@
     "JA": "Windows デスクトップ"
   },
   "durations": {
-    "CN": "约20小时",
-    "EN": "About 20 hours",
-    "JA": "約20時間"
+    "CN": "2025.01（约 20 小时）",
+    "EN": "2025.01 (about 20 hours)",
+    "JA": "2025.01（約20時間）"
   },
   "teamSizes": {
-    "CN": "个人",
-    "EN": "Solo",
-    "JA": "個人"
+    "CN": "个人项目",
+    "EN": "Solo project",
+    "JA": "ソロプロジェクト"
   },
   "startDate": "2025.01",
   "endDate": "2025.01",

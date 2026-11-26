@@ -31,7 +31,7 @@ export function useProjectDetail(id: string | undefined): ProjectDetailView | un
 
     return useMemo(() => {
         const project = findProject(projects, id);
-        if (!project) return undefined;
+        if (!project || project.legacy) return undefined;
 
         return {
             title: l(project.titles),

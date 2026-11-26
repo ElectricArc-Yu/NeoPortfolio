@@ -13,7 +13,7 @@
         "Chinese"
       ],
       "url": "https://www.bilibili.com/video/BV14g4y1F7Lz",
-      "thumbnail": "/assets/images/SLIME.png",
+      "thumbnail": "/assets/projects/slime/SLIME.png",
       "descriptions": {
         "CN": "史莱姆关卡设计与机制演示。",
         "EN": "Slime level design and mechanics showcase."
@@ -34,8 +34,8 @@
       "languages": [
         "Chinese"
       ],
-      "url": "/assets/images/FallOut.mp4",
-      "thumbnail": "/assets/images/FOCover.png",
+      "url": "/assets/projects/nuclear-survival/FallOut.mp4",
+      "thumbnail": "/assets/projects/nuclear-survival/FOCover.png",
       "descriptions": {
         "CN": "展示了后启示录废土生存系统与环境表现。",
         "EN": "Showcasing the post-apocalyptic survival system and environment.",
@@ -57,8 +57,8 @@
       "languages": [
         "Chinese"
       ],
-      "url": "/assets/images/Illegal Assembly.mp4",
-      "thumbnail": "/assets/images/IllagelAssemblyLogo.PNG",
+      "url": "/assets/projects/illegal-assembly/Illegal Assembly.mp4",
+      "thumbnail": "/assets/projects/illegal-assembly/IllagelAssemblyLogo.PNG",
       "descriptions": {
         "CN": "UE5工厂化建设自动化的主要系统演示。",
         "EN": "Primary system showcase of UE5 factory automation.",

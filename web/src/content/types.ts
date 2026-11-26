@@ -34,9 +34,17 @@ export interface Project {
     timelineTitles?: Localized;
     type: ProjectType;
     collection?: ProjectCollection;
+    /** Game Jam entries: how long the jam ran (e.g. "48h", "28d") and its theme. */
+    jam?: { length?: string; theme?: Localized };
+    /** Coursework: the school and course it was made for (shown on the Academic page). */
+    course?: { school: Localized; name?: Localized };
     showPriority: number;
     /** Shown as a card on the home page; other standalone projects are listed below the cards. */
     featured?: boolean;
+    /** Old work kept as a name (and its links) only: no detail page. */
+    legacy?: boolean;
+    /** Left out of the All projects list (e.g. a group card or a project shown inside another). */
+    unlisted?: boolean;
     engine: Engine;
     gameType?: GameType | GameType[];
     role: string[];
@@ -193,6 +201,10 @@ export interface PublicDoc {
     titles: Localized;
     date?: string; // Omitted for unpublished papers
     descriptions: Localized; // Abstract
+    /** One sentence shown on the Academic page above the abstract. */
+    summaries?: Localized;
+    /** Paper keywords, shown under the abstract. */
+    keywords?: string[];
     url?: string; // PDF for internal docs
     externalUrl?: string; // Published page link
 
@@ -279,5 +291,33 @@ export interface ContactSection {
     titles: Localized;
     descriptions: Localized;
     subjects: Localized;
+    bodies: Localized;
+}
+
+/** Work Examples page: translated excerpts of real design documents. */
+export interface WorkExamplesData {
+    intro: Localized;
+    items: {
+        id: string;
+        titles: Localized;
+        /** PDF; omit until the excerpt is ready. */
+        url?: string;
+        /** Id of a document in content/articles: opens in the reading overlay instead of the PDF viewer. */
+        doc?: string;
+        /** A web page (e.g. a tool): opens in a new tab. */
+        link?: string;
+    }[];
+}
+
+/** A long-form document shown on the Docs page and at /docs/<id>. Body text lives in NN-<id>.<LANG>.md. */
+export interface Article {
+    id: string;
+    titles: Localized;
+    summaries?: Localized;
+    /** Short grouping label, e.g. "Design doc", "Analysis". */
+    categories?: Localized;
+    date?: string;
+    /** Shown only in development builds. */
+    draft?: boolean;
     bodies: Localized;
 }

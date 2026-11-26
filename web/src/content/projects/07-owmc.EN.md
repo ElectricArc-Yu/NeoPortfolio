@@ -1,21 +1,17 @@
+## Responsibilities
 
-## Project Context & Goals
+Wrote the design docs for hero abilities, ability feedback, mobile UX, and balance numbers.
 
-**Cross-Platform Adaptation & Mechanics Exploration:**
-Undertook the gameplay adaptation of classic hero-shooter mechanics to the Minecraft mobile environment, evaluating control feasibility and platform technical constraints.
+## Goals and Constraints
 
-## Work Scope & Design Solutions
+- Goal: Keep each hero's abilities recognisable and responsive on mobile.
+- Constraints: Mostly what effects the platform could actually produce.
 
-**Hero Mechanics Adaptation:**
-*   Mapped key mechanics for representative heroes (Genji, Soldier: 76, Hanzo) into Minecraft's physics and event framework
-*   Adjusted hitboxes and cooldown pacing to fit platform characteristics while preserving signature hero gameplay
+## Key Problems Solved
 
-**Mobile Touch UX Optimization:**
-*   Designed mobile-friendly layouts for hero selection, skill activation, and HUD controls
-*   Addressed mobile touch conflicts between camera movement and firing, refining screen-tap shooting controls to enhance touch responsiveness
+- Ability adaptation: Many abilities move the player through the world or resolve damage in ways the Minecraft framework does not support, so they had to be built indirectly from existing features.
+- Touch controls: Adjusted the abilities and their details based on how mobile FPS/TPS games handled touch input at the time.
 
-## Deliverables & Growth
+## Results
 
-**Technical Growth:**
-*   Gained concrete understanding of cross-platform UX differences (mouse/keyboard vs. touch interfaces) in shooter games
-*   Familiarized with the NetEase Minecraft API and modding pipeline, establishing technical foundations for subsequent complex projects
+- 10,000+ copies sold

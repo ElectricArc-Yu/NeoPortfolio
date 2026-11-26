@@ -17,7 +17,7 @@
   "role": [
     "Lead Designer"
   ],
-  "thumbnail": "/assets/images/FOCover.png",
+  "thumbnail": "/assets/projects/nuclear-survival/FOCover.png",
   "shortDescriptions": {
     "CN": "后启示录风基地建设模组。核心大循环为“基地整备 → 基地发展 → 探索 → 资源管理”。累计售出 10 万+ 份。",
     "EN": "A post-apocalyptic base-building mod built on a core loop of base setup → base growth → exploration → resource management. 100K+ copies sold.",
@@ -51,11 +51,11 @@
     "JA": "¥220"
   },
   "images": [
-    "/assets/images/FOCover.png",
-    "/assets/images/Fallout_01.png",
-    "/assets/images/Fallout_02.png"
+    "/assets/projects/nuclear-survival/FOCover.png",
+    "/assets/projects/nuclear-survival/Fallout_01.png",
+    "/assets/projects/nuclear-survival/Fallout_02.png"
   ],
-  "video": "/assets/images/FallOut.mp4",
+  "video": "/assets/projects/nuclear-survival/FallOut.mp4",
   "links": [
     {
       "labels": {

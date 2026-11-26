@@ -6,6 +6,13 @@ import type { ExportContext } from '../types';
 
 const PERSONAL_WEBSITE_URL = 'https://prelude.games';
 
+/** Site name for a profile link, so a label like a username still says where it goes. */
+function siteName(url: string): string {
+    if (/github\.com/i.test(url)) return 'GitHub';
+    if (/linkedin\.com/i.test(url)) return 'LinkedIn';
+    return '';
+}
+
 export function buildHeader({ lang, t }: ExportContext): string {
     const name = getLocalizedValue(resumeData.header.names, lang) ?? '';
     const role = getLocalizedValue(resumeData.header.roles, lang) ?? '';
@@ -15,7 +22,10 @@ export function buildHeader({ lang, t }: ExportContext): string {
         ...resumeData.header.links.map(l => {
             const label = getLocalizedValue(l.labels, lang) ?? '';
             const url = getLocalizedValue(l.urls, lang) ?? '';
-            return url ? `<a href="${url}" target="_blank">${escapeHtml(label)}</a>` : '';
+            if (!url) return '';
+            const site = siteName(url);
+            const prefix = site && !label.toLowerCase().includes(site.toLowerCase()) ? `${site}: ` : '';
+            return `${prefix}<a href="${url}" target="_blank">${escapeHtml(label)}</a>`;
         }),
         `<a href="${PERSONAL_WEBSITE_URL}" target="_blank">${escapeHtml(t('resume.export.personalWebsite'))}</a>`
     ].filter(Boolean).join(' · ');

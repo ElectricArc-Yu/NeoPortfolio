@@ -1,0 +1,10 @@
+{
+  "_comment": "Copy to NN-<id>.json (NN = sort order). The text goes in NN-<id>.CN.md / .EN.md / .JA.md next to it (Markdown with tables). Keys starting with _ are notes; delete them.",
+  "id": "my-document",
+  "titles": { "CN": "文档标题", "EN": "Document Title", "JA": "ドキュメント名" },
+  "summaries": { "CN": "一句话说明", "EN": "One-line summary", "JA": "一行の説明" },
+  "categories": { "CN": "设计文档", "EN": "Design doc", "JA": "設計書" },
+  "date": "2026.11",
+  "draft": false,
+  "_draft": "true = only visible in development (npm run dev), never in the built site"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "detection-rules",
+  "titles": { "CN": "《看破！》游戏说明书", "EN": "Detection! Rulebook", "JA": "『看破！』ルールブック" },
+  "summaries": { "CN": "推理卡牌游戏《看破！》的规则书：组件、初始设置、基本模式与突然死亡模式。", "EN": "The rulebook for Detection!, a deduction card game: components, setup, and the Basic and Sudden Death modes.", "JA": "推理カードゲーム『看破！』のルールブック。コンポーネント、準備、ベーシックモードとサドンデスモード。" },
+  "categories": { "CN": "规则书", "EN": "Rulebook", "JA": "ルールブック" },
+  "date": "2024.12"
+}

@@ -20,6 +20,8 @@ import type {
     PublicDoc,
     ResumeData,
     ServicesData,
+    WorkExamplesData,
+    Article,
 } from './types';
 
 const itemFiles = import.meta.glob<unknown>(['./*/*.json', '!./*/TEMPLATE.json', '!./*/_*.json', '!./pages/*.json'], {
@@ -28,6 +30,7 @@ const itemFiles = import.meta.glob<unknown>(['./*/*.json', '!./*/TEMPLATE.json',
 });
 const pageFiles = import.meta.glob<unknown>('./pages/*.json', { eager: true, import: 'default' });
 const projectMarkdown = import.meta.glob<string>('./projects/*.md', { eager: true, query: '?raw', import: 'default' });
+const articleMarkdown = import.meta.glob<string>('./articles/*.md', { eager: true, query: '?raw', import: 'default' });
 
 /** All items of a collection folder, in file-name order. */
 function collection<T>(folder: string): T[] {
@@ -54,6 +57,23 @@ for (const path of Object.keys(projectMarkdown).sort()) {
     if (match) (descriptionsById[match[1]] ??= {})[match[2]] = normalizeNewlines(projectMarkdown[path]);
 }
 
+/** `{ [id]: { [LANG]: markdown } }` from `<folder>/NN-<id>.<LANG>.md`. */
+function markdownById(files: Record<string, string>): Record<string, Localized> {
+    const byId: Record<string, Localized> = {};
+    for (const path of Object.keys(files).sort()) {
+        const match = /\/\d+-(.+)\.([A-Z]{2})\.md$/.exec(path);
+        if (match) (byId[match[1]] ??= {})[match[2]] = normalizeNewlines(files[path]);
+    }
+    return byId;
+}
+
+const articleBodies = markdownById(articleMarkdown);
+
+/** Documents for the Docs page. Drafts show only in development. */
+export const articles: Article[] = collection<Omit<Article, 'bodies'>>('articles')
+    .filter(a => !a.draft || import.meta.env.DEV)
+    .map(a => ({ ...a, bodies: articleBodies[a.id] ?? {} }));
+
 export const projects: Project[] = collection<Omit<Project, 'descriptions'>>('projects').map(project => ({
     ...project,
     descriptions: descriptionsById[project.id] ?? {},
@@ -67,5 +87,6 @@ export const resumeData = page<ResumeData>('resume');
 export const servicesData = page<ServicesData>('services');
 export const guildData = page<GuildData>('community');
 export const contactData = page<ContactSection[]>('contact');
+export const workExamplesData = page<WorkExamplesData>('work-examples');
 
 export type * from './types';

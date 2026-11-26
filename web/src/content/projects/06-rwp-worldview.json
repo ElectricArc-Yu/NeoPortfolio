@@ -2,47 +2,65 @@
   "id": "rwp-worldview",
   "titles": {
     "CN": "RWP 世界观",
-    "EN": "Real World Project (RWP)",
+    "EN": "RWP World Setting",
     "JA": "RWP 世界観"
   },
   "type": "Commercial",
   "showPriority": 68,
   "engine": "Other",
   "gameType": [
-    "World-building",
-    "IP Framework"
+    "World-building"
   ],
   "role": [
     "Creative Director"
   ],
-  "techStack": [
-    "Narrative Design",
-    "IP Strategy"
-  ],
   "thumbnail": "",
   "shortDescriptions": {
-    "CN": "原创IP世界观底层架构构建，支撑多品类游戏产品线与长期内容扩展。",
-    "EN": "Foundational worldbuilding and lore architecture for an original IP, supporting multi-genre games and long-term content expansion.",
-    "JA": "オリジナルIPの基盤となる世界観フレームワーク構築。複数ジャンルの製品展開と長期的なコンテンツ拡張を支える。"
+    "CN": "具有 AI 自动初步检查管线的世界观设定。",
+    "EN": "A world setting with an AI pipeline for first-pass checks.",
+    "JA": "AIによる一次チェックのパイプラインを備えた世界観設定。"
   },
-  "sales": "IP Foundation",
+  "sales": {
+    "CN": "IP 基础",
+    "EN": "IP foundation",
+    "JA": "IPの基盤"
+  },
   "platforms": {
-    "CN": "IP 基础设施",
-    "EN": "IP Infrastructure",
-    "JA": "IPインフラ"
+    "CN": "不适用",
+    "EN": "N/A",
+    "JA": "該当なし"
   },
   "durations": {
-    "CN": "约1年 (持续完善)",
-    "EN": "About 1 year (implementing)",
-    "JA": "約1年 (継続的に改善中)"
+    "CN": "2024.08 – 2026.09",
+    "EN": "2024.08 – 2026.09",
+    "JA": "2024.08 – 2026.09"
   },
-  "startDate": "2024.06",
-  "endDate": "Present",
+  "startDate": "2024.08",
+  "endDate": "2026.09",
   "teamSizes": {
-    "CN": "4人核心团队",
-    "EN": "4-person Core Team",
-    "JA": "コアチーム4名"
+    "CN": "选择不公开",
+    "EN": "Undisclosed",
+    "JA": "非公開"
   },
   "images": [],
-  "links": []
+  "links": [],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "世界观设计",
+        "EN": "World-building",
+        "JA": "世界観設計"
+      },
+      "percentage": 60
+    },
+    {
+      "labels": {
+        "CN": "修改批注文档",
+        "EN": "Reviewing and annotating documents",
+        "JA": "資料の修正・添削"
+      },
+      "percentage": 40
+    }
+  ],
+  "unlisted": true
 }

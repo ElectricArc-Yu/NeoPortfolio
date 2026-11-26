@@ -19,5 +19,10 @@
   "publisher": "None",
   "impactFactor": "0",
   "preprintUrl": "",
-  "externalUrl": ""
+  "externalUrl": "",
+  "summaries": {
+    "CN": "用 AI 为 2,497 条评价标注维度激活（4 个游戏生态 + 1 个生产力软件），同时检验 TSAB 和 PPFRO：情感极性上表现强，流失 / 留存上较弱。",
+    "EN": "Tests TSAB and PPFRO together on 2,497 reviews (four game ecosystems and one productivity app), with dimension activations annotated by AI: strong on sentiment polarity, weaker on churn and retention.",
+    "JA": "AIで次元の活性を注釈した2,497件のレビュー（ゲーム4エコシステムと生産性ソフト1つ）で、TSABとPPFROを同時に検証。感情極性では高い性能、離脱・継続では比較的弱い。"
+  }
 }

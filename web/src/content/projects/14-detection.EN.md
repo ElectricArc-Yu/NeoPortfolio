@@ -1,20 +1,27 @@
+A party board game you can play without saying a word and without any physical contact. A round takes 10–30 minutes, which makes it a good icebreaker when some of the players are on the quiet side.
 
-## Design Background & Motivation
+## Responsibilities
 
-**Low-Pressure Social Deduction:**
-Explored an alternative social board game experience for players who prefer quiet observation over impromptu verbal sparring: creating deep social engagement and psychological deduction without mandating verbal debate.
+Designed the rules, built the prototype, and ran the playtests and iterations on my own.
 
-## Core Design
+- Special thanks: @蚂蚁花呗催款助手 and @泠晔, who kindly drew three sample cards to show the art style.
 
-**Behavioral Observation & Rule Deduction:**
-*   Core dynamic centers on "Observing Actions → Reverse-Engineering Hidden Rules", where players deduce hidden constraints based on others' situational decisions
-*   **Low Verbal Pressure:** Gameplay avoids mandatory speaking or defensive speeches, allowing introspective players to focus on logical analysis
-*   **Non-Verbal Social Dynamics:** As gameplay unfolds, emergent non-verbal interactions naturally build rapport and psychological tension
+## Goals and Constraints
 
-**Specifications:**
-Supports 3-6 players with modular game modes ranging from quick casual sessions (15 min) to deeper deduction (60 min).
+- Goal: Stay fun while avoiding four things players told me they dislike:
+  1. having to talk a lot;
+  2. possible physical contact with strangers;
+  3. having to cooperate with strangers;
+  4. having to focus hard on the rules.
+- Constraints: The project started when a friend complained about being taken to board game cafés where almost none of the games suited him: he paid to have a bad time and watch his friends enjoy themselves. So there was no budget, and playtesters were strangers I talked into a round.
 
-## Testing & Iteration
+## Key Problems Solved
 
-**Extensive Playtesting:**
-Conducted 300+ hours of physical playtests across varied demographics, iteratively trimming rule complexities to lower onboarding friction while preserving deduction depth.
+- Mechanics vs. socialising: Drew the line for optional socialising, used mechanics to encourage players to talk of their own accord, and kept a way to play and win without talking at all.
+- Difficulty: Assessed the combinations of constraints and how hard each round is to guess, and how well the rules fit different social settings.
+- Consolidation and balance: Turned the "house rules" that grew up late in iteration into separate modes, filtering the changes, making the rules consistent, and balancing difficulty across modes.
+
+## Results
+
+- Core experience achieved: The idea proved workable. The main target players (my socially anxious friends) could take part with little pressure, and strangers were often keen for "one more round".
+- Competition: Entered WODC but was not selected, probably because the rules had become noticeably more complex after many iterations, or because it did not stand out enough against the other entries.

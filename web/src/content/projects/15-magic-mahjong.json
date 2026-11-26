@@ -17,7 +17,7 @@
     "Strategy"
   ],
   "role": [
-    "Solo Creator"
+    "Owner"
   ],
   "techStack": [
     "Unity",
@@ -34,16 +34,16 @@
     "JA": "競技麻雀向けの高パフォーマンス・決定論的同期サーバー／クライアント基盤プロトタイプ。"
   },
   "durations": {
-    "CN": "8个月",
-    "EN": "8 Months",
-    "JA": "8ヶ月"
+    "CN": "2024.02 – 2024.10（约 8 个月）",
+    "EN": "2024.02 – 2024.10 (about 8 months)",
+    "JA": "2024.02 – 2024.10（約8か月）"
   },
   "startDate": "2024.02",
   "endDate": "2024.10",
   "teamSizes": {
-    "CN": "个人",
-    "EN": "Solo",
-    "JA": "個人"
+    "CN": "个人项目",
+    "EN": "Solo project",
+    "JA": "ソロプロジェクト"
   },
   "images": [],
   "links": [

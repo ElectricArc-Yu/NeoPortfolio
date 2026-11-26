@@ -1,0 +1,73 @@
+{
+  "id": "mdd-quick-editor",
+  "titles": {
+    "CN": "MDD Quick Editor",
+    "EN": "MDD Quick Editor",
+    "JA": "MDD Quick Editor"
+  },
+  "type": "Personal",
+  "collection": "tools",
+  "showPriority": 20,
+  "engine": "Other",
+  "gameType": "Tool",
+  "role": [
+    "Owner"
+  ],
+  "techStack": [
+    "Tool"
+  ],
+  "thumbnail": "/assets/projects/mdd-quick-editor/cover.webp",
+  "shortDescriptions": {
+    "CN": "一个纯浏览器端的任务设计文档（Mission Design Document, MDD）快速编辑器。",
+    "EN": "A browser-only quick editor for Mission Design Documents (MDD).",
+    "JA": "ブラウザだけで動くミッションデザインドキュメント（MDD）のクイックエディター。"
+  },
+  "platforms": {
+    "CN": "浏览器",
+    "EN": "Web browser",
+    "JA": "ブラウザ"
+  },
+  "teamSizes": {
+    "CN": "个人项目",
+    "EN": "Solo project",
+    "JA": "ソロプロジェクト"
+  },
+  "startDate": "2026.10",
+  "endDate": "2026.11",
+  "images": [
+    "/assets/projects/mdd-quick-editor/cover.webp"
+  ],
+  "links": [
+    {
+      "labels": {
+        "CN": "在线使用",
+        "EN": "Open editor",
+        "JA": "エディターを開く"
+      },
+      "urls": {
+        "CN": "https://electricarc-yu.github.io/MissionDesignDocumentFastEditor/",
+        "EN": "https://electricarc-yu.github.io/MissionDesignDocumentFastEditor/",
+        "JA": "https://electricarc-yu.github.io/MissionDesignDocumentFastEditor/"
+      },
+      "type": "demo"
+    },
+    {
+      "labels": {
+        "CN": "GitHub",
+        "EN": "GitHub",
+        "JA": "GitHub"
+      },
+      "urls": {
+        "CN": "https://github.com/ElectricArc-Yu/MissionDesignDocumentFastEditor",
+        "EN": "https://github.com/ElectricArc-Yu/MissionDesignDocumentFastEditor",
+        "JA": "https://github.com/ElectricArc-Yu/MissionDesignDocumentFastEditor"
+      },
+      "type": "repo"
+    }
+  ],
+  "durations": {
+    "CN": "2026.10 – 2026.11",
+    "EN": "2026.10 – 2026.11",
+    "JA": "2026.10 – 2026.11"
+  }
+}

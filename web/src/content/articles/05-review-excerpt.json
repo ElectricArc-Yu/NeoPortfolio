@@ -1,0 +1,8 @@
+{
+  "id": "review-excerpt",
+  "titles": { "CN": "审稿节选：区域设计案", "EN": "Review excerpt: a region design draft", "JA": "レビュー抜粋：地域設計案" },
+  "summaries": { "CN": "我对一份新人区域设计初稿的批注节选，原文与批注对照。", "EN": "Excerpts from my review of a junior designer's region design draft, each comment beside the line it refers to.", "JA": "新人の地域設計の初稿に対する私のレビューの抜粋。原文とコメントを並べて表示。" },
+  "categories": { "CN": "审稿", "EN": "Review", "JA": "レビュー" },
+  "date": "2025",
+  "draft": true
+}

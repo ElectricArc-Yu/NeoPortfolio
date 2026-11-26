@@ -1,9 +1,7 @@
 import React from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Link } from 'react-router-dom';
-import { Send } from 'lucide-react';
+import { createPortal } from 'react-dom';
+import { AnimatePresence } from 'framer-motion';
 import PageTransition from '@/shared/ui/PageTransition';
-import { fadeInUp } from '@/shared/lib/variants';
 import { useResumeView } from './model/useResumeView';
 import ResumeErrorBoundary from './ui/ResumeErrorBoundary';
 import ResumeDownloads from './ui/ResumeDownloads';
@@ -45,14 +43,6 @@ const ResumeContent: React.FC = () => {
                 </div>
             </div>
 
-            {view.cta && (
-                <motion.div className={styles.actions} style={{ marginBottom: '4rem' }} variants={fadeInUp} initial="hidden" animate="visible">
-                    <Link className={styles.pdfButton} to={view.cta.link}>
-                        <Send size={18} />
-                        {view.cta.text}
-                    </Link>
-                </motion.div>
-            )}
 
             <ProjectTimelineSection
                 title={t('Project Timeline')}
@@ -61,10 +51,13 @@ const ResumeContent: React.FC = () => {
                 onFilterChange={view.setFilter}
                 filterLabel={t}
                 collectionLabel={t('Collection')}
+                expandLabel={t('Expand')}
+                collapseLabel={t('Collapse')}
                 rows={view.timeline}
             />
 
-            <AnimatePresence>
+            {/* Portal: the page wrapper is transformed, which would pin a fixed overlay to the page top. */}
+            {createPortal(<AnimatePresence>
                 {view.groupModal && (
                     <GroupModal key="group" group={view.groupModal} onClose={view.closeGroup} onSelect={view.selectProject} />
                 )}
@@ -72,7 +65,7 @@ const ResumeContent: React.FC = () => {
                 {view.projectDetail && (
                     <ProjectDetailModal key="detail" project={view.projectDetail} onClose={view.closeProject} onNavigate={view.closeAll} />
                 )}
-            </AnimatePresence>
+            </AnimatePresence>, document.body)}
         </div>
     );
 };

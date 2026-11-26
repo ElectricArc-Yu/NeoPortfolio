@@ -5,6 +5,7 @@
     "EN": "Slime",
     "JA": "怪盗スライム"
   },
+  "legacy": true,
   "type": "Personal",
   "collection": "jam",
   "showPriority": 30,
@@ -17,7 +18,7 @@
     "Unity",
     "C#"
   ],
-  "thumbnail": "/assets/images/SLIME.png",
+  "thumbnail": "/assets/projects/slime/SLIME.png",
   "shortDescriptions": {
     "CN": "3D/2D混合视角的平台跳跃解谜游戏，围绕粘液量与体型变化的资源机制展开。",
     "EN": "3D/2D puzzle platformer featuring dynamic slime-mass resource management and size shifting.",
@@ -31,18 +32,18 @@
   },
   "durations": {
     "CN": "2023.06",
-    "EN": "Jun 2023",
-    "JA": "2023年6月"
+    "EN": "2023.06",
+    "JA": "2023.06"
   },
   "startDate": "2023.06",
   "endDate": "2023.06",
   "teamSizes": {
-    "CN": "小组 (Game Jam)",
-    "EN": "Small Group (Game Jam)",
-    "JA": "少人数チーム (Game Jam)"
+    "CN": "小组（Game Jam）",
+    "EN": "Small team (Game Jam)",
+    "JA": "少人数チーム（Game Jam）"
   },
   "images": [
-    "/assets/images/SLIME.png"
+    "/assets/projects/slime/SLIME.png"
   ],
   "links": [
     {
@@ -57,5 +58,6 @@
       },
       "type": "video"
     }
-  ]
+  ],
+  "video": "/assets/projects/slime/SLIME.mp4"
 }

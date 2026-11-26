@@ -1,0 +1,101 @@
+{
+  "id": "card-please",
+  "titles": {
+    "CN": "Card Please",
+    "EN": "Card Please",
+    "JA": "Card Please"
+  },
+  "type": "Personal",
+  "showPriority": 100,
+  "featured": true,
+  "engine": "Other",
+  "gameType": [
+    "Puzzle"
+  ],
+  "role": [
+    "Owner"
+  ],
+  "thumbnail": "/assets/projects/card-please/cover.png",
+  "shortDescriptions": {
+    "CN": "以丢出卡片刷开大门为核心目标的解谜游戏。",
+    "EN": "A puzzle game about throwing key cards to open doors.",
+    "JA": "カードを投げてドアを開けることが目的のパズルゲーム。"
+  },
+  "platforms": {
+    "CN": "PC（键鼠、手柄）",
+    "EN": "PC (keyboard and mouse, controller)",
+    "JA": "PC（キーボード・マウス、コントローラー）"
+  },
+  "durations": {
+    "CN": "2026.09 – 2027.01（预期）",
+    "EN": "2026.09 – 2027.01 (planned)",
+    "JA": "2026.09 – 2027.01（予定）"
+  },
+  "startDate": "2026.09",
+  "endDate": "2027.01",
+  "teamSizes": {
+    "CN": "个人项目",
+    "EN": "Solo project",
+    "JA": "ソロプロジェクト"
+  },
+  "workHours": 300,
+  "images": [
+    "/assets/projects/card-please/cover.png"
+  ],
+  "links": [
+    {
+      "labels": {
+        "CN": "itch.io",
+        "EN": "itch.io",
+        "JA": "itch.io"
+      },
+      "urls": {
+        "CN": "https://electricarc-yu.itch.io/card-please",
+        "EN": "https://electricarc-yu.itch.io/card-please",
+        "JA": "https://electricarc-yu.itch.io/card-please"
+      },
+      "type": "demo"
+    }
+  ],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "设计及迭代",
+        "EN": "Design and iteration",
+        "JA": "設計と改善"
+      },
+      "percentage": 30
+    },
+    {
+      "labels": {
+        "CN": "试玩",
+        "EN": "Playtesting",
+        "JA": "テストプレイ"
+      },
+      "percentage": 40
+    },
+    {
+      "labels": {
+        "CN": "程序开发",
+        "EN": "Programming",
+        "JA": "プログラミング"
+      },
+      "percentage": 20
+    },
+    {
+      "labels": {
+        "CN": "AI",
+        "EN": "AI",
+        "JA": "AI"
+      },
+      "percentage": 10
+    }
+  ],
+  "course": {
+    "school": {
+      "CN": "提赛德大学",
+      "EN": "Teesside University",
+      "JA": "ティーズサイド大学"
+    }
+  }
+}

@@ -14,7 +14,7 @@
   "role": [
     "Creative Director"
   ],
-  "thumbnail": "/assets/images/FR_SystemDiagram.png",
+  "thumbnail": "/assets/projects/project-fr/FR_SystemDiagram.png",
   "shortDescriptions": {
     "CN": "使用不同类型的乐器作为主要武器并且与僚机相互增益、共同战斗的 RPG。",
     "EN": "An RPG where you fight with weapons modelled on different musical instruments, buffing and battling alongside a companion.",
@@ -38,7 +38,7 @@
     "JA": "非公開"
   },
   "images": [
-    "/assets/images/FR_SystemDiagram.png"
+    "/assets/projects/project-fr/FR_SystemDiagram.png"
   ],
   "links": [
     {

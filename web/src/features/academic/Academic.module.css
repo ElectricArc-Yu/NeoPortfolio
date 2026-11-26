@@ -1,0 +1,392 @@
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    max-width: 960px;
+}
+
+/* ---------- Head: title + interests, CV button on the right ---------- */
+
+.head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+}
+
+.headActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    flex-shrink: 0;
+    margin-top: 0.5rem;
+}
+
+@media (min-width: 721px) {
+    .head {
+        flex-wrap: nowrap;
+    }
+}
+
+.headMain {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-width: 0;
+}
+
+.download {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 40px;
+    padding: 0.45rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+    color: var(--ink);
+    font-family: var(--font-serif);
+    font-size: 0.92rem;
+}
+
+.download:hover {
+    color: var(--sky-deep);
+    box-shadow: var(--shadow-lift);
+}
+
+/* Inverted: the one action that reaches me directly. */
+.contact {
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--surface);
+}
+
+.contact:hover {
+    color: var(--surface);
+    background: var(--sky-deep);
+    border-color: var(--sky-deep);
+}
+
+/* ---------- Papers ---------- */
+
+.papers {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    list-style: none;
+}
+
+.paper {
+    padding: 1.4rem 1.6rem;
+    border-radius: var(--border-radius-md);
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+}
+
+.paperHead {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+}
+
+.shortName {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.4rem;
+    color: var(--coral);
+}
+
+.status {
+    font-size: 0.8rem;
+    color: var(--ink-3);
+}
+
+.statusLive {
+    color: var(--sky-deep);
+    font-weight: 600;
+}
+
+.paperTitle {
+    margin-top: 0.2rem;
+    font-size: 1.15rem;
+    line-height: 1.45;
+}
+
+.summary {
+    margin-top: 0.6rem;
+    color: var(--ink-2);
+    line-height: 1.8;
+}
+
+.abstract {
+    margin-top: 0.9rem;
+    border-top: 1px solid var(--line);
+    padding-top: 0.6rem;
+}
+
+.abstract summary {
+    cursor: pointer;
+    width: fit-content;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--sky);
+}
+
+.abstract p {
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: var(--ink-2);
+    user-select: text;
+}
+
+/* ---------- Research interests ---------- */
+
+.interests {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 1rem;
+}
+
+.interestsLabel {
+    font-size: 0.92rem;
+    color: var(--ink-3);
+}
+
+.tagRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.interestTag {
+    padding: 0.35rem 0.95rem;
+    font-size: 0.95rem;
+}
+
+/* ---------- Papers extras ---------- */
+
+.keywords {
+    font-size: 0.85rem;
+}
+
+.preprint {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin-top: 0.6rem;
+    font-size: 0.85rem;
+    color: var(--sky-deep);
+}
+
+/* ---------- Rows (documents, links, coursework, education) ---------- */
+
+.rows {
+    list-style: none;
+    border-top: 1px solid var(--line);
+}
+
+.rows > li {
+    border-bottom: 1px solid var(--line);
+}
+
+.row,
+.linkRow,
+.eduRow {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 0.25rem 1.25rem;
+    width: 100%;
+    padding: 0.8rem 0.6rem;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    text-align: left;
+    color: inherit;
+    transition: background-color 0.15s ease;
+}
+
+.row {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    cursor: pointer;
+}
+
+a.row {
+    grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.row:hover,
+.linkRow:hover,
+.eduRow:hover {
+    background: var(--wash-sky);
+}
+
+.rowIcon {
+    align-self: center;
+    color: var(--ink-3);
+}
+
+.rowTitle {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.rowBody {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    min-width: 0;
+}
+
+.rowSummary {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--ink-2);
+}
+
+.draftTag {
+    align-self: center;
+    padding: 0.1rem 0.5rem;
+    border: 1px dashed var(--ink-3);
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--ink-3);
+    white-space: nowrap;
+}
+
+.rowMeta {
+    font-size: 0.85rem;
+    color: var(--ink-3);
+    white-space: nowrap;
+}
+
+.rowLinks {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    font-size: 0.85rem;
+}
+
+.rowLinks a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    color: var(--sky-deep);
+}
+
+.eduRow {
+    grid-template-columns: 9.5rem minmax(0, 1fr) auto;
+}
+
+.eduDegree {
+    color: var(--ink-2);
+    font-size: 0.92rem;
+}
+
+@media (max-width: 720px) {
+    .eduRow,
+    .row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .rowIcon {
+        display: none;
+    }
+
+    .rowMeta {
+        white-space: normal;
+    }
+}
+
+/* ---------- GDL100 episode list ---------- */
+
+.episodesModal {
+    width: min(760px, calc(100vw - 2rem));
+    height: auto;
+    max-height: 88vh;
+}
+
+.episodeLinks {
+    display: inline-flex;
+    gap: 0.75rem;
+    margin-left: auto;
+    margin-right: 0.75rem;
+    font-size: 0.85rem;
+}
+
+.episodeLinks a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    color: var(--sky-deep);
+}
+
+.episodesBody {
+    padding: 0.25rem 1.5rem 1.5rem;
+    overflow-y: auto;
+    max-height: calc(88vh - 5rem);
+}
+
+.episodesIntro {
+    margin-bottom: 0.9rem;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: var(--ink-2);
+}
+
+.episodes {
+    list-style: none;
+    border-top: 1px solid var(--line);
+}
+
+.episode {
+    display: grid;
+    grid-template-columns: 2.2rem minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 0.75rem;
+    padding: 0.6rem 0.4rem;
+    border-bottom: 1px solid var(--line);
+    transition: background-color 0.15s ease;
+}
+
+.episode:hover {
+    background: var(--wash-sky);
+}
+
+.episodeNo {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--coral);
+}
+
+.episodeTitle {
+    color: var(--ink);
+    font-size: 0.92rem;
+}
+
+.headMain > .tagRow {
+    margin-top: 0.4rem;
+}
+
+.headMain header > div {
+    margin-bottom: 0;
+}
+
+.headMain > .tagRow {
+    margin-top: 0.9rem;
+}

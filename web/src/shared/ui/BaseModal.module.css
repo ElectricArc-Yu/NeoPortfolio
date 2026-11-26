@@ -152,3 +152,25 @@
         height: 40px;
     }
 }
+/* House style (overrides the rules above). */
+.backdrop {
+    background: rgba(var(--ink-rgb), 0.35);
+}
+
+.modal {
+    background: var(--surface);
+    border: 0;
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-lift);
+    color: var(--ink);
+}
+
+.header {
+    background: transparent;
+    border-bottom: 1px solid var(--line);
+}
+
+.title {
+    font-family: var(--font-serif);
+    color: var(--ink);
+}

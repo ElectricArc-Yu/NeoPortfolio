@@ -26,3 +26,16 @@
     color: var(--sky-deep);
     box-shadow: var(--shadow-lift);
 }
+
+/* Inverted: the one action that reaches me directly. */
+.contact {
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--surface);
+}
+
+.contact:hover {
+    color: var(--surface);
+    background: var(--sky-deep);
+    border-color: var(--sky-deep);
+}

@@ -1,0 +1,7 @@
+{
+  "id": "card-please-script",
+  "titles": { "CN": "Card Please 游戏脚本（工作示例）", "EN": "Card Please Game Script (work sample)", "JA": "Card Please ゲームスクリプト（作業サンプル）" },
+  "summaries": { "CN": "Card Please 的剧情脚本，节选到第 3 关结束。", "EN": "The story script of Card Please, excerpted to the end of Level 03.", "JA": "Card Please のシナリオ脚本。第3ステージの終わりまでの抜粋。" },
+  "categories": { "CN": "剧情脚本", "EN": "Story script", "JA": "シナリオ脚本" },
+  "date": "2026.11"
+}

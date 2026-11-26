@@ -8,7 +8,10 @@
   "type": "Personal",
   "showPriority": 85,
   "engine": "Unreal",
-  "gameType": "Simulation",
+  "gameType": [
+    "Simulation",
+    "Automation"
+  ],
   "role": [
     "Lead Designer",
     "Lead Programmer"
@@ -18,42 +21,42 @@
     "C++",
     "Blueprint"
   ],
-  "thumbnail": "/assets/images/IllagelAssemblyLogo.PNG",
+  "thumbnail": "/assets/projects/illegal-assembly/IllagelAssemblyLogo.PNG",
   "shortDescriptions": {
-    "CN": "俯视角3D工厂建设与自动化模拟游戏，验证核心生产循环与模块化系统架构。",
-    "EN": "Top-down 3D factory automation simulation validating core production loops and modular system architecture.",
-    "JA": "トップダウン視点の3D工場建設・自動化シミュレーション。コア生産ループとモジュール設計を検証。"
+    "CN": "俯视角 3D 工厂自动化、空间管理游戏。",
+    "EN": "A top-down 3D factory automation and space management game.",
+    "JA": "見下ろし視点の3D工場自動化・空間管理ゲーム。"
   },
-  "workHours": 462,
+  "workHours": 450,
   "platforms": {
-    "CN": "PC",
-    "EN": "PC",
-    "JA": "PC"
+    "CN": "PC（Unreal Engine 5）",
+    "EN": "PC (Unreal Engine 5)",
+    "JA": "PC（Unreal Engine 5）"
   },
   "durations": {
-    "CN": "2024.06 - 2024.08",
-    "EN": "Jun 2024 - Aug 2024",
-    "JA": "2024年6月 - 2024年8月"
+    "CN": "2024.06 – 2024.08",
+    "EN": "2024.06 – 2024.08",
+    "JA": "2024.06 – 2024.08"
   },
   "startDate": "2024.06",
   "endDate": "2024.08",
   "teamSizes": {
-    "CN": "8人",
-    "EN": "8 People",
+    "CN": "8 人",
+    "EN": "8 people",
     "JA": "8人"
   },
   "images": [
-    "/assets/images/IllagelAssemblyLogo.PNG",
-    "/assets/images/IA_06.png",
-    "/assets/images/IA_01.png",
-    "/assets/images/IA_02.png",
-    "/assets/images/IA_03.png",
-    "/assets/images/IA_04.png",
-    "/assets/images/IA_05.png",
-    "/assets/images/IA_07.png",
-    "/assets/images/IA_08.png"
+    "/assets/projects/illegal-assembly/IllagelAssemblyLogo.PNG",
+    "/assets/projects/illegal-assembly/IA_06.png",
+    "/assets/projects/illegal-assembly/IA_01.png",
+    "/assets/projects/illegal-assembly/IA_02.png",
+    "/assets/projects/illegal-assembly/IA_03.png",
+    "/assets/projects/illegal-assembly/IA_04.png",
+    "/assets/projects/illegal-assembly/IA_05.png",
+    "/assets/projects/illegal-assembly/IA_07.png",
+    "/assets/projects/illegal-assembly/IA_08.png"
   ],
-  "video": "/assets/images/Illegal Assembly.mp4",
+  "video": "/assets/projects/illegal-assembly/Illegal Assembly.mp4",
   "links": [
     {
       "labels": {
@@ -66,25 +69,87 @@
         "EN": "https://github.com/ElectricArc-Yu/GD10Final/releases"
       },
       "type": "demo"
+    },
+    {
+      "labels": {
+        "CN": "演示视频",
+        "EN": "Demo video",
+        "JA": "デモ動画"
+      },
+      "urls": {
+        "CN": "/assets/projects/illegal-assembly/Illegal Assembly.mp4",
+        "EN": "/assets/projects/illegal-assembly/Illegal Assembly.mp4",
+        "JA": "/assets/projects/illegal-assembly/Illegal Assembly.mp4"
+      },
+      "type": "video"
     }
   ],
   "workDistribution": [
     {
       "labels": {
-        "CN": "Design",
-        "EN": "Design",
-        "JA": "デザイン"
+        "CN": "系统及玩法设计",
+        "EN": "System and gameplay",
+        "JA": "システム・ゲームプレイ設計"
       },
-      "percentage": 50
+      "percentage": 35
     },
     {
       "labels": {
-        "CN": "Programming",
-        "EN": "Programming",
-        "JA": "プログラミング"
+        "CN": "式样书书写",
+        "EN": "Writing specifications",
+        "JA": "仕様書の作成"
       },
-      "percentage": 50
+      "percentage": 15
+    },
+    {
+      "labels": {
+        "CN": "玩法实现",
+        "EN": "Implementation",
+        "JA": "ゲームプレイ実装"
+      },
+      "percentage": 40
+    },
+    {
+      "labels": {
+        "CN": "Debugging",
+        "EN": "Debugging",
+        "JA": "デバッグ"
+      },
+      "percentage": 10
     }
   ],
-  "featured": true
+  "featured": true,
+  "team": [
+    {
+      "count": 4,
+      "labels": {
+        "CN": "美术",
+        "EN": "Artists",
+        "JA": "アーティスト"
+      }
+    },
+    {
+      "count": 3,
+      "labels": {
+        "CN": "策划",
+        "EN": "Designers",
+        "JA": "プランナー"
+      }
+    },
+    {
+      "count": 2,
+      "labels": {
+        "CN": "程序",
+        "EN": "Programmers",
+        "JA": "プログラマー"
+      }
+    }
+  ],
+  "course": {
+    "school": {
+      "CN": "上海温哥华电影学院",
+      "EN": "Shanghai Vancouver Film School",
+      "JA": "上海バンクーバー映画学院"
+    }
+  }
 }

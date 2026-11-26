@@ -1,5 +1,9 @@
 {
     "projects.notAvailable": "N/A",
     "projects.unknown": "Unknown",
-    "home.allProjects": "All projects"
+    "home.allProjects": "All projects",
+    "collection.name": "Name",
+    "collection.summary": "Summary",
+    "collection.time": "Time",
+    "collection.theme": "Theme"
 }

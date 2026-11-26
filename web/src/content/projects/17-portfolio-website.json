@@ -6,12 +6,11 @@
     "JA": "ポートフォリオサイト"
   },
   "type": "Personal",
-  "collection": "tools",
   "showPriority": 60,
   "engine": "Other",
   "gameType": "Web Site",
   "role": [
-    "Full Stack Developer"
+    "Owner"
   ],
   "techStack": [
     "React",
@@ -19,7 +18,7 @@
     "Vite",
     "CSS"
   ],
-  "thumbnail": "",
+  "thumbnail": "/assets/projects/portfolio-website/cover.webp",
   "shortDescriptions": {
     "CN": "基于React 18与TypeScript构建的响应式现代化作品集，支持多语言与结构化项目检索。",
     "EN": "Modern responsive portfolio built with React 18 and TypeScript, featuring multi-language support and structured project filtering.",
@@ -33,17 +32,19 @@
   },
   "durations": {
     "CN": "2026.01",
-    "EN": "Jan 2026",
-    "JA": "2026年1月"
+    "EN": "2026.01",
+    "JA": "2026.01"
   },
   "startDate": "2026.01",
   "endDate": "2026.01",
   "teamSizes": {
-    "CN": "个人",
-    "EN": "Solo",
-    "JA": "個人"
+    "CN": "个人项目",
+    "EN": "Solo project",
+    "JA": "ソロプロジェクト"
   },
-  "images": [],
+  "images": [
+    "/assets/projects/portfolio-website/cover.webp"
+  ],
   "links": [
     {
       "labels": {

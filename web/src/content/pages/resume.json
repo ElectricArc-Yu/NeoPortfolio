@@ -14,9 +14,9 @@
     "links": [
       {
         "labels": {
-          "CN": "GitHub",
-          "EN": "GitHub",
-          "JA": "GitHub"
+          "CN": "ElectricArc-Yu",
+          "EN": "ElectricArc-Yu",
+          "JA": "ElectricArc-Yu"
         },
         "urls": {
           "CN": "https://github.com/ElectricArc-Yu",
@@ -25,9 +25,9 @@
       },
       {
         "labels": {
-          "CN": "LinkedIn",
-          "EN": "LinkedIn",
-          "JA": "LinkedIn"
+          "CN": "于陈浩然",
+          "EN": "Chenhaoran Yu",
+          "JA": "ユー・チンコウゼン"
         },
         "urls": {
           "CN": "https://linkedin.com/in/yuchenhaoran",
@@ -145,7 +145,7 @@
         "EN": [
           "Scope: Remote freelance creative, UI/UX, C# and front-end work for small studios and companies, mainly Chengdu Eagle Jump Technology Co., Ltd.",
           "Systems Built: Management systems, a CRM, a cultural-relic storage system, an online tool for reading and annotating historical maps, and a government intranet system.",
-          "Project Management: Project-managed localisation and porting projects, and contributed early design to several small game projects.",
+          "Project Management: Involved localisation and porting projects, and contributed early design to several small game projects.",
           "Process: Worked under processes ranging from rapid iteration to heavy review and audit."
         ],
         "JA": [
@@ -307,13 +307,5 @@
         }
       ]
     }
-  ],
-  "cta": {
-    "texts": {
-      "CN": "正在寻找玩法 / 系统策划岗位。可远程，英国雇主优先；在读期间每周最多 20 小时。",
-      "EN": "Looking for gameplay or systems design roles. Remote, ideally with a UK-based employer; up to 20 hours a week while studying.",
-      "JA": "ゲームプレイ／システムデザインのポジションを探しています。リモート可、英国の雇用主を優先。在学中は週20時間まで勤務可能です。"
-    },
-    "link": "mailto:yuchenhaoran@prelude.games"
-  }
+  ]
 }

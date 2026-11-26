@@ -1,0 +1,8 @@
+{
+  "id": "format-sample",
+  "titles": { "CN": "文档格式示例", "EN": "Document format sample", "JA": "ドキュメント書式サンプル" },
+  "summaries": { "CN": "开发用示例：展示标题、列表、表格、引用和代码的排版。", "EN": "Development sample showing headings, lists, tables, quotes and code.", "JA": "開発用サンプル：見出し、リスト、表、引用、コードの組版。" },
+  "categories": { "CN": "示例", "EN": "Sample", "JA": "サンプル" },
+  "date": "2026.11",
+  "draft": true
+}

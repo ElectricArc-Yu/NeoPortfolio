@@ -17,9 +17,11 @@ interface ProjectCardProps {
     hue?: Hue;
     /** Wide layout: image beside the text. */
     featured?: boolean;
+    /** Small tile for the home grid: two-line summary, role and first type only. */
+    compact?: boolean;
 }
 
-const ProjectCard: React.FC<ProjectCardProps> = ({ project, hue = 1, featured = false }) => {
+const ProjectCard: React.FC<ProjectCardProps> = ({ project, hue = 1, featured = false, compact = false }) => {
     const { l, t } = useLocalized();
     const title = l(project.titles);
     const metric = cardMetric(project, l);
@@ -34,7 +36,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, hue = 1, featured = 
             className={styles.wrapper}
             style={{ '--card-hue': `var(--hue-${hue})`, '--tag-hue': `var(--hue-${hue})` } as React.CSSProperties}
         >
-            <NavLink to={`/project/${project.id}`} className={`${styles.card} ${featured ? styles.featured : ''}`}>
+            <NavLink to={`/project/${project.id}`} className={`${styles.card} ${featured ? styles.featured : ''} ${compact ? styles.compact : ''}`}>
                 <div className={styles.media}>
                     {project.thumbnail ? (
                         <div className={styles.image} style={{ backgroundImage: `url(${getAssetPath(project.thumbnail)})` }} />
@@ -61,10 +63,10 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, hue = 1, featured = 
                     <span className={styles.rule} aria-hidden="true" />
                     <p className={styles.description}>{l(project.shortDescriptions)}</p>
                     <div className={styles.tags}>
-                        {project.role.slice(0, 2).map(role => (
+                        {project.role.slice(0, compact ? 1 : 2).map(role => (
                             <Tag key={role} tone="accent">{t(role)}</Tag>
                         ))}
-                        {toGameTypes(project.gameType).map(type => (
+                        {toGameTypes(project.gameType).slice(0, compact ? 1 : undefined).map(type => (
                             <Tag key={type}>{t(type)}</Tag>
                         ))}
                     </div>

@@ -1,0 +1,8 @@
+{
+  "id": "highball-saturday",
+  "titles": { "CN": "Highball Saturday 活动规则", "EN": "Highball Saturday: event rules", "JA": "Highball Saturday イベントルール" },
+  "summaries": { "CN": "每周六的 5 小时三人协作挑战，已举办 4 期、30+ 人次参与。", "EN": "A weekly five-hour, three-person team challenge; four sessions so far, 30+ participations.", "JA": "毎週土曜日に行う5時間・3人チームの協働チャレンジ。これまで4回開催、延べ30人以上が参加。" },
+  "categories": { "CN": "活动策划", "EN": "Event design", "JA": "イベント企画" },
+  "date": "2026",
+  "draft": true
+}

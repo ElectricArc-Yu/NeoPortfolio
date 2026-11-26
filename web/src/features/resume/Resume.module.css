@@ -592,6 +592,37 @@
     display: none;
 }
 
+.timelineToggle {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.9rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    cursor: pointer;
+}
+
+.timelineToggleHint {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    color: var(--sky-deep);
+}
+
+.timelineToggleHint svg {
+    transition: transform 0.2s ease;
+}
+
+.timelineToggleHint .chevronOpen {
+    transform: rotate(180deg);
+}
+
 .filterGroup {
     display: flex;
     gap: 0.5rem;
@@ -1180,4 +1211,257 @@
     :global(footer) {
         display: none;
     }
+}
+/* ===================== House style (overrides the rules above) ===================== */
+
+.container {
+    max-width: none;
+    padding: 0;
+}
+
+.name {
+    font-family: var(--font-serif);
+    font-size: clamp(2.4rem, 5vw, 3.2rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    color: var(--ink);
+}
+
+.subtitle {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: var(--coral);
+}
+
+.about {
+    border: 0;
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+    color: var(--ink-2);
+    font-size: 1rem;
+}
+
+.contactItem {
+    color: var(--ink-2);
+}
+
+.contactItem a:hover {
+    color: var(--sky-deep);
+}
+
+.sectionTitle {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    letter-spacing: 0.04em;
+    gap: 0.6rem;
+}
+
+.sectionTitle::before {
+    content: '';
+    width: 14px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--coral);
+}
+
+.sectionTitle::after {
+    background: var(--line);
+}
+
+.timeline::before {
+    background: var(--line-strong);
+}
+
+.timelineDot {
+    background: var(--surface);
+    border-width: 2px;
+    border-color: var(--sky);
+}
+
+.jobRole {
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+}
+
+.period,
+.companySize {
+    color: var(--ink-3);
+    letter-spacing: 0;
+}
+
+.details li {
+    color: var(--ink-2);
+    font-size: 0.97rem;
+}
+
+.details li::before {
+    content: '';
+    flex-shrink: 0;
+    width: 10px;
+    height: 2px;
+    margin-top: 0.75em;
+    border-radius: 2px;
+    background: var(--coral);
+}
+
+.detailBadge,
+.detailBadge:hover {
+    padding: 0.05rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.pdfButton {
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-card);
+    color: var(--ink);
+    font-family: var(--font-serif);
+    font-weight: 500;
+}
+
+.pdfButton:hover {
+    background: var(--surface);
+    color: var(--sky-deep);
+    box-shadow: var(--shadow-lift);
+}
+
+.filterButton {
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink-2);
+}
+
+.activeFilter,
+.activeFilter:hover {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--surface);
+}
+
+.projectRow {
+    background: var(--surface);
+    border: 0;
+    box-shadow: var(--shadow-card);
+}
+
+.projectDate {
+    color: var(--ink-3);
+}
+
+.projectTitleTimeline {
+    font-family: var(--font-serif);
+    color: var(--ink);
+}
+
+.projectTypeTimeline,
+.collectionBadge,
+.roleTagTimeline,
+.roleTagProgrammer,
+.roleTagDesigner,
+.roleTagCreator {
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink-2);
+    font-weight: 500;
+}
+
+.roleTagDesigner,
+.roleTagProgrammer,
+.roleTagCreator {
+    border-color: rgba(var(--sky-rgb), 0.5);
+    color: var(--sky-deep);
+}
+
+/* Modals: light surface, soft shadow, no glow. */
+.modalOverlay {
+    background: rgba(var(--ink-rgb), 0.35);
+    backdrop-filter: blur(6px);
+}
+
+.modalContent,
+.detailModal {
+    background: var(--surface);
+    border: 0;
+    box-shadow: var(--shadow-lift);
+}
+
+.modalHeader {
+    background: transparent;
+    border-bottom: 1px solid var(--line);
+}
+
+.modalHeader h3 {
+    font-family: var(--font-serif);
+    color: var(--ink);
+}
+
+.modalProjectCard {
+    background: var(--surface);
+    border: 0;
+    box-shadow: var(--shadow-card);
+}
+
+.modalProjectCard:hover {
+    background: var(--surface);
+    box-shadow: var(--shadow-lift);
+}
+
+.modalProjectInfo h4 {
+    font-family: var(--font-serif);
+    color: var(--ink);
+}
+
+.modalProjectInfo p {
+    color: var(--ink-2);
+}
+
+/* Project timeline: plain rows split by hairlines; the row under the pointer is highlighted. */
+.projectRow {
+    background: transparent;
+    box-shadow: none;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    margin: 0;
+    transition: background-color 0.15s ease;
+}
+
+.projectRow:hover {
+    background: var(--wash-sky);
+    border-color: var(--line);
+    transform: none;
+    box-shadow: none;
+}
+
+.projectTimeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    border-top: 1px solid var(--line);
+}
+
+.rowMarker {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 18px;
+    margin-right: -0.9rem;
+    color: var(--sky);
+}
+
+.groupRow {
+    cursor: pointer;
 }

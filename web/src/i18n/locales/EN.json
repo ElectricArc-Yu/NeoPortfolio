@@ -180,5 +180,16 @@
   "High Contrast": "High contrast",
   "Download Resume": "Download resume",
   "Download Academic": "Academic CV",
-  "Download Professional": "Professional resume"
+  "Download Professional": "Professional resume",
+  "Academic": "Academic",
+  "page.academic.title": "Research",
+  "page.academic.subtitle": "Research on why players enter, stay in and leave a game system, studied from the system side.",
+  "Under review": "Under review",
+  "Manuscript in preparation": "Manuscript in preparation",
+  "Work Examples": "Work Examples",
+  "page.workExamples.title": "Work Examples",
+  "Docs": "Docs",
+  "page.docs.title": "Documents",
+  "page.docs.subtitle": "Cleaned-up design writing and documents. Read them in place, or open one as its own page.",
+  "Owner": "Owner"
 }

@@ -3,56 +3,47 @@
   "mainProjectId": "netease-minecraft-mod",
   "titles": {
     "CN": "先锋对决",
-    "EN": "Overwatch in Minecraft",
-    "JA": "オーバーウォッチ in Minecraft"
+    "EN": "Vanguard Clash",
+    "JA": "ヴァンガード・クラッシュ"
   },
   "type": "Commercial",
   "showPriority": 67,
   "engine": "Python",
   "gameType": [
-    "FPS",
     "Hero Shooter"
   ],
   "role": [
     "Designer"
   ],
-  "techStack": [
-    "UX Design"
-  ],
-  "thumbnail": "/assets/images/OWMCCover.png",
+  "thumbnail": "/assets/projects/owmc/OWMCCover.png",
   "shortDescriptions": {
-    "CN": "经典英雄射击机制在MC框架下的玩法移植，聚焦移动端触控UX适配与操作调优。",
-    "EN": "Hero shooter mechanics adaptation in Minecraft, focusing on mobile touch UX and controls tuning.",
-    "JA": "ヒーローシューターのメカニクスをMinecraft向けに移植。モバイル端末のタッチUX適合と操作性調整を担当。"
+    "CN": "英雄射击 5v5 对抗模组。",
+    "EN": "A 5v5 hero shooter mod.",
+    "JA": "5対5のヒーローシューターMOD。"
   },
   "sales": "10K+",
   "platforms": {
-    "CN": "我的世界 (中国版)",
+    "CN": "网易我的世界",
     "EN": "Minecraft (NetEase)",
-    "JA": "Minecraft (NetEase中国版)"
+    "JA": "Minecraft（NetEase版）"
   },
   "durations": {
-    "CN": "约3周",
-    "EN": "About 3 Weeks",
-    "JA": "約3週間"
-  },
-  "teamSizes": {
-    "CN": "4 人",
-    "EN": "4 people",
-    "JA": "4人"
+    "CN": "2023.02 – 2023.03",
+    "EN": "2023.02 – 2023.03",
+    "JA": "2023.02 – 2023.03"
   },
   "prices": {
-    "CN": "10 RMB",
-    "EN": "1.99 USD",
-    "JA": "￥220"
+    "CN": "¥10",
+    "EN": "CN¥10",
+    "JA": "10人民元"
   },
   "startDate": "2023.02",
-  "endDate": "2023.02",
+  "endDate": "2023.03",
   "images": [
-    "/assets/images/OWMCCover.png",
-    "/assets/images/Overwatch.png"
+    "/assets/projects/owmc/OWMCCover.png",
+    "/assets/projects/owmc/Overwatch.png"
   ],
-  "video": "/assets/images/OWMC.mp4",
+  "video": "/assets/projects/owmc/OWMC.mp4",
   "links": [
     {
       "labels": {
@@ -65,6 +56,58 @@
         "EN": "https://resource-minecraft.h5.163.com/#/detail?id=4662108906629006831"
       },
       "type": "Release Page"
+    }
+  ],
+  "team": [
+    {
+      "count": 1,
+      "labels": {
+        "CN": "策划",
+        "EN": "Designer",
+        "JA": "プランナー"
+      }
+    },
+    {
+      "count": 1,
+      "labels": {
+        "CN": "主美术",
+        "EN": "Lead Artist",
+        "JA": "リードアーティスト"
+      }
+    },
+    {
+      "count": 1,
+      "labels": {
+        "CN": "主程序",
+        "EN": "Lead Programmer",
+        "JA": "リードプログラマー"
+      }
+    },
+    {
+      "count": 1,
+      "labels": {
+        "CN": "项目管理",
+        "EN": "Project Manager",
+        "JA": "プロジェクトマネージャー"
+      }
+    }
+  ],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "撰写策划案",
+        "EN": "Writing design docs",
+        "JA": "企画書の作成"
+      },
+      "percentage": 90
+    },
+    {
+      "labels": {
+        "CN": "其他业务",
+        "EN": "Other work",
+        "JA": "その他業務"
+      },
+      "percentage": 10
     }
   ]
 }

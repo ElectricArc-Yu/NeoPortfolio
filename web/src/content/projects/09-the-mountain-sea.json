@@ -5,6 +5,7 @@
     "EN": "The Mountain Sea",
     "JA": "山海 (The Mountain Sea)"
   },
+  "legacy": true,
   "type": "Personal",
   "showPriority": 66,
   "engine": "Unity",
@@ -17,7 +18,7 @@
     "Unity",
     "C#"
   ],
-  "thumbnail": "/assets/images/MountainSea.png",
+  "thumbnail": "/assets/projects/the-mountain-sea/MountainSea.png",
   "shortDescriptions": {
     "CN": "2D动作平台游戏，核心为近战引爆与远程叠层的双形态切换机制。",
     "EN": "2D action platformer featuring dynamic switching between ranged stacking and melee detonation.",
@@ -30,21 +31,21 @@
     "JA": "PC"
   },
   "durations": {
-    "CN": "2023.10 - 2023.12",
-    "EN": "Oct 2023 - Dec 2023",
-    "JA": "2023年10月 - 2023年12月"
+    "CN": "2023.10 – 2023.12",
+    "EN": "2023.10 – 2023.12",
+    "JA": "2023.10 – 2023.12"
   },
   "startDate": "2023.10",
   "endDate": "2023.12",
   "teamSizes": {
-    "CN": "4人",
-    "EN": "4-person",
+    "CN": "4 人",
+    "EN": "4 people",
     "JA": "4人"
   },
   "images": [
-    "/assets/images/MountainSea.png",
-    "/assets/images/Shanhai_01.png",
-    "/assets/images/Shanhai_02.png"
+    "/assets/projects/the-mountain-sea/MountainSea.png",
+    "/assets/projects/the-mountain-sea/Shanhai_01.png",
+    "/assets/projects/the-mountain-sea/Shanhai_02.png"
   ],
   "gddPdfUrl": "/assets/docs/TheMountainSeaGDD.pdf",
   "links": [
@@ -90,5 +91,12 @@
       },
       "percentage": 50
     }
-  ]
+  ],
+  "course": {
+    "school": {
+      "CN": "上海温哥华电影学院",
+      "EN": "Shanghai Vancouver Film School",
+      "JA": "上海バンクーバー映画学院"
+    }
+  }
 }

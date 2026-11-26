@@ -19,5 +19,10 @@
   "publisher": "None",
   "impactFactor": "0",
   "preprintUrl": "",
-  "externalUrl": ""
+  "externalUrl": "",
+  "summaries": {
+    "CN": "用动机、价值、摩擦三个量写成的闭式算子，描述参与倾向；另附有调节项，处理系统控制不了的因素。",
+    "EN": "A closed-form operator over motivation, value and friction that describes the propensity to participate, with a moderator term for factors the system cannot control.",
+    "JA": "動機・価値・摩擦の3つの量で参加傾向を表す閉形式の演算子。システムが制御できない要因は調整項で扱う。"
+  }
 }

@@ -5,10 +5,12 @@
     padding-left: var(--rail-width);
 }
 
+/* Content is centred in the space right of the rail, so wide screens stay balanced. */
 .main {
     flex: 1;
     width: 100%;
-    max-width: 1180px;
+    max-width: 1320px;
+    margin: 0 auto;
     padding: 2.5rem 2.5rem 3rem;
 }
 
@@ -17,8 +19,9 @@
     color: var(--ink-3);
     font-size: 0.85rem;
     border-top: 1px solid var(--line);
-    margin-top: auto;
-    max-width: 1180px;
+    margin: auto auto 0;
+    width: 100%;
+    max-width: 1320px;
 }
 
 @media (max-width: 1023px) {

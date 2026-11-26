@@ -9,7 +9,9 @@
   "collection": "jam",
   "showPriority": 80,
   "engine": "Other",
-  "gameType": "RPG",
+  "gameType": [
+    "Role-playing"
+  ],
   "role": [
     "Designer"
   ],
@@ -17,11 +19,11 @@
     "AI",
     "TRPG"
   ],
-  "thumbnail": "/assets/images/AllStory.png",
+  "thumbnail": "/assets/projects/all-story/AllStory.png",
   "shortDescriptions": {
-    "CN": "基于大语言模型驱动的TRPG跑团原型，探索AI扮演动态世界与多角色的叙事交互。",
-    "EN": "LLM-driven TRPG prototype exploring dynamic world generation and multi-character roleplay.",
-    "JA": "LLM駆動のTRPGプロトタイプ。動的な世界生成と複数NPCのロールプレイ対話を検証。"
+    "CN": "AI 作为 KP 带 COC 单人团，支持导入剧本。",
+    "EN": "An AI keeper runs solo Call of Cthulhu sessions, with support for importing scenarios.",
+    "JA": "AIがKPとしてCoCのソロセッションを進行。シナリオの読み込みに対応。"
   },
   "workHours": 25,
   "platforms": {
@@ -30,35 +32,16 @@
     "JA": "Web / App"
   },
   "durations": {
-    "CN": "5 天",
-    "EN": "5 days",
-    "JA": "5日間"
+    "CN": "2025.07（72 小时 Jam）",
+    "EN": "2025.07 (72-hour jam)",
+    "JA": "2025.07（72時間ジャム）"
   },
   "startDate": "2025.07",
   "endDate": "2025.07",
-  "teamSizes": {
-    "CN": "5 人",
-    "EN": "5-person",
-    "JA": "5人"
-  },
   "images": [
-    "/assets/images/AllStory.png"
+    "/assets/projects/all-story/AllStory.png"
   ],
-  "links": [
-    {
-      "labels": {
-        "CN": "探索者キャラクターSchema",
-        "EN": "Explorer Character Schema",
-        "JA": "探索者キャラクターSchema"
-      },
-      "urls": {
-        "CN": "/assets/docs/Break.json",
-        "EN": "/assets/docs/Break.json",
-        "JA": "/assets/docs/Break.json"
-      },
-      "type": "code"
-    }
-  ],
+  "links": [],
   "workDistribution": [
     {
       "labels": {
@@ -67,6 +50,48 @@
         "JA": "デザイン"
       },
       "percentage": 100
+    }
+  ],
+  "jam": {
+    "length": "72h",
+    "theme": {
+      "CN": "AI + 游戏",
+      "EN": "AI + games",
+      "JA": "AI＋ゲーム"
+    }
+  },
+  "team": [
+    {
+      "count": 1,
+      "labels": {
+        "CN": "策划",
+        "EN": "Designer",
+        "JA": "プランナー"
+      }
+    },
+    {
+      "count": 1,
+      "labels": {
+        "CN": "AI 工程师",
+        "EN": "AI Engineer",
+        "JA": "AIエンジニア"
+      }
+    },
+    {
+      "count": 1,
+      "labels": {
+        "CN": "提示词工程师",
+        "EN": "Prompt Engineer",
+        "JA": "プロンプトエンジニア"
+      }
+    },
+    {
+      "count": 1,
+      "labels": {
+        "CN": "前端",
+        "EN": "Front-end Developer",
+        "JA": "フロントエンド"
+      }
     }
   ],
   "featured": true

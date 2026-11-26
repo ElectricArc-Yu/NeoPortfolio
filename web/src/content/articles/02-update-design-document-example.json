@@ -1,0 +1,7 @@
+{
+  "id": "update-design-document-example",
+  "titles": { "CN": "系统更新文档（文档示例）", "EN": "System Update Document (Example)", "JA": "システム更新資料（資料サンプル）" },
+  "summaries": { "CN": "假设针对FFXIV的战场系统进行更新", "EN": "A hypothetical update to FFXIV's Frontline system.", "JA": "FFXIVのフロントラインを更新すると仮定した資料。" },
+  "categories": { "CN": "系统设计", "EN": "System design", "JA": "システム設計" },
+  "date": "2024.03"
+}

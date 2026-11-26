@@ -3,8 +3,8 @@
  */
 
 export const UI_CONSTANTS = {
-    // Scroll threshold for manual back-to-top button visibility
-    BACK_TO_TOP_THRESHOLD: 500,
+    // The back-to-top button appears after scrolling this many screen heights.
+    BACK_TO_TOP_SCREENS: 1.1,
 
     // Responsive breakpoints (matching CSS)
     BREAKPOINTS: {

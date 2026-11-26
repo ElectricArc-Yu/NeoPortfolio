@@ -389,3 +389,19 @@
     gap: 1.25rem;
     margin-top: 1.5rem;
 }
+/* House style for quick links (overrides the rules above). */
+.quickLinkItem {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0.5rem 1rem;
+}
+
+.quickLinkItem:hover {
+    background: var(--surface);
+    border-color: rgba(var(--sky-rgb), 0.5);
+}
+
+.linkLabel {
+    font-family: var(--font-serif);
+}

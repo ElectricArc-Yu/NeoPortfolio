@@ -16,7 +16,7 @@
   "role": [
     "Creative Director"
   ],
-  "thumbnail": "/assets/images/FR_SystemDiagram.png",
+  "thumbnail": "/assets/projects/project-fr/FR_SystemDiagram.png",
   "shortDescriptions": {
     "CN": "Prelude Games 原创 IP 相关业务。",
     "EN": "Work on Prelude Games' original IP.",
@@ -98,5 +98,6 @@
       "type": "waitlist"
     }
   ],
-  "featured": true
+  "featured": true,
+  "unlisted": true
 }

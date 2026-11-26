@@ -16,7 +16,7 @@
   "role": [
     "Lead Designer"
   ],
-  "thumbnail": "/assets/images/KBDCover.png",
+  "thumbnail": "/assets/projects/horror-isle/KBDCover.png",
   "shortDescriptions": {
     "CN": "恐怖题材生存模组。以属性克制为核心的多阶段自由探索 RPG。累计售出 10 万+ 份。",
     "EN": "A horror survival mod: a multi-stage, free-exploration RPG built around elemental counters. 100K+ copies sold.",
@@ -50,10 +50,10 @@
     "JA": "¥220"
   },
   "images": [
-    "/assets/images/KBDCover.png",
-    "/assets/images/HorrorIsland_01.png",
-    "/assets/images/HorrorIsland_02.png",
-    "/assets/images/HorrorIsland_03.png"
+    "/assets/projects/horror-isle/KBDCover.png",
+    "/assets/projects/horror-isle/HorrorIsland_01.png",
+    "/assets/projects/horror-isle/HorrorIsland_02.png",
+    "/assets/projects/horror-isle/HorrorIsland_03.png"
   ],
   "links": [
     {
@@ -153,5 +153,6 @@
         "JA": "管理"
       }
     }
-  ]
+  ],
+  "video": "/assets/projects/horror-isle/HI.mp4"
 }

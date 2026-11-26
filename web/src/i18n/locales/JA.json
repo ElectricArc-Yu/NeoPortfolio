@@ -179,5 +179,16 @@
   "High Contrast": "高コントラスト",
   "Download Resume": "履歴書をダウンロード",
   "Download Academic": "アカデミックCV",
-  "Download Professional": "職務経歴書"
+  "Download Professional": "職務経歴書",
+  "Academic": "学術",
+  "page.academic.title": "学術研究",
+  "page.academic.subtitle": "プレイヤーがゲームシステムに入り、留まり、離れる理由を、システム側から研究しています。",
+  "Under review": "査読中",
+  "Manuscript in preparation": "原稿準備中",
+  "Work Examples": "作品サンプル",
+  "page.workExamples.title": "作品サンプル",
+  "Docs": "ドキュメント",
+  "page.docs.title": "ドキュメント",
+  "page.docs.subtitle": "公開用に整えた設計原稿とドキュメント。その場で読むことも、単独のページで開くこともできます。",
+  "Owner": "オーナー"
 }

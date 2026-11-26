@@ -7,7 +7,6 @@ import { usePageTitle } from '@/shared/hooks/usePageTitle';
 import { fadeInUp, staggerContainer } from '@/shared/lib/variants';
 import PageTransition from '@/shared/ui/PageTransition';
 import MediaGallery from '@/shared/ui/MediaGallery';
-import BackToTop from '@/shared/ui/BackToTop';
 import PdfModal from '@/shared/ui/PdfModal';
 import CodeModal from '@/shared/ui/CodeModal';
 import ImageModal from '@/shared/ui/ImageModal';
@@ -97,9 +96,6 @@ const ProjectDetail: React.FC = () => {
                         <QuickLinks heading={t('Quick Links')} links={view.quickLinks} onLinkClick={handleLinkClick} />
                     )}
 
-                    <motion.div variants={fadeInUp}>
-                        <BackToTop />
-                    </motion.div>
                 </motion.aside>
             </motion.div>
 

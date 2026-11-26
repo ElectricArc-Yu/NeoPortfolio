@@ -5,6 +5,7 @@
     "EN": "VR Goldfish Catching",
     "JA": "VR 金魚すくい"
   },
+  "legacy": true,
   "type": "Personal",
   "showPriority": 65,
   "engine": "Unity",
@@ -18,7 +19,7 @@
     "Oculus VR",
     "C#"
   ],
-  "thumbnail": "/assets/images/VRCatchThemAll.jpg",
+  "thumbnail": "/assets/projects/vr-goldfish/VRCatchThemAll.jpg",
   "shortDescriptions": {
     "CN": "基于Oculus Quest 2的第一人称体感模拟游戏，聚焦手部平稳度判定与物理交互调优。",
     "EN": "First-person VR simulation for Oculus Quest 2, focusing on motion stability tracking and physics feel tuning.",
@@ -31,19 +32,19 @@
     "JA": "Oculus Quest 2"
   },
   "durations": {
-    "CN": "2024.01-2024.03",
-    "EN": "Jan 2024 - Mar 2024",
-    "JA": "2024年1月 - 2024年3月"
+    "CN": "2024.01 – 2024.03",
+    "EN": "2024.01 – 2024.03",
+    "JA": "2024.01 – 2024.03"
   },
   "startDate": "2024.01",
   "endDate": "2024.03",
   "teamSizes": {
-    "CN": "7人",
-    "EN": "7-person",
+    "CN": "7 人",
+    "EN": "7 people",
     "JA": "7人"
   },
   "images": [
-    "/assets/images/VRCatchThemAll.jpg"
+    "/assets/projects/vr-goldfish/VRCatchThemAll.jpg"
   ],
   "links": [
     {
@@ -58,5 +59,12 @@
       },
       "type": "repo"
     }
-  ]
+  ],
+  "course": {
+    "school": {
+      "CN": "上海温哥华电影学院",
+      "EN": "Shanghai Vancouver Film School",
+      "JA": "上海バンクーバー映画学院"
+    }
+  }
 }

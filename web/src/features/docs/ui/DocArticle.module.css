@@ -1,0 +1,874 @@
+.article {
+    max-width: 46rem;
+    /* A little room after the last line, so the end of the document is not flush with the edge. */
+    padding-bottom: 10px;
+    user-select: text;
+}
+
+.title {
+    font-size: clamp(1.7rem, 3.5vw, 2.3rem);
+    letter-spacing: 0.03em;
+    line-height: 1.3;
+}
+
+.meta {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--ink-3);
+}
+
+/* Reading typography for long documents. */
+.prose {
+    margin-top: 1.5rem;
+    color: var(--ink-2);
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.prose > * + * {
+    margin-top: 1rem;
+}
+
+.prose h2,
+.prose h3,
+.prose h4 {
+    color: var(--ink);
+    margin-top: 2.2rem;
+    line-height: 1.4;
+}
+
+.prose h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 1.35rem;
+}
+
+.prose h2::before {
+    content: '';
+    flex-shrink: 0;
+    width: 14px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--coral);
+}
+
+.prose h3 {
+    font-size: 1.12rem;
+}
+
+.prose ul,
+.prose ol {
+    padding-left: 1.4rem;
+}
+
+.prose ul {
+    list-style: disc;
+}
+
+.prose ol {
+    list-style: decimal;
+}
+
+.prose li + li {
+    margin-top: 0.3rem;
+}
+
+.prose li::marker {
+    color: var(--ink-3);
+}
+
+.prose strong {
+    color: var(--ink);
+}
+
+.prose a {
+    color: var(--sky-deep);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.prose blockquote {
+    padding: 0.75rem 1rem;
+    border-left: 3px solid var(--coral);
+    border-radius: 0 var(--border-radius-sm) var(--border-radius-sm) 0;
+    background: var(--wash-peach);
+    color: var(--ink);
+}
+
+.prose table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.prose th,
+.prose td {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+.prose th {
+    border-bottom-color: var(--line-strong);
+    color: var(--ink);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.prose code {
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    background: var(--wash-sky);
+    font-family: var(--font-mono);
+    font-size: 0.88em;
+}
+
+.prose pre {
+    padding: 0.9rem 1rem;
+    border-radius: var(--border-radius-sm);
+    background: var(--wash-sky);
+    overflow-x: auto;
+    line-height: 1.6;
+}
+
+.prose pre code {
+    padding: 0;
+    background: none;
+}
+
+.prose img {
+    max-width: 100%;
+    border-radius: var(--border-radius-sm);
+}
+
+.prose hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+}
+
+.prose h5 {
+    color: var(--ink);
+    margin-top: 1.6rem;
+    font-size: 1rem;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.12rem;
+}
+
+/* ---------- Converted design documents ---------- */
+
+/* Proper nouns: existing ones italic, new ones italic green (the source document's convention). */
+.prose em {
+    font-style: italic;
+}
+
+.prose :global(.doc-new) {
+    color: color-mix(in srgb, var(--hue-3) 85%, var(--ink));
+}
+
+.prose :global(.doc-note) {
+    padding: 0.5rem 0.8rem;
+    border-left: 3px solid var(--coral);
+    background: var(--wash-peach);
+    font-size: 0.9rem;
+}
+
+/* Wide tables scroll inside their own box; the header stays visible while scrolling long tables. */
+.prose :global(.doc-table) {
+    max-width: 100%;
+    max-height: 70vh;
+    overflow: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--border-radius-sm);
+    background: var(--surface);
+}
+
+.prose :global(.doc-table) table {
+    display: table;
+    width: 100%;
+    min-width: 32rem;
+}
+
+.prose :global(.doc-table) th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    border-bottom: 0;
+}
+
+.prose :global(.doc-table) td:first-child {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.prose :global(.doc-table) tbody tr:hover {
+    background: var(--wash-sky);
+}
+
+/* Added / removed rows and boxes: a tinted background plus a marker in the left edge. */
+.prose :global(tr.doc-added) td,
+.prose :global(.doc-box.doc-added) {
+    background: color-mix(in srgb, var(--hue-3) 9%, transparent);
+}
+
+.prose :global(tr.doc-added) td:first-child {
+    box-shadow: inset 3px 0 0 color-mix(in srgb, var(--hue-3) 70%, transparent);
+}
+
+.prose :global(tr.doc-removed) td,
+.prose :global(.doc-box.doc-removed) {
+    background: rgba(var(--ink-rgb), 0.05);
+    color: var(--ink-3);
+}
+
+.prose :global(tr.doc-removed) td:first-child {
+    box-shadow: inset 3px 0 0 var(--line-strong);
+}
+
+.prose :global(.doc-box) {
+    padding: 0.7rem 1rem 0.7rem 0.9rem;
+    border-radius: var(--border-radius-sm);
+    border-left: 3px solid color-mix(in srgb, var(--hue-3) 70%, transparent);
+    font-size: 0.93rem;
+    line-height: 1.75;
+}
+
+.prose :global(.doc-box.doc-removed) {
+    border-left-color: var(--line-strong);
+}
+
+.prose :global(.doc-box) ul {
+    padding-left: 1.1rem;
+}
+
+/* "! label" line: a hard stop, e.g. where a work sample is cut off. */
+.prose :global(.doc-truncate) {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 2.5rem 0 1rem;
+}
+
+.prose :global(.doc-truncate)::before,
+.prose :global(.doc-truncate)::after {
+    content: '';
+    flex: 1;
+    height: 0;
+    border-top: 3px dashed var(--ink);
+}
+
+.prose :global(.doc-truncate) span {
+    flex-shrink: 0;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.prose :global(.doc-truncate) span::before {
+    content: '✂ ';
+}
+
+/* ==phrase=={note}: shaded phrase; the note opens on hover, focus, or tap. */
+.prose :global(.doc-mark) {
+    position: relative;
+    padding: 0.05rem 0.2rem;
+    border-radius: 3px;
+    background: color-mix(in srgb, var(--hue-5) 26%, transparent);
+    box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--hue-5) 70%, transparent);
+    color: inherit;
+    cursor: help;
+}
+
+.prose :global(.doc-mark):focus-visible {
+    outline: 2px solid var(--sky);
+    outline-offset: 2px;
+}
+
+.prose :global(.doc-mark-note) {
+    position: absolute;
+    left: 0;
+    top: calc(100% + 0.4rem);
+    z-index: 5;
+    width: max-content;
+    max-width: min(22rem, 80vw);
+    padding: 0.6rem 0.8rem;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--hue-5);
+    border-radius: var(--border-radius-sm);
+    background: var(--surface);
+    box-shadow: var(--shadow-lift);
+    color: var(--ink-2);
+    font-size: 0.85rem;
+    line-height: 1.6;
+    white-space: normal;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.12s ease;
+}
+
+.prose :global(.doc-mark):hover :global(.doc-mark-note),
+.prose :global(.doc-mark):focus :global(.doc-mark-note),
+.prose :global(.doc-mark):focus-within :global(.doc-mark-note) {
+    opacity: 1;
+    visibility: visible;
+}
+
+@media print {
+    .prose :global(.doc-mark-note) {
+        position: static;
+        display: block;
+        opacity: 1;
+        visibility: visible;
+        box-shadow: none;
+    }
+}
+
+/* ---------- Scripts (converted game scripts) ---------- */
+
+.prose :global(.script-scene) {
+    margin-top: 1.4rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 4px;
+    background: rgba(var(--ink-rgb), 0.06);
+    color: var(--ink);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+/* Speaker in a fixed column, the line beside it. */
+.prose :global(.script-line) {
+    display: grid;
+    grid-template-columns: 11.5rem minmax(0, 1fr);
+    gap: 0 1rem;
+    line-height: 1.7;
+}
+
+.prose :global(.script-cue) {
+    color: var(--sky-deep);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 2.2;
+    text-align: right;
+}
+
+.prose :global(.script-sfx) {
+    padding-left: 12.5rem;
+    color: var(--coral);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.prose :global(.script-action) {
+    padding-left: 12.5rem;
+    color: var(--ink-3);
+    font-style: italic;
+}
+
+/* Script lines sit close together; a scene heading or an item box opens a new block. */
+.prose > :global(.script-line) + :global(.script-line),
+.prose > :global(.script-line) + :global(.script-sfx),
+.prose > :global(.script-sfx) + :global(.script-line),
+.prose > :global(.script-sfx) + :global(.script-sfx),
+.prose > :global(.script-action) + :global(.script-line),
+.prose > :global(.script-line) + :global(.script-action),
+.prose > :global(.script-scene) + :global(.script-action),
+.prose > :global(.script-action) + :global(.script-sfx),
+.prose > :global(.script-sfx) + :global(.script-action),
+.prose > :global(.script-action) + :global(.script-action) {
+    margin-top: 0.3rem;
+}
+
+.prose :global(.script-item) {
+    margin-left: 12.5rem;
+    padding: 0.7rem 0.95rem;
+    border: 1px dashed color-mix(in srgb, var(--coral) 45%, transparent);
+    border-radius: var(--border-radius-sm);
+    background: var(--wash-peach);
+    font-size: 0.92rem;
+}
+
+.prose :global(.script-item-title) {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--coral);
+}
+
+.prose :global(.script-item) :global(.script-line) {
+    grid-template-columns: auto minmax(0, 1fr);
+    margin-top: 0.4rem;
+}
+
+@media (max-width: 720px) {
+    .prose :global(.script-line) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .prose :global(.script-cue) {
+        text-align: left;
+        line-height: 1.6;
+    }
+
+    .prose :global(.script-sfx),
+    .prose :global(.script-action) {
+        padding-left: 0;
+    }
+
+    .prose :global(.script-item) {
+        margin-left: 0;
+    }
+}
+
+/* Table headers: a solid tinted band so the header row reads as a header at a glance. */
+.prose th,
+.prose :global(.doc-table) th {
+    background: var(--sky-deep);
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+:root[data-contrast='high'] .prose th {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+/* The same cues used inline in running text (<span class="script-sfx">…</span>): no column indent. */
+.prose :global(span.script-sfx),
+.prose :global(span.script-action) {
+    padding: 0 0.15rem;
+    white-space: nowrap;
+}
+
+/* Text of a note or letter the player picks up: keeps its own line breaks, set like paper. */
+.prose :global(.script-note) {
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    background: var(--surface);
+    font-family: var(--font-serif);
+    line-height: 1.75;
+}
+
+/* Ore's pickup line sits under the note, after a thin rule. */
+.prose :global(.script-item) > :global(.script-line) {
+    margin-top: 0.55rem;
+    padding-top: 0.45rem;
+    border-top: 1px dashed color-mix(in srgb, var(--coral) 35%, transparent);
+}
+
+/* ---------- Page-image documents (a PDF shown page by page) ---------- */
+
+.prose :global(.doc-page) {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--border-radius-sm);
+    background: #fff;
+    box-shadow: var(--shadow-card);
+}
+
+.prose :global(.doc-page) img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+}
+
+.prose :global(.doc-page-zoom) {
+    cursor: zoom-in;
+    text-decoration: none !important;
+}
+
+.prose :global(.doc-page-hint) {
+    position: absolute;
+    right: 0.6rem;
+    bottom: 0.6rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 0.75rem;
+    font-weight: 600;
+    opacity: 0.8;
+    transition: opacity 0.15s ease;
+}
+
+.prose :global(.doc-page-zoom):hover :global(.doc-page-hint) {
+    opacity: 1;
+}
+
+.prose > :global(.doc-page) + :global(.doc-page) {
+    margin-top: 1.25rem;
+}
+
+/* ---------- Review excerpts: the draft line beside the comment on it ---------- */
+
+.prose :global(.review-pair) {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 0;
+    border: 1px solid var(--line);
+    border-radius: var(--border-radius-sm);
+    background: var(--surface);
+}
+
+.prose :global(.review-source),
+.prose :global(.review-comment) {
+    padding: 0.8rem 1rem;
+    font-size: 0.92rem;
+    line-height: 1.75;
+}
+
+.prose :global(.review-source) {
+    border-radius: var(--border-radius-sm) 0 0 var(--border-radius-sm);
+    background: rgba(var(--ink-rgb), 0.04);
+    color: var(--ink-2);
+}
+
+.prose :global(.review-comment) {
+    border-left: 3px solid var(--coral);
+    color: var(--ink);
+}
+
+.prose :global(.review-source) p + p,
+.prose :global(.review-comment) p + p {
+    margin-top: 0.55rem;
+}
+
+.prose :global(.review-label) {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--ink-3);
+}
+
+.prose :global(.review-comment) :global(.review-label) {
+    color: var(--coral);
+}
+
+.prose > :global(.review-pair) + :global(.review-pair) {
+    margin-top: 1.1rem;
+}
+
+@media (max-width: 720px) {
+    .prose :global(.review-pair) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .prose :global(.review-comment) {
+        border-left: 0;
+        border-top: 3px solid var(--coral);
+    }
+}
+
+/* An empty draft entry, said in words. */
+.prose :global(.review-empty) {
+    color: var(--ink-3);
+    font-style: italic;
+}
+
+/* ---------- Event rules ---------- */
+
+/* Key facts at the top, as a compact grid of label + value. */
+.prose :global(.ev-facts),
+.prose :global(.doc-facts) {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+    gap: 1px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--border-radius-sm);
+    background: var(--line);
+}
+
+.prose :global(.ev-facts) > div,
+.prose :global(.doc-facts) > div {
+    padding: 0.6rem 0.85rem;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.prose :global(.ev-facts) span,
+.prose :global(.doc-facts) span {
+    display: block;
+    color: var(--ink-3);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Tables whose first column labels the row: keep that label on one line. */
+.prose :global(.doc-rowhead) td:first-child {
+    white-space: nowrap;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+/* Nested ordered lists read 1 → a → i, like a printed rulebook. */
+.prose ol ol {
+    list-style: lower-alpha;
+}
+
+.prose ol ol ol {
+    list-style: lower-roman;
+}
+
+.prose ol ol ol ol {
+    list-style: decimal;
+}
+
+/* ---------- Rulebook: card front and back side by side ---------- */
+
+.prose :global(.rb-cards) {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+    gap: 1.25rem 1rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.prose :global(.rb-cards) figure {
+    margin: 0;
+}
+
+.prose :global(.rb-pair) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.4rem;
+    align-items: start;
+}
+
+.prose :global(.rb-pair) img,
+.prose :global(.rb-wide) img {
+    display: block;
+    width: 100%;
+    margin: 0;
+    box-shadow: var(--shadow-card);
+}
+
+.prose :global(.rb-cards) figcaption,
+.prose :global(.rb-wide) figcaption {
+    margin-top: 0.45rem;
+    color: var(--ink-2);
+    font-size: 0.85rem;
+    line-height: 1.45;
+}
+
+.prose :global(.rb-cards) figcaption span {
+    display: block;
+    color: var(--ink-3);
+    font-size: 0.78rem;
+}
+
+.prose :global(.rb-wide) {
+    margin: 1rem 0 1.5rem;
+}
+
+/* ---------- Guide: a pattern, its example and a better version ---------- */
+
+.prose :global(.cg-item) {
+    margin: 1.1rem 0;
+}
+
+.prose :global(.cg-item) h4 {
+    margin: 0 0 0.45rem;
+    font-size: 1rem;
+    line-height: 1.45;
+}
+
+.prose :global(.cg-item) > p {
+    margin: 0 0 0.5rem;
+    color: var(--ink-2);
+}
+
+.prose :global(.cg-pair) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+}
+
+.prose :global(.cg-bad),
+.prose :global(.cg-good) {
+    padding: 0.6rem 0.8rem;
+    border-radius: var(--border-radius-sm);
+    font-size: 0.92rem;
+}
+
+.prose :global(.cg-bad) {
+    background: color-mix(in srgb, var(--ink) 5%, transparent);
+    color: var(--ink-2);
+}
+
+.prose :global(.cg-good) {
+    background: color-mix(in srgb, var(--sky-deep) 9%, transparent);
+    box-shadow: inset 3px 0 0 var(--sky-deep);
+}
+
+.prose :global(.cg-bad) span,
+.prose :global(.cg-good) span {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--ink-3);
+}
+
+.prose :global(.cg-good) span {
+    color: var(--sky-deep);
+}
+
+.prose :global(.cg-bad) p,
+.prose :global(.cg-good) p {
+    margin: 0 0 0.4rem;
+}
+
+.prose :global(.cg-bad) p:last-child,
+.prose :global(.cg-good) p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+    .prose :global(.cg-pair) {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Timeline rows only the programming track has. */
+.prose :global(tr.ev-prog) td {
+    background: color-mix(in srgb, var(--hue-6) 8%, transparent);
+}
+
+.prose :global(tr.ev-prog) td:first-child {
+    box-shadow: inset 3px 0 0 var(--hue-6);
+}
+
+.prose :global(tr.ev-prog) td:last-child {
+    color: color-mix(in srgb, var(--hue-6) 80%, var(--ink));
+    font-weight: 600;
+}
+
+.prose :global(.ev-tracks) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 0.9rem;
+}
+
+.prose :global(.ev-track) {
+    position: relative;
+    padding: 0.9rem 1rem 1rem;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--coral);
+    border-radius: var(--border-radius-sm);
+    background: var(--surface);
+    font-size: 0.88rem;
+    line-height: 1.65;
+}
+
+.prose :global(.ev-track):nth-child(2) { border-top-color: var(--hue-3); }
+.prose :global(.ev-track):nth-child(3) { border-top-color: var(--hue-6); }
+
+.prose :global(.ev-track) h4 {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.prose :global(.ev-track-tag) {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.8rem;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.4rem;
+    color: var(--ink-3);
+}
+
+.prose :global(.ev-track-sub) {
+    margin-top: 0.7rem;
+    color: var(--ink-3);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.prose :global(.ev-track) ul {
+    margin-top: 0.2rem;
+    padding-left: 1.1rem;
+}
+
+.prose :global(.ev-chain) {
+    margin-top: 0.2rem;
+    color: var(--ink-2);
+}
+
+.prose :global(.ev-formula) {
+    padding: 0.9rem 1rem;
+    border-radius: var(--border-radius-sm);
+    background: var(--wash-sky);
+    text-align: center;
+}
+
+.prose :global(.ev-formula) math {
+    font-size: 1.3rem;
+    color: var(--ink);
+}
+
+.prose :global(.ev-formula) p {
+    margin-top: 0.5rem;
+    color: var(--ink-3);
+    font-size: 0.82rem;
+}
+
+/* How the rules actually ran, set apart from the rules themselves. */
+.prose :global(.ev-practice) {
+    margin-top: 2.2rem;
+    padding: 0.9rem 1.1rem;
+    border: 2px solid var(--ink);
+    border-radius: var(--border-radius-sm);
+    background: var(--surface);
+}
+
+.prose :global(.ev-practice-label) {
+    display: inline-block;
+    margin-bottom: 0.4rem;
+    padding: 0.1rem 0.6rem;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.prose :global(.ev-practice) p + p {
+    margin-top: 0.5rem;
+}
+
+.prose :global(.ev-timeline) td:first-child,
+.prose :global(.ev-timeline) td:last-child {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}

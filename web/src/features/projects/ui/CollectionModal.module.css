@@ -1,0 +1,112 @@
+.modal {
+    width: min(1040px, calc(100vw - 2rem));
+    height: auto;
+    max-height: 85vh;
+}
+
+.list {
+    list-style: none;
+    overflow: auto;
+    max-height: calc(85vh - 5rem);
+}
+
+.list > li {
+    border-bottom: 1px solid var(--line);
+    transition: background-color 0.15s ease;
+}
+
+.list > li:hover {
+    background: var(--wash-sky);
+}
+
+/* Game Jam: image | name + summary | team | time | theme */
+.jamRow {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr) 9rem 7rem 7rem;
+    gap: 1.25rem;
+    align-items: start;
+    padding: 1rem 0.75rem;
+}
+
+/* Tools: name, summary, links */
+.toolRow {
+    padding: 1rem 0.75rem;
+}
+
+.thumb {
+    aspect-ratio: 16 / 10;
+    border-radius: var(--border-radius-sm);
+    overflow: hidden;
+    background: var(--wash-sky);
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.main {
+    min-width: 0;
+}
+
+.name {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: 1.02rem;
+    color: var(--ink);
+}
+
+.name:hover {
+    color: var(--sky-deep);
+}
+
+.summary {
+    margin-top: 0.3rem;
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: var(--ink-2);
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+}
+
+.links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    color: var(--sky-deep);
+}
+
+.fact dt {
+    font-size: 0.75rem;
+    color: var(--ink-3);
+}
+
+.fact dd {
+    margin: 0.15rem 0 0;
+    font-size: 0.88rem;
+    color: var(--ink);
+}
+
+.length {
+    display: block;
+    color: var(--ink-3);
+    font-size: 0.82rem;
+}
+
+@media (max-width: 760px) {
+    .jamRow {
+        grid-template-columns: 88px minmax(0, 1fr);
+    }
+
+    .fact {
+        grid-column: 2;
+    }
+}

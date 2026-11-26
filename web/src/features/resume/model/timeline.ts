@@ -36,8 +36,6 @@ export function filterProjects(projects: readonly Project[], filter: TimelineFil
 export function getMostFrequentRole(projects: readonly Project[]): string[] {
     const counts = new Map<string, number>();
     for (const p of projects) {
-        // A combined card is represented by its children on the timeline.
-        if (p.children?.length) continue;
         for (const r of p.role ?? []) {
             if (r) counts.set(r, (counts.get(r) || 0) + 1);
         }
@@ -103,6 +101,8 @@ export function buildTimelineItems(projects: readonly Project[], mainProjects: r
     const items: TimelineItem[] = [];
 
     for (const p of projects) {
+        // A combined card is represented by its children on the timeline.
+        if (p.children?.length) continue;
         if (p.mainProjectId) {
             const group = groups.get(p.mainProjectId) ?? [];
             group.push(p);

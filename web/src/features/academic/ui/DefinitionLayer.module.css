@@ -1,0 +1,49 @@
+.tip {
+    position: fixed;
+    z-index: 2000;
+    width: max-content;
+    max-width: min(22rem, calc(100vw - 16px));
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--line);
+    border-radius: var(--border-radius-sm);
+    background: var(--surface);
+    box-shadow: var(--shadow-lift);
+    pointer-events: none;
+    animation: tip-in 0.12s ease-out;
+}
+
+@keyframes tip-in {
+    from {
+        opacity: 0;
+        transform: translateY(3px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tip {
+        animation: none;
+    }
+}
+
+.tag {
+    display: block;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--coral);
+}
+
+.title {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 0.95rem;
+    color: var(--ink);
+}
+
+.body {
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--ink-2);
+}
+

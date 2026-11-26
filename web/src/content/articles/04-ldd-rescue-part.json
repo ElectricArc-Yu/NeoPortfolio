@@ -1,0 +1,7 @@
+{
+  "id": "ldd-rescue-part",
+  "titles": { "CN": "任务设计文档（Mission Design Document）", "EN": "Mission Design Document", "JA": "ミッション設計書（Mission Design Document）" },
+  "summaries": { "CN": "34 页 LDD 的节选，本身是 ICAs 的一部分；用自制的关卡文档编辑器导出。", "EN": "An excerpt from a 34-page LDD, written as part of my ICAs and exported from my own level-document editor.", "JA": "34ページのLDDからの抜粋。ICAs（課題）の一部として作成し、自作のレベル資料エディターから書き出したもの。" },
+  "categories": { "CN": "关卡设计", "EN": "Level design", "JA": "レベルデザイン" },
+  "date": "2026.11"
+}

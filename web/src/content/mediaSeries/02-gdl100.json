@@ -106,7 +106,7 @@
       "episodeNumber": "08",
       "titles": {
         "CN": "游戏类型学——像外科医生一样玩游戏",
-        "EN": "Game Typeology — Like a surgeon playing games",
+        "EN": "Game Typology — Like a surgeon playing games",
         "JA": "ゲーム類型学——外科医のようにゲームを遊ぶ"
       },
       "scheduledDate": "2026-01-24"
@@ -323,7 +323,7 @@
     },
     {
       "id": "gdl-29e-01",
-      "episodeNumber": "29E-01",
+      "episodeNumber": "E01",
       "titles": {
         "CN": "关卡拓扑学——从“串糖葫芦”到“类魂立体迷宫”",
         "EN": "Level Topology — From Linear Paths to Souls-like Mazes",
@@ -333,7 +333,7 @@
     },
     {
       "id": "gdl-29e-02",
-      "episodeNumber": "29E-02",
+      "episodeNumber": "E02",
       "titles": {
         "CN": "环境叙事——如何让墙壁和物品讲故事？",
         "EN": "Environmental Storytelling — Walls and Objects",
@@ -343,7 +343,7 @@
     },
     {
       "id": "gdl-29e-03",
-      "episodeNumber": "29E-03",
+      "episodeNumber": "E03",
       "titles": {
         "CN": "建筑现象学——利用空间尺度与光影操控玩家情绪",
         "EN": "Architectural Phenomenology — Space and Light",
@@ -546,7 +546,7 @@
       "episodeNumber": "49",
       "titles": {
         "CN": "数值策划入门——从 Excel 开始，理解数据结构的基础",
-        "EN": "Intro to Systems Design — Excel and Data",
+        "EN": "Intro to Numerical Design — Data Structures, Starting from Excel",
         "JA": "数値プランニング入門——Excelから始める、データ構造の基礎理解"
       },
       "scheduledDate": "2026-02-08"
@@ -813,7 +813,7 @@
     },
     {
       "id": "gdl-75e-04",
-      "episodeNumber": "75E-04",
+      "episodeNumber": "E04",
       "titles": {
         "CN": "关卡流（Level Flow）——面包屑、地标与视觉引导的艺术",
         "EN": "Level Flow — Breadcrumbs and Landmarks",
@@ -823,7 +823,7 @@
     },
     {
       "id": "gdl-75e-05",
-      "episodeNumber": "75E-05",
+      "episodeNumber": "E05",
       "titles": {
         "CN": "情绪曲线与强度（Intensity）——当玩法节奏遇上剧情高潮",
         "EN": "Emotional Curves — Pacing and Intensity",
@@ -833,7 +833,7 @@
     },
     {
       "id": "gdl-75e-06",
-      "episodeNumber": "75E-06",
+      "episodeNumber": "E06",
       "titles": {
         "CN": "谜题结构——起承转合与机制的深度整合",
         "EN": "Puzzle Structure — Integrating Mechanics",
@@ -843,7 +843,7 @@
     },
     {
       "id": "gdl-75e-07",
-      "episodeNumber": "75E-07",
+      "episodeNumber": "E07",
       "titles": {
         "CN": "地图结构——回溯设计与箱庭理论的拓扑学",
         "EN": "Map Structure — Backtracking and Sandboxes",
@@ -853,7 +853,7 @@
     },
     {
       "id": "gdl-75e-08",
-      "episodeNumber": "75E-08",
+      "episodeNumber": "E08",
       "titles": {
         "CN": "游戏中的“楞次定律”——增反减同，来拒去留",
         "EN": "Lenz's Law in Games — Conflict and Balance",
@@ -1013,7 +1013,7 @@
     },
     {
       "id": "gdl-90e-09",
-      "episodeNumber": "90E-09",
+      "episodeNumber": "E09",
       "titles": {
         "CN": "顶层架构——USP、核心支柱（Pillars）与立项逻辑",
         "EN": "High-level Architecture — USPs and Pillars",
@@ -1023,7 +1023,7 @@
     },
     {
       "id": "gdl-90e-10",
-      "episodeNumber": "90E-10",
+      "episodeNumber": "E10",
       "titles": {
         "CN": "经济系统（上）——源头（Faucet）、水槽（Sink）与资源循环",
         "EN": "Economy I — Faucets and Sinks",
@@ -1033,7 +1033,7 @@
     },
     {
       "id": "gdl-90e-11",
-      "episodeNumber": "90E-11",
+      "episodeNumber": "E11",
       "titles": {
         "CN": "经济系统（下）：通胀与交易——为什么“自由市场”在游戏中是灾难？",
         "EN": "Economy II — Inflation and Markets",
@@ -1043,7 +1043,7 @@
     },
     {
       "id": "gdl-90e-12",
-      "episodeNumber": "90E-12",
+      "episodeNumber": "E12",
       "titles": {
         "CN": "社交系统：公会、PvP 与社会化分工——他人即地狱，也是天堂",
         "EN": "Social Systems — Guilds and PvP",
@@ -1053,7 +1053,7 @@
     },
     {
       "id": "gdl-90e-13",
-      "episodeNumber": "90E-13",
+      "episodeNumber": "E13",
       "titles": {
         "CN": "商业化设计：F2P、扭蛋与通行证——如何体面地让玩家掏钱？",
         "EN": "Monetization — F2P, Gacha, and Passes",
@@ -1063,7 +1063,7 @@
     },
     {
       "id": "gdl-90e-14",
-      "episodeNumber": "90E-14",
+      "episodeNumber": "E14",
       "titles": {
         "CN": "长线运营：数据驱动与版本迭代——让游戏“永生”的引擎",
         "EN": "Live Ops — Data and Iteration",

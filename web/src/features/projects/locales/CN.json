@@ -1,5 +1,9 @@
 {
     "projects.notAvailable": "N/A",
     "projects.unknown": "Unknown",
-    "home.allProjects": "全部项目"
+    "home.allProjects": "全部项目",
+    "collection.name": "名称",
+    "collection.summary": "摘要",
+    "collection.time": "时间",
+    "collection.theme": "主题"
 }

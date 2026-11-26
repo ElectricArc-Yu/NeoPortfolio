@@ -1,5 +1,9 @@
 {
     "projects.notAvailable": "N/A",
     "projects.unknown": "Unknown",
-    "home.allProjects": "すべてのプロジェクト"
+    "home.allProjects": "すべてのプロジェクト",
+    "collection.name": "名前",
+    "collection.summary": "概要",
+    "collection.time": "期間",
+    "collection.theme": "テーマ"
 }

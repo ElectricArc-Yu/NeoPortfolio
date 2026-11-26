@@ -19,5 +19,10 @@
   "publisher": "None",
   "impactFactor": "0",
   "preprintUrl": "",
-  "externalUrl": ""
+  "externalUrl": "",
+  "summaries": {
+    "CN": "从系统侧构建的 7 维、28 子维度分类法。每个维度都对应设计者能改的规则或内容，用来把玩家反馈定位到可以干预的机制上。",
+    "EN": "A taxonomy of 7 dimensions and 28 sub-dimensions, built from the system side. Every dimension maps to rules or content a designer can change, so player feedback can be traced to mechanisms you can act on.",
+    "JA": "システム側から構築した7次元・28下位次元の分類体系。各次元はデザイナーが変更できるルールやコンテンツに対応し、プレイヤーのフィードバックを介入可能な仕組みに結びつける。"
+  }
 }

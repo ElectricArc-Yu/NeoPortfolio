@@ -1,0 +1,141 @@
+.page {
+    max-width: 880px;
+}
+
+.empty {
+    color: var(--ink-3);
+}
+
+.list {
+    list-style: none;
+    border-top: 1px solid var(--line);
+}
+
+.list > li {
+    border-bottom: 1px solid var(--line);
+}
+
+.row {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+    width: 100%;
+    padding: 0.95rem 0.6rem;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    text-align: left;
+    color: inherit;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.row:hover {
+    background: var(--wash-sky);
+}
+
+.icon {
+    align-self: center;
+    color: var(--ink-3);
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    min-width: 0;
+}
+
+.title {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.draft {
+    margin-left: 0.5rem;
+    padding: 0 0.45rem;
+    border-radius: 999px;
+    border: 1px dashed var(--line-strong);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: 0.72rem;
+    color: var(--ink-3);
+}
+
+.summary {
+    font-size: 0.88rem;
+    color: var(--ink-2);
+}
+
+.meta {
+    font-size: 0.82rem;
+    color: var(--ink-3);
+    white-space: nowrap;
+}
+
+/* ---------- Overlay ---------- */
+
+.overlay {
+    width: min(920px, calc(100vw - 2rem));
+    height: auto;
+    max-height: 90vh;
+}
+
+.overlayBody {
+    display: flex;
+    justify-content: center;
+    padding: 0.75rem 2rem 2rem;
+    overflow-y: auto;
+    max-height: calc(90vh - 5rem);
+}
+
+.openPage {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-left: auto;
+    margin-right: 0.75rem;
+    padding: 0.35rem 0.85rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    color: var(--ink-2);
+    white-space: nowrap;
+}
+
+.openPage:hover {
+    color: var(--sky-deep);
+    border-color: rgba(var(--sky-rgb), 0.5);
+}
+
+/* ---------- Standalone page ---------- */
+
+.standalone {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 46rem;
+}
+
+.back {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--ink-3);
+}
+
+.back:hover {
+    color: var(--sky);
+}
+
+@media (max-width: 720px) {
+    .row {
+        grid-template-columns: auto minmax(0, 1fr);
+    }
+
+    .meta {
+        grid-column: 2;
+    }
+}

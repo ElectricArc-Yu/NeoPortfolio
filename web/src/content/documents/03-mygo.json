@@ -19,5 +19,10 @@
   "publisher": "None",
   "impactFactor": "0",
   "preprintUrl": "",
-  "externalUrl": ""
+  "externalUrl": "",
+  "summaries": {
+    "CN": "四层（Mooring / Yardstick / Generation / Outcome）加四条分析路线，描述设计者和参与者如何正向生成、反向诊断同一个系统。",
+    "EN": "Four layers (Mooring, Yardstick, Generation, Outcome) and four analytical routes, describing how designers and participants build the same system forward and diagnose it in reverse.",
+    "JA": "4つの層（Mooring / Yardstick / Generation / Outcome）と4つの分析ルートで、デザイナーと参加者が同じシステムを順方向に生成し、逆方向に診断する過程を記述する。"
+  }
 }

@@ -166,3 +166,38 @@
         font-size: 1rem;
     }
 }
+
+/* ---------- Compact: home grid tile ---------- */
+
+.compact .body {
+    padding: 0.85rem 1rem 1rem;
+}
+
+.compact .title {
+    font-size: 1.05rem;
+}
+
+.compact .metric {
+    font-size: 0.8rem;
+}
+
+.compact .rule {
+    margin: 0.4rem 0 0.5rem;
+}
+
+.compact .description {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.compact .tags {
+    padding-top: 0.75rem;
+}
+
+.compact .placeholder {
+    font-size: 1.5rem;
+}

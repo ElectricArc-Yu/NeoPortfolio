@@ -1,12 +1,16 @@
 import type { ComponentType } from 'react';
 import type { LucideIcon } from 'lucide-react';
-import { Briefcase, FileText, LayoutGrid, Library, Mail, Play, Users } from 'lucide-react';
+import { BookOpenText, Briefcase, FileStack, FileText, GraduationCap, LayoutGrid, Library, Mail, Play, Users } from 'lucide-react';
 
 // Static imports on purpose: every page ships in the main bundle so the
 // boot sequence can preload everything once, in a fixed order.
 import Home from '@/features/projects/Home';
 import ProjectDetail from '@/features/projects/ProjectDetail';
 import Resume from '@/features/resume/Resume';
+import Academic from '@/features/academic/Academic';
+import WorkExamples from '@/features/work-examples/WorkExamples';
+import Docs from '@/features/docs/Docs';
+import DocPage from '@/features/docs/DocPage';
 import Media from '@/features/media/Media';
 import Documents from '@/features/documents/Documents';
 import Services from '@/features/services/Services';
@@ -28,10 +32,15 @@ export interface PageRoute {
 /** Single source of truth for pages: routing, navbar order and page titles. */
 export const PAGE_ROUTES: PageRoute[] = [
     { key: 'home', path: '', component: Home, nav: { icon: LayoutGrid, labelKey: 'Portfolio' }, enabled: true },
+    { key: 'workExamples', path: 'work-examples', component: WorkExamples, nav: { icon: FileStack, labelKey: 'Work Examples' }, enabled: true },
     { key: 'services', path: 'services', component: Services, nav: { icon: Briefcase, labelKey: 'Services' }, enabled: true },
     { key: 'resume', path: 'resume', component: Resume, nav: { icon: FileText, labelKey: 'Resume' }, enabled: true },
-    { key: 'documents', path: 'documents', component: Documents, nav: { icon: Library, labelKey: 'Paper Work' }, enabled: true },
-    { key: 'media', path: 'media', component: Media, nav: { icon: Play, labelKey: 'Media' }, enabled: true },
+    { key: 'academic', path: 'academic', component: Academic, nav: { icon: GraduationCap, labelKey: 'Academic' }, enabled: true },
+    // The document list is a working page: only in development. Single documents stay public (Work Examples opens them).
+    { key: 'docs', path: 'docs', component: Docs, nav: { icon: BookOpenText, labelKey: 'Docs' }, enabled: import.meta.env.DEV },
+    { key: 'doc', path: 'docs/:id', component: DocPage, enabled: true },
+    { key: 'documents', path: 'documents', component: Documents, nav: { icon: Library, labelKey: 'Paper Work' }, enabled: false },
+    { key: 'media', path: 'media', component: Media, nav: { icon: Play, labelKey: 'Media' }, enabled: false },
     { key: 'community', path: 'community', component: Community, nav: { icon: Users, labelKey: 'Community' }, enabled: true },
     { key: 'contact', path: 'contact', component: Contact, nav: { icon: Mail, labelKey: 'Contact Me' }, enabled: true },
     { key: 'project', path: 'project/:id', component: ProjectDetail, enabled: true },

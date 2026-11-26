@@ -179,5 +179,16 @@
   "High Contrast": "高对比度",
   "Download Resume": "下载简历",
   "Download Academic": "下载学术简历",
-  "Download Professional": "下载职业简历"
+  "Download Professional": "下载职业简历",
+  "Academic": "学术",
+  "page.academic.title": "学术研究",
+  "page.academic.subtitle": "从系统侧研究玩家为什么进入、留下和离开一个游戏系统。",
+  "Under review": "审稿中",
+  "Manuscript in preparation": "手稿准备中",
+  "Work Examples": "作品样例",
+  "page.workExamples.title": "作品样例",
+  "Docs": "文档",
+  "page.docs.title": "文档",
+  "page.docs.subtitle": "整理后可公开的设计稿与文档，可在浮窗中阅读，也可单独打开。",
+  "Owner": "Owner"
 }

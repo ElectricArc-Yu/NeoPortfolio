@@ -8,8 +8,8 @@ export type TitleFormat = 'GlobalPage' | 'PageGlobal' | 'GlobalOnly' | 'PageOnly
 
 export const site = {
     /** Label text: `status.<SiteStatus>` */
-    status: 'Launched' as SiteStatus,
-    autoOutdatedDate: '2026-06-30',
+    status: 'WIP' as SiteStatus,
+    autoOutdatedDate: '2027-12-31',
     statusColors: {
         WIP: '#f59e0b',
         Launched: '#10b981',

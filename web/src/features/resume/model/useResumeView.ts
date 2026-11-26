@@ -45,6 +45,8 @@ export interface TimelineRowView {
     roles: RoleView[];
     /** Opens the collection modal (group rows only). */
     onOpen?: () => void;
+    /** Project rows link to the project page unless the project has none. */
+    linked?: boolean;
 }
 
 export interface ProjectCardView {
@@ -91,6 +93,10 @@ export function useResumeView() {
         about: l(resumeData.about),
         email: site.contact.email,
         phone: resumeData.header.phone,
+        links: (resumeData.header.links ?? []).flatMap(link => {
+            const url = l(link.urls);
+            return url ? [{ label: l(link.labels) ?? url, url }] : [];
+        }),
     };
 
     const experience: ExperienceView[] = resumeData.experience.map(job => ({
@@ -115,7 +121,6 @@ export function useResumeView() {
         inProgress: edu.status === 1,
     }));
 
-    const cta = resumeData.cta ? { link: resumeData.cta.link, text: l(resumeData.cta.texts) } : null;
 
     const toRoleViews = (roles: string[]): RoleView[] => roles.map(name => ({ name, tag: getRoleTag(name) }));
 
@@ -143,6 +148,7 @@ export function useResumeView() {
             title: l(p.timelineTitles) || l(p.titles),
             typeLabel: t(p.type || 'Commercial'),
             roles: toRoleViews(p.role ?? []),
+            linked: !p.legacy,
         };
     });
 
@@ -170,7 +176,6 @@ export function useResumeView() {
         skills,
         education,
         offerLabel: t('resume.offerReceived'),
-        cta,
         filters: TIMELINE_FILTERS,
         filter,
         setFilter,

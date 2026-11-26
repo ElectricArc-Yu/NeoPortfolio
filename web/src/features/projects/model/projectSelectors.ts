@@ -24,17 +24,18 @@ export interface HomeSections {
     commercial: Project[];
     personal: Project[];
     collections: Record<ProjectCollection, Project[]>;
-    archive: Project[];
+    /** Every project, most recently finished first. */
+    all: Project[];
 }
 
 /**
  * Splits projects into the home page's blocks: the hand-picked (`featured`) commercial and
- * personal cards, the two collections, and a list of every other standalone project.
+ * personal cards (collection entries included), the two collections, and the list of every project.
  */
 export function selectHomeSections(items: readonly Project[]): HomeSections {
     const sorted = sortByShowPriority(items);
-    const standalone = sorted.filter(p => !p.collection);
-    const featured = standalone.filter(p => p.featured);
+    // A featured entry gets a card even when it also belongs to a collection.
+    const featured = sorted.filter(p => p.featured);
     return {
         commercial: featured.filter(p => p.type === 'Commercial'),
         personal: featured.filter(p => p.type !== 'Commercial'),
@@ -42,8 +43,19 @@ export function selectHomeSections(items: readonly Project[]): HomeSections {
             jam: sorted.filter(p => p.collection === 'jam'),
             tools: sorted.filter(p => p.collection === 'tools'),
         },
-        archive: standalone.filter(p => !p.featured),
+        all: sortByLatest(sorted.filter(p => !p.unlisted)),
     };
+}
+
+/** The date a project is sorted by: its end date ("Present" counts as now), else its start date. */
+export function latestDate(project: Project): string {
+    const end = project.endDate === 'Present' ? '9999.99' : project.endDate;
+    return end || project.startDate || '';
+}
+
+/** Most recently finished first. Does not mutate the input. */
+export function sortByLatest<T extends Project>(items: readonly T[]): T[] {
+    return [...items].sort((a, b) => latestDate(b).localeCompare(latestDate(a)));
 }
 
 /** The year a project started, or an empty string. */

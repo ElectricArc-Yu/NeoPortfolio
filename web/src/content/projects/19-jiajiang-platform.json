@@ -5,8 +5,8 @@
     "EN": "Intranet Real Estate Platform",
     "JA": "不動産登記情報管理プラットフォーム"
   },
+  "legacy": true,
   "type": "Commercial",
-  "collection": "tools",
   "showPriority": 5,
   "engine": "Other",
   "gameType": "Web Site",
@@ -30,9 +30,9 @@
     "JA": "Web (イントラネット)"
   },
   "durations": {
-    "CN": "2022.06 - 2022.10",
-    "EN": "Jun 2022 - Oct 2022",
-    "JA": "2022年6月 - 2022年10月"
+    "CN": "2022.06 – 2022.10",
+    "EN": "2022.06 – 2022.10",
+    "JA": "2022.06 – 2022.10"
   },
   "startDate": "2022.06",
   "endDate": "2022.10",
@@ -43,9 +43,9 @@
   },
   "sales": "1 Unit",
   "teamSizes": {
-    "CN": "3人",
-    "EN": "3 People",
-    "JA": "3名"
+    "CN": "3 人",
+    "EN": "3 people",
+    "JA": "3人"
   },
   "images": [],
   "links": []

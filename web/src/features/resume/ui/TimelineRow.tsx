@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { Layers } from 'lucide-react';
 import type { RoleTag } from '../model/timeline';
 import type { RoleView, TimelineRowView } from '../model/useResumeView';
 import styles from '../Resume.module.css';
@@ -26,6 +27,10 @@ interface TimelineRowProps {
 const TimelineRowContent: React.FC<TimelineRowProps> = ({ row, collectionLabel }) => (
     <div className={styles.projectRowContent}>
         <div className={styles.projectMainInfo}>
+            {/* Collections get a stack marker; other rows keep the same slot so dates line up. */}
+            <span className={styles.rowMarker} aria-hidden="true">
+                {row.kind === 'group' && <Layers size={15} />}
+            </span>
             <span className={styles.projectDate}>
                 {row.startDate} {row.endLabel ? `- ${row.endLabel}` : ''}
             </span>
@@ -39,16 +44,20 @@ const TimelineRowContent: React.FC<TimelineRowProps> = ({ row, collectionLabel }
     </div>
 );
 
-/** A project links to its page; a collection opens its modal. */
+/** A project links to its page (old work has none); a collection opens its modal. */
 const TimelineRow: React.FC<TimelineRowProps> = (props) =>
     props.row.kind === 'group' ? (
         <div className={`${styles.projectRow} ${styles.groupRow}`} onClick={props.row.onOpen}>
             <TimelineRowContent {...props} />
         </div>
-    ) : (
+    ) : props.row.linked ? (
         <Link to={`/project/${props.row.id}`} className={styles.projectRow}>
             <TimelineRowContent {...props} />
         </Link>
+    ) : (
+        <div className={styles.projectRow}>
+            <TimelineRowContent {...props} />
+        </div>
     );
 
 export default TimelineRow;

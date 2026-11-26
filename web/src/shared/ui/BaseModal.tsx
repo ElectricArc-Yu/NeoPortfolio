@@ -1,4 +1,5 @@
 import React, { useEffect, useCallback } from 'react';
+import { createPortal } from 'react-dom';
 import { X } from 'lucide-react';
 import styles from './BaseModal.module.css';
 import classNames from 'classnames';
@@ -50,7 +51,8 @@ const BaseModal: React.FC<BaseModalProps> = ({
         };
     }, [handleKeyDown, lockBodyScroll]);
 
-    return (
+    // Rendered into <body>: page wrappers are transformed, which would pin a fixed overlay to the page instead of the viewport.
+    return createPortal(
         <div
             className={classNames(styles.container, overlayClassName)}
         >
@@ -95,7 +97,8 @@ const BaseModal: React.FC<BaseModalProps> = ({
                     {children}
                 </div>
             </dialog>
-        </div>
+        </div>,
+        document.body,
     );
 };
 

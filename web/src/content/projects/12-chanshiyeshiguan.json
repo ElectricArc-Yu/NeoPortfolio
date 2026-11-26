@@ -17,7 +17,7 @@
     "Unity",
     "C#"
   ],
-  "thumbnail": "/assets/images/ChanShiGuanYeShiGuan.png",
+  "thumbnail": "/assets/projects/chanshiyeshiguan/ChanShiGuanYeShiGuan.png",
   "shortDescriptions": {
     "CN": "2D俯视角Roguelike RPG，负责实体交互、合成机制与数据驱动配置的代码实现。",
     "EN": "Top-down 2D Roguelike RPG; contributed entity interactions, crafting systems, and data-driven configuration.",
@@ -31,20 +31,20 @@
   },
   "durations": {
     "CN": "2024.05",
-    "EN": "May 2024",
-    "JA": "2024年5月"
+    "EN": "2024.05",
+    "JA": "2024.05"
   },
   "startDate": "2024.05",
   "endDate": "2024.05",
   "teamSizes": {
     "CN": "10+ 人",
-    "EN": "10+ People",
-    "JA": "10名以上"
+    "EN": "10+ people",
+    "JA": "10人以上"
   },
   "images": [
-    "/assets/images/ChanShiGuanYeShiGuan.png",
-    "/assets/images/CSYSG_01.png",
-    "/assets/images/CSYSG_02.png"
+    "/assets/projects/chanshiyeshiguan/ChanShiGuanYeShiGuan.png",
+    "/assets/projects/chanshiyeshiguan/CSYSG_01.png",
+    "/assets/projects/chanshiyeshiguan/CSYSG_02.png"
   ],
   "links": [
     {

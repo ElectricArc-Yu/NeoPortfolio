@@ -1,54 +1,38 @@
 import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, it, expect, vi } from 'vitest';
-import ProjectDetail from '../src/pages/ProjectDetail';
-import { LanguageProvider } from '../src/context/LanguageContext';
+import ProjectDetail from '@/features/projects/ProjectDetail';
+import { LanguageProvider } from '@/i18n/LanguageProvider';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import React from 'react';
 
-// Mock siteConfig
-vi.mock('../src/data/siteConfig', () => ({
-    siteConfig: {
-        i18n: {
-            defaultLanguage: 'EN',
-            languages: [
-                { code: 'EN', label: 'English' },
-                { code: 'CN', label: '简体中文' }
-            ]
-        },
-        pages: {},
-        brand: {
-            titles: { EN: 'Portfolio' },
-            titleFormat: 'GlobalPage'
-        }
-    }
-}));
+/** framer-motion stand-in: animation props are passed through and ignored. */
+type MotionProps = React.PropsWithChildren<Record<string, unknown>>;
 
-// Mock translations
-vi.mock('../src/data/translations', () => ({
-    translations: {
-        EN: {
-            'Project Role': 'Project Role',
-            'Tech Stack': 'Tech Stack'
-        },
-        CN: {}
-    }
+// Mock UI messages
+vi.mock('@/i18n/languages', async () =>
+    (await import('./helpers/i18nMock')).languagesModule({
+    EN: {
+        'Project Role': 'Project Role',
+        'Tech Stack': 'Tech Stack'
+    },
+    CN: {}
 }));
 
 // Mock Framer Motion
 vi.mock('framer-motion', () => ({
     motion: {
-        div: ({ children, ...props }: any) => <div {...props}>{children}</div>,
-        header: ({ children, ...props }: any) => <header {...props}>{children}</header>,
-        aside: ({ children, ...props }: any) => <aside {...props}>{children}</aside>,
-        h1: ({ children, ...props }: any) => <h1 {...props}>{children}</h1>,
+        div: ({ children, ...props }: MotionProps) => <div {...props}>{children}</div>,
+        header: ({ children, ...props }: MotionProps) => <header {...props}>{children}</header>,
+        aside: ({ children, ...props }: MotionProps) => <aside {...props}>{children}</aside>,
+        h1: ({ children, ...props }: MotionProps) => <h1 {...props}>{children}</h1>,
     },
     useScroll: () => ({ scrollYProgress: 0 }),
     useTransform: () => 0,
-    AnimatePresence: ({ children }: any) => <>{children}</>,
+    AnimatePresence: ({ children }: { children?: React.ReactNode }) => <>{children}</>,
 }));
 
 // Mock Data
-vi.mock('../src/data/projects', () => ({
+vi.mock('@/content', () => ({
     projects: [
         {
             id: 'test-project',

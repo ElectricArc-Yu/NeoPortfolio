@@ -1,0 +1,43 @@
+{
+  "_comment": "Copy to NN-<id>.json. Use episodes for a video-series, podcastEpisodes for a podcast-series. Unpublished episodes: isPublished false + scheduledDate, links may be empty. Label convention: a label starting with %X% (R,P,G,Y,B,K,O) is drawn with that color. Keys starting with _ are notes; delete them.",
+  "id": "my-series",
+  "seriesNames": { "CN": "系列名", "EN": "Series Name", "JA": "シリーズ名" },
+  "type": "video-series",
+  "_type": "video-series | podcast-series",
+  "seriesBadges": ["Video", "Article"],
+  "languages": ["CN"],
+  "descriptions": { "CN": "系列简介", "EN": "Series summary", "JA": "シリーズ概要" },
+  "thumbnail": "/assets/images/MySeries.png",
+  "mainLinks": [
+    { "platform": "Bilibili", "urls": { "CN": "https://space.bilibili.com/..." } }
+  ],
+  "episodes": [
+    {
+      "id": "my-series-01",
+      "episodeNumber": "01",
+      "type": ["video", "article"],
+      "titles": { "CN": "第一期", "EN": "Episode 1", "JA": "第1回" },
+      "descriptions": { "CN": "本期简介", "EN": "Episode summary", "JA": "概要" },
+      "date": "2025.01",
+      "duration": "20:00",
+      "thumbnail": "/assets/images/MySeries_01.png",
+      "links": [
+        { "platform": "Bilibili", "urls": { "CN": "https://www.bilibili.com/video/..." }, "labels": { "CN": "%B%Bilibili" } }
+      ],
+      "_platform": "Bilibili | YouTube | XiaoYuZhou | Gcores | GameRes | Podcast | Local | Other"
+    },
+    {
+      "id": "my-series-02",
+      "episodeNumber": "02",
+      "titles": { "CN": "待发布的标题", "EN": "Unreleased Title" },
+      "date": "",
+      "isPublished": false,
+      "scheduledDate": "2025.03",
+      "links": []
+    }
+  ],
+  "podcastEpisodes": [
+    { "id": "my-podcast-01", "episodeNumber": "01", "titles": { "CN": "播客第一期", "EN": "Podcast Episode 1" } }
+  ],
+  "episodesCount": 2
+}

@@ -1,0 +1,157 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+    position: relative;
+    padding: 3.5rem 0 1rem;
+    overflow: hidden;
+}
+
+.heroName {
+    font-size: clamp(2.6rem, 6vw, 4rem);
+    letter-spacing: 0.06em;
+    line-height: 1.15;
+}
+
+.heroRole {
+    margin-top: 0.5rem;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(1.1rem, 3.2vw, 1.9rem);
+    color: var(--coral);
+    white-space: nowrap;
+}
+
+.heroFacts {
+    display: inline-block;
+    margin-top: 1.25rem;
+    padding: 0.55rem 1.1rem;
+    border-radius: 14px;
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--ink);
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+    display: flex;
+    flex-direction: column;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+@media (max-width: 720px) {
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* ---------- Collections ---------- */
+
+.collection {
+    --card-hue: var(--sky);
+    padding: 1.5rem 1.5rem 1.25rem;
+    border-radius: var(--border-radius-md);
+    background:
+        radial-gradient(18rem 10rem at 100% 0%, color-mix(in srgb, var(--card-hue) 12%, transparent), transparent 70%),
+        var(--surface);
+    box-shadow: var(--shadow-card);
+}
+
+.collectionTitle {
+    font-size: 1.15rem;
+    margin-bottom: 0.75rem;
+}
+
+.collectionList li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.5rem 0;
+    border-top: 1px solid var(--line);
+    font-size: 0.95rem;
+}
+
+.collectionList a {
+    color: var(--ink);
+}
+
+.collectionList a:hover {
+    color: var(--card-hue);
+}
+
+.collectionList span {
+    color: var(--ink-3);
+    font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Archive ---------- */
+
+.archive {
+    border-top: 1px solid var(--line);
+}
+
+.archive li {
+    border-bottom: 1px solid var(--line);
+}
+
+.archiveRow {
+    display: grid;
+    grid-template-columns: 4rem minmax(9rem, 14rem) 1fr;
+    align-items: baseline;
+    gap: 1.25rem;
+    padding: 0.9rem 0.5rem;
+    transition: background-color 0.2s ease;
+}
+
+.archiveRow:hover {
+    background: var(--surface);
+}
+
+.archiveYear {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--ink-3);
+    font-variant-numeric: tabular-nums
+}
+
+.archiveTitle {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.archiveDesc {
+    color: var(--ink-2);
+    font-size: 0.92rem;
+}
+
+@media (max-width: 720px) {
+    .archiveRow {
+        grid-template-columns: 3.25rem 1fr;
+        gap: 0.25rem 0.75rem;
+    }
+
+    .archiveDesc {
+        grid-column: 2;
+    }
+}
+
+.stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}

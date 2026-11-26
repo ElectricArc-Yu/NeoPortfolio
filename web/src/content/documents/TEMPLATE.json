@@ -1,0 +1,36 @@
+{
+  "_comment": "Copy to NN-<id>.json. category decides which fields apply: GDD → gddType, url (PDF), targetPositions; Paper → publisher, paperType, journal, impactFactor, preprintUrl, externalUrl; Lecture → lectureType, venue, duration, deckUrl, externalUrl. Remove fields that don't apply. Keys starting with _ are notes; delete them.",
+  "id": "my-document",
+  "titles": { "CN": "文档标题", "EN": "Document Title", "JA": "ドキュメント名" },
+  "date": "2025.01",
+  "_date": "YYYY.MM or YYYY.MM.DD; leave out for unpublished papers (they then list first)",
+  "descriptions": { "CN": "摘要", "EN": "Abstract", "JA": "概要" },
+  "category": "GDD",
+  "_category": "GDD | Paper | Lecture",
+  "originalLangs": "CN",
+  "_originalLangs": "language code shorthand (CN, EN, JA, KR, FR, DE, ES) or a { CN, EN, JA } object",
+  "lengths": "12",
+  "_lengths": "a page count like \"12\" (rendered as 12 Pages / 12页), free text like \"45 min\", or a { CN, EN, JA } object",
+  "isInternal": true,
+  "_isInternal": "true = opens url (PDF) in the in-site viewer; false = opens externalUrl",
+  "url": "/assets/docs/MyDoc.pdf",
+  "externalUrl": "",
+
+  "gddType": "GDD",
+  "_gddType": "GDD only: Test | Analysis | Methodology | GDD",
+  "targetPositions": { "CN": "系统策划", "EN": "System Designer", "JA": "システムプランナー" },
+
+  "publisher": "None",
+  "_publisher": "IEEE | ACM | Springer | Elsevier | Wiley | Nature | Science | Taylor & Francis | Oxford | Cambridge | IOP | GDC | None",
+  "paperType": "Paper",
+  "_paperType": "Paper only: Letter | Paper | Full Paper | Preprint | Technical Report",
+  "journal": "",
+  "impactFactor": "",
+  "preprintUrl": "",
+
+  "lectureType": "Conference",
+  "_lectureType": "Lecture only: Lecture | Conference",
+  "venue": "Games for Change (G4C)",
+  "duration": "45 min",
+  "deckUrl": "https://example.com/deck"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "tsab",
+  "titles": {
+    "CN": "A System-Anchored Perceptual Taxonomy for Participatory Systems",
+    "EN": "A System-Anchored Perceptual Taxonomy for Participatory Systems",
+    "JA": "A System-Anchored Perceptual Taxonomy for Participatory Systems"
+  },
+  "descriptions": {
+    "CN": "参与式系统长期面临分析困境：宏观心理学理论具备解释力但缺乏可操作设计所需的工程颗粒度；而微观实证模型虽优化了预测精度，却难以解释参与者流失的根本原因或指导设计干预。为弥合这一差距，本研究提出了系统架构与行为分类学（TSAB）：一套包含7个主维度和28个子维度的本体论分类体系，完全从系统侧构建以确保每个维度均对应可通过规则和内容调控的机制。该分类法源自“2×3+1”架构，交叉了物理与心理两种影响模态与成功、失败、结果无关三种触发情境，并补充了独立的时间维度。TSAB将以参与者为中心的构念重新锚定在可干预的系统层功能可供性上，为游戏及软件系统的体验诊断与设计改良提供了通用的分类框架。",
+    "EN": "Participatory systems---bounded dynamic systems defined by explicit rule sets within which participants interact while retaining conditional freedom to enter and exit---pose a persistent analytical challenge: macro-level psychological theories (e.g., Self-Determination Theory, Flow Theory) provide explanatory power but lack the engineering granularity required for actionable system design, whereas micro-level empirical models optimise predictive accuracy yet offer limited insight into why participants disengage or what designers should intervene upon. To bridge this gap, the present study proposes the Taxonomy of System Architecture and Behaviour (TSAB): an ontological taxonomy comprising 7 primary dimensions and 28 sub-dimensions, constructed from the system side to ensure that every dimension corresponds to a mechanism controllable through system rules and content. The taxonomy is derived from a 2 * 3 + 1 architecture that crosses two modalities of influence (physical and mental) with three eliciting conditions (success, failure, and outcome-independent), supplemented by an independent temporal dimension. Dimensions are developed through a hybrid inductive--deductive method, guided by four exclusion rules and four merging rules that enforce conceptual independence, interventionability, and analytical boundary clarity. Drawing upon and extending Prospect Theory, Cognitive Load Theory, Social Comparison Theory, Self-Determination Theory, and other foundational frameworks, TSAB re-grounds participant-centred constructs in system-level affordances amenable to design intervention. A case study demonstrates the framework's qualitative diagnostic capability by mapping unstructured player feedback onto specific dimensions, deriving directional interpretations, distinguishing boundary cases, and generating targeted intervention implications. The taxonomy is intended to serve as a foundational, domain-general diagnostic framework that preserves both interpretability and intervention feasibility while remaining extensible for subsequent operationalisation across diverse participatory system domains.",
+    "JA": "参加型システムにおいて、マクロな心理学理論は実行可能な設計粒度を欠き、ミクロな実証モデルは設計介入への示唆が限られていた。このギャップを埋めるため、本研究では「システム構造・行動分類学（TSAB）」を提案する。本分類学は7つの主次元と28のサブ次元から構成され、すべての次元がシステムルールとコンテンツを通じて制御可能なメカニズムに対応するよう構築されている。「2×3+1」構造に基づき、物理的・心理的影響と3つの生起条件を交差させ、独立した時間次元を付加。解釈可能性と介入可能性を両立させた領域横断的な診断基盤を提供する。"
+  },
+  "category": "Paper",
+  "paperType": "Full Paper",
+  "originalLangs": "EN",
+  "lengths": "10",
+  "isInternal": false,
+  "journal": "Under Review · IEEE Transactions on Games",
+  "publisher": "None",
+  "impactFactor": "0",
+  "preprintUrl": "",
+  "externalUrl": ""
+}

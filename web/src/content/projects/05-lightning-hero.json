@@ -1,0 +1,122 @@
+{
+  "id": "lightning-hero",
+  "mainProjectId": "netease-minecraft-mod",
+  "titles": {
+    "CN": "闪电英雄",
+    "EN": "Lightning Hero",
+    "JA": "ライトニング・ヒーロー"
+  },
+  "type": "Commercial",
+  "showPriority": 85,
+  "engine": "Python",
+  "gameType": [
+    "Role-playing"
+  ],
+  "role": [
+    "Lead Designer"
+  ],
+  "thumbnail": "/assets/images/LHCover.png",
+  "shortDescriptions": {
+    "CN": "极轻量变身模组。从新人程序的练手原型中发现其顺应市场需求，推动作为独立产品上线。仅 5 个技能但累计售出 100 万+ 份。",
+    "EN": "An ultra-light transformation mod. I spotted market demand in a new programmer's practice prototype and pushed it to release as a standalone product. Just 5 abilities, yet 1M+ copies sold.",
+    "JA": "超軽量の変身MOD。新人プログラマーの練習用プロトタイプに市場ニーズを見出し、単独製品としてのリリースを推進。スキルはわずか5種ながら累計100万本以上を販売。"
+  },
+  "sales": {
+    "CN": "100 万+ 份",
+    "EN": "1M+ copies",
+    "JA": "100万本以上"
+  },
+  "platforms": {
+    "CN": "网易我的世界",
+    "EN": "Minecraft (NetEase)",
+    "JA": "Minecraft（NetEase中国版）"
+  },
+  "durations": {
+    "CN": "2023.05（5 个工作日）",
+    "EN": "2023.05 (5 working days)",
+    "JA": "2023.05（5営業日）"
+  },
+  "startDate": "2023.05",
+  "endDate": "2023.05",
+  "teamSizes": {
+    "CN": "1 策划、1 美术、1 程序",
+    "EN": "1 designer, 1 artist, 1 programmer",
+    "JA": "企画1、アート1、プログラム1"
+  },
+  "prices": {
+    "CN": "¥6",
+    "EN": "$0.99",
+    "JA": "￥130"
+  },
+  "images": [
+    "/assets/images/LHCover.png"
+  ],
+  "video": "/assets/images/Lightning Hero.mp4",
+  "links": [
+    {
+      "labels": {
+        "CN": "发布页面",
+        "EN": "Release Page",
+        "JA": "リリースページ"
+      },
+      "urls": {
+        "CN": "https://resource-minecraft.h5.163.com/#/detail?id=4664383590833725456",
+        "EN": "https://resource-minecraft.h5.163.com/#/detail?id=4664383590833725456"
+      },
+      "type": "Release Page"
+    }
+  ],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "产品设计",
+        "EN": "Product design",
+        "JA": "プロダクト設計"
+      },
+      "percentage": 20
+    },
+    {
+      "labels": {
+        "CN": "提案及辩护",
+        "EN": "Pitching and defending the project",
+        "JA": "企画提案と立案の説得"
+      },
+      "percentage": 60
+    },
+    {
+      "labels": {
+        "CN": "其他业务",
+        "EN": "Other work",
+        "JA": "その他業務"
+      },
+      "percentage": 20
+    }
+  ],
+  "featured": true,
+  "team": [
+    {
+      "count": 1,
+      "labels": {
+        "CN": "策划",
+        "EN": "Designer",
+        "JA": "企画"
+      }
+    },
+    {
+      "count": 1,
+      "labels": {
+        "CN": "美术",
+        "EN": "Art",
+        "JA": "アート"
+      }
+    },
+    {
+      "count": 1,
+      "labels": {
+        "CN": "程序",
+        "EN": "Programming",
+        "JA": "プログラム"
+      }
+    }
+  ]
+}

@@ -1,14 +1,56 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,500;0,600;1,500;1,600&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&family=Noto+Serif+SC:wght@500;700&display=swap');
 
+/*
+ * Light, airy "summer afternoon" theme: white paper, pale sky and peach washes,
+ * floating cards with a soft blue-tinted shadow, serif headings with an italic
+ * English label, and a rotating set of accent hues (one per card / nav item).
+ */
 :root {
-  --bg-color: #0f1014;
-  --bg-secondary: #1a1c22;
-  --text-primary: #e0e0e0;
-  --text-secondary: #9aa0a6;
-  --accent-color: #4db6ac;
-  /* A softer Teal */
-  --accent-hover: #80cbc4;
-  --font-family: 'JetBrains Mono', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  /* Paper and ink */
+  --paper: #f8fbfc;
+  --surface: #ffffff;
+  --ink: #1f2d36;
+  --ink-rgb: 31, 45, 54;
+  --ink-2: #4c5b66;
+  --ink-3: #8593a0;
+  --line: rgba(31, 45, 54, 0.08);
+  --line-strong: rgba(31, 45, 54, 0.16);
+
+  /* Accents */
+  --sky: #2f95ba;
+  --sky-rgb: 47, 149, 186;
+  --sky-deep: #217a9b;
+  --mint: #7fd6d3;
+  --coral: #ee6f51;
+  --peach: #ffc3a8;
+  --wash-sky: #eef8fa;
+  --wash-peach: #fff1ea;
+
+  /* Rotating hues, used one per card / nav item (like a series of title logos). */
+  --hue-1: #2f95ba;
+  --hue-2: #ee6f51;
+  --hue-3: #3aa58f;
+  --hue-4: #e0607e;
+  --hue-5: #d99a2b;
+  --hue-6: #5b7fd6;
+
+  --shadow-card: 0 0 3px rgba(0, 78, 162, 0.14), 0 0 22px rgba(0, 78, 162, 0.08);
+  --shadow-lift: 0 0 3px rgba(0, 78, 162, 0.16), 0 10px 34px rgba(0, 78, 162, 0.14);
+
+  /* Type */
+  --font-display: 'Cormorant Infant', 'Noto Serif SC', 'Noto Serif JP', serif;
+  --font-serif: 'Noto Serif SC', 'Noto Serif JP', 'Cormorant Infant', serif;
+  --font-sans: 'Figtree', 'Noto Sans SC', 'Noto Sans JP', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Legacy names, kept so every page picks up the theme. */
+  --bg-color: var(--paper);
+  --bg-secondary: var(--surface);
+  --text-primary: var(--ink);
+  --text-secondary: var(--ink-2);
+  --accent-color: var(--sky);
+  --accent-hover: var(--sky-deep);
+  --font-family: var(--font-sans);
 
   --spacing-sm: 0.5rem;
   --spacing-md: 1rem;
@@ -16,8 +58,17 @@
   --spacing-xl: 4rem;
 
   --border-radius-sm: 6px;
-  --border-radius-md: 12px;
-  --border-radius-lg: 20px;
+  --border-radius-md: 10px;
+  --border-radius-lg: 16px;
+
+  --rail-width: 232px;
+
+  color-scheme: light;
+}
+
+:lang(ja) {
+  --font-serif: 'Noto Serif JP', 'Noto Serif SC', 'Cormorant Infant', serif;
+  --font-sans: 'Figtree', 'Noto Sans JP', 'Noto Sans SC', system-ui, sans-serif;
 }
 
 * {
@@ -27,22 +78,25 @@
 }
 
 body {
-  font-family: var(--font-family);
-  background-color: var(--bg-color);
+  font-family: var(--font-sans);
+  background-color: var(--paper);
   background-image:
-    radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%),
-    radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 0.1) 0, transparent 50%),
-    radial-gradient(at 100% 0%, hsla(339, 49%, 30%, 0.1) 0, transparent 50%);
+    radial-gradient(60rem 40rem at 100% 0%, var(--wash-sky) 0, transparent 70%),
+    radial-gradient(50rem 36rem at 0% 100%, var(--wash-peach) 0, transparent 70%);
   background-attachment: fixed;
-  color: var(--text-primary);
-  line-height: 1.6;
+  color: var(--ink);
+  line-height: 1.7;
+  font-variant-numeric: lining-nums;
   -webkit-font-smoothing: antialiased;
-
-  /* Prevent text selection */
   -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
 }
 
 a {
@@ -54,20 +108,72 @@ ul {
   list-style: none;
 }
 
-/* Custom Scrollbar */
+:focus-visible {
+  outline: 2px solid var(--sky);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: rgba(var(--sky-rgb), 0.18);
+}
+
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--bg-color);
+  background: transparent;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #333;
+  background: rgba(var(--ink-rgb), 0.16);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #555;
+  background: rgba(var(--ink-rgb), 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- High contrast (glasses button in the rail) ---------- */
+:root[data-contrast='high'] {
+  --paper: #ffffff;
+  --surface: #ffffff;
+  --ink: #000000;
+  --ink-rgb: 0, 0, 0;
+  --ink-2: #111111;
+  --ink-3: #2e2e2e;
+  --line: rgba(0, 0, 0, 0.3);
+  --line-strong: rgba(0, 0, 0, 0.6);
+  --sky: #005878;
+  --sky-rgb: 0, 88, 120;
+  --sky-deep: #00435c;
+  --coral: #a3301a;
+  --hue-1: #005878;
+  --hue-2: #a3301a;
+  --hue-3: #0b5e4c;
+  --hue-4: #9c1f45;
+  --hue-5: #7a4f00;
+  --hue-6: #2d4aa0;
+  --wash-sky: #ffffff;
+  --wash-peach: #ffffff;
+  --shadow-card: 0 0 0 1.5px rgba(0, 0, 0, 0.75);
+  --shadow-lift: 0 0 0 2px #000000;
+}
+
+:root[data-contrast='high'] body {
+  background-image: none;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+:root[data-contrast='high'] * {
+  text-shadow: none !important;
 }

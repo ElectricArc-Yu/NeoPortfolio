@@ -1,0 +1,319 @@
+{
+  "header": {
+    "names": {
+      "CN": "于陈浩然",
+      "EN": "Yu Chenhaoran",
+      "JA": "于 陳浩然"
+    },
+    "email": "yuchenhaoran@prelude.games",
+    "roles": {
+      "CN": "玩法与系统策划",
+      "EN": "Designer · Gameplay & System",
+      "JA": "ゲームプレイ・システムデザイナー"
+    },
+    "links": [
+      {
+        "labels": {
+          "CN": "GitHub",
+          "EN": "GitHub",
+          "JA": "GitHub"
+        },
+        "urls": {
+          "CN": "https://github.com/ElectricArc-Yu",
+          "EN": "https://github.com/ElectricArc-Yu"
+        }
+      },
+      {
+        "labels": {
+          "CN": "LinkedIn",
+          "EN": "LinkedIn",
+          "JA": "LinkedIn"
+        },
+        "urls": {
+          "CN": "https://linkedin.com/in/yuchenhaoran",
+          "EN": "https://linkedin.com/in/yuchenhaoran"
+        }
+      }
+    ]
+  },
+  "about": {
+    "CN": "我主攻玩法与系统策划。2019 年起以 Freelancer 身份远程接项目；2023 年在一家我的世界中国版模组公司任主策划，主导 3 款原创付费模组，累计售出 120 万+ 份；2024 年与之前的合作伙伴联合创办 Prelude Games，任创意总监；2026 年完成 4 篇研究论文手稿，并进入提赛德大学攻读游戏设计硕士。主要行事风格为方向未定时，用提案推动方向确认；方向确定后，文档先行，定期同步。",
+    "EN": "I specialise in gameplay and systems design. I have freelanced remotely since 2019. In 2023 I became lead designer at a Minecraft China Edition mod studio, leading three original paid mods to 1.2M+ copies sold. In 2024 I co-founded Prelude Games with former collaborators and became its creative director. In 2026 I completed four research manuscripts and began an MA in Games Design at Teesside University. Before a direction is set, I drive it with proposals; once it is set, I write the docs first and sync regularly.",
+    "JA": "ゲームプレイとシステムデザインを専門としています。2019年からフリーランスとしてリモートで案件を担当。2023年にMinecraft中国版のMOD制作会社でリードデザイナーを務め、オリジナル有料MOD 3作を主導し、累計120万本以上を販売。2024年に以前の協業者とPrelude Gamesを共同設立し、クリエイティブディレクターに就任。2026年に研究論文の原稿4本を完成させ、ティーズサイド大学大学院（ゲームデザイン）に進学。方向性が定まる前は企画提案で方向を固め、定まった後はドキュメントを先に整え、定期的に同期を取ります。"
+  },
+  "experience": [
+    {
+      "companies": {
+        "CN": "上海尤古多拉希尔科技有限公司",
+        "EN": "Prelude Games",
+        "JA": "Prelude Games (上海尤古多拉希尔科技)"
+      },
+      "roles": {
+        "CN": "联合创始人 / 创意总监",
+        "EN": "Co-Founder / Creative Director",
+        "JA": "共同創業者 / クリエイティブディレクター"
+      },
+      "period": "2024.05 - 2026.09",
+      "sizes": {
+        "CN": "3-15人",
+        "EN": "3-15 employees",
+        "JA": "3-15人"
+      },
+      "details": {
+        "CN": [
+          "核心设计：负责原创 IP 的核心策划案，覆盖单机 ARPG 预研和先导视觉小说两条产品线；与主程对接实现方案",
+          "设计管理：制定各类策划案模板，评审团队全部策划案，带新人到能独立负责模块",
+          "公司运营：负责对外提案、工作室商业规划和团队稳定性；早期负责招聘和部分 PM 工作；每天与另外两位联合创始人和组员同步进度"
+        ],
+        "EN": [
+          "Core Design: Owned the core design docs for an original IP across two product lines, a single-player ARPG in pre-production and a precursor visual novel; worked with the lead programmer on implementation.",
+          "Design Management: Set design-doc templates, reviewed every design doc on the team, and mentored juniors until they could own modules.",
+          "Studio Operations: Led external pitches, business planning and team stability; handled early hiring and some PM work; synced daily with the other two co-founders and the team."
+        ],
+        "JA": [
+          "コア設計：オリジナルIPのコア企画書を担当。単体ARPGのプリプロダクションと先行ビジュアルノベルの2ラインをカバーし、リードプログラマーと実装方針を調整",
+          "設計マネジメント：各種企画書テンプレートを策定し、チームの全企画書をレビュー。新人がモジュールを単独で担当できるまで育成",
+          "スタジオ運営：社外への提案、事業計画、チームの安定化を担当。初期は採用と一部PM業務も担い、他の共同創業者2名およびメンバーと毎日進捗を同期"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "CN": "湖南诺汐游科技有限公司",
+        "EN": "Hunan Nuoxiyou Technology Co. Ltd.",
+        "JA": "Hunan Nuoxiyou Technology Co. Ltd. (湖南諾汐遊科技)"
+      },
+      "roles": {
+        "CN": "主策划",
+        "EN": "Lead Game Designer",
+        "JA": "リードゲームデザイナー"
+      },
+      "period": "2023.02 - 2023.07",
+      "sizes": {
+        "CN": "12人",
+        "EN": "12 employees",
+        "JA": "12人"
+      },
+      "details": {
+        "CN": [
+          "全流程负责：任主策划，对 3 款付费模组从早期设想到发售全程负责，主要节点包括方向确定、主体设计、参考调研、核心系统和内容、旁支系统、核心验证、试玩修改；与运营对接、策划资源的索取、做中途的方向确认",
+          "结果：《闪电英雄》100 万+ 份；《辐射生存》《恐怖岛》各 10 万+ 份",
+          "《辐射生存》：设计“建造基地 → 外出探索 → 带回资源 → 自动化”的循环；用怪物攻城给玩家回基地的理由，也给机甲和炮台一个用武之地。首发月进入平台排行榜前列",
+          "《闪电英雄》：从新人程序的练手原型里看出“轻量、不和大型模组冲突”的需求，推动单独上线；范围收在 5 个道具和 5 项能力，3 人 5 天完成",
+          "《恐怖岛》：按玩家期望和资源需求梯度安排岛屿顺序，再给每个阶段套上岛屿主题；7 人 2 个月交付"
+        ],
+        "EN": [
+          "End-to-end Ownership: As lead designer, owned three paid mods from early concept to release: direction and main design, reference research, core systems and content, side systems, core validation, playtesting and revision; worked with live ops, secured design resources and ran mid-course direction checks.",
+          "Results: Lightning Hero 1M+ copies; Nuclear Survival and Horror Isle 100K+ each.",
+          "Nuclear Survival: Designed the build → explore → haul back → automate loop; base sieges give players a reason to return home and give mechs and turrets a job. Top platform rankings in launch month.",
+          "Lightning Hero: Spotted demand for a lightweight mod that won't clash with heavy modpacks in a new programmer's practice prototype, and pushed it to release scoped to 5 items and 5 abilities; shipped in 5 days with 3 people.",
+          "Horror Isle: Ordered islands by player expectation and resource-demand gradient, then gave each stage an island theme; shipped in 2 months with 7 people."
+        ],
+        "JA": [
+          "全工程の統括：リードデザイナーとして有料MOD 3作を初期構想から配信まで担当。方向性の決定、主要設計、リファレンス調査、コアシステムとコンテンツ、サブシステム、コア検証、テストプレイと修正を主導し、運営との連携、企画リソースの確保、途中での方向性確認を実施",
+          "成果：『ライトニング・ヒーロー』100万本以上、『Nuclear Survival』『恐怖の島』各10万本以上",
+          "『Nuclear Survival』：「拠点建設 → 探索 → 資源の持ち帰り → 自動化」のループを設計。襲撃イベントで拠点へ戻る理由を作り、メカと砲台に活躍の場を与えた。配信初月にプラットフォームのランキング上位入り",
+          "『ライトニング・ヒーロー』：新人プログラマーの練習用プロトタイプから「軽量で大型MODと競合しない」需要を見出し、単独リリースを推進。アイテム5種・能力5種に範囲を絞り、3人5日で完成",
+          "『恐怖の島』：プレイヤーの期待と資源需要の勾配に沿って島の順番を設計し、各段階に島のテーマを当てはめた。7人2か月で納品"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "CN": "自由职业（远程）",
+        "EN": "Freelance (Remote)",
+        "JA": "フリーランス（リモート）"
+      },
+      "roles": {
+        "CN": "创意、UI/UX 与开发",
+        "EN": "Creative, UI/UX & Development",
+        "JA": "企画・UI/UX・開発"
+      },
+      "period": "2019 - 2022",
+      "sizes": {
+        "CN": "个人",
+        "EN": "Solo",
+        "JA": "個人"
+      },
+      "details": {
+        "CN": [
+          "业务范围：远程为小型团队和公司承接创意、UI/UX、C# 和前端开发，主要客户为成都飞鹰跃动科技有限责任公司",
+          "做过的系统：管理系统、CRM、文物保管库系统、古地图在线读写工具、政务内网信息系统",
+          "项目管理：担任过汉化、移植项目的 PM，也参与过若干小型游戏项目的前期设计",
+          "流程适应：适应过从快速迭代到重评审、审计的不同流程"
+        ],
+        "EN": [
+          "Scope: Remote freelance creative, UI/UX, C# and front-end work for small studios and companies, mainly Chengdu Eagle Jump Technology Co., Ltd.",
+          "Systems Built: Management systems, a CRM, a cultural-relic storage system, an online tool for reading and annotating historical maps, and a government intranet system.",
+          "Project Management: Project-managed localisation and porting projects, and contributed early design to several small game projects.",
+          "Process: Worked under processes ranging from rapid iteration to heavy review and audit."
+        ],
+        "JA": [
+          "業務範囲：小規模チームや企業向けに、企画、UI/UX、C#、フロントエンド開発をリモートで担当。主なクライアントは成都イーグルジャンプテクノロジー有限責任公司",
+          "担当システム：管理システム、CRM、文化財保管庫システム、古地図のオンライン閲覧・編集ツール、行政内部ネットワーク情報システム",
+          "プロジェクト管理：ローカライズ・移植プロジェクトのPMを務め、複数の小規模ゲームプロジェクトの初期設計にも参加",
+          "プロセス対応：高速な反復開発から厳格なレビュー・監査まで、異なる開発プロセスに対応"
+        ]
+      }
+    }
+  ],
+  "education": [
+    {
+      "period": "2026.09 - 2027.09",
+      "schools": {
+        "CN": "提赛德大学",
+        "EN": "Teesside University",
+        "JA": "ティーズサイド大学"
+      },
+      "degrees": {
+        "CN": "文学硕士 (游戏设计)",
+        "EN": "M.A (Games Design)",
+        "JA": "文学修士（ゲームデザイン）"
+      },
+      "status": 1
+    },
+    {
+      "period": "2023.09 - 2024.09",
+      "schools": {
+        "CN": "上海温哥华电影学院",
+        "EN": "Shanghai Vancouver Film School",
+        "JA": "上海バンクーバー映画学院"
+      },
+      "degrees": {
+        "CN": "硕士预科文凭 (游戏设计)",
+        "EN": "Pre-Master Diploma (Game Design)",
+        "JA": "プレマスター課程修了（ゲームデザイン）"
+      }
+    },
+    {
+      "period": "2021.09 - 2023.06",
+      "schools": {
+        "CN": "南昌理工学院",
+        "EN": "Nanchang Institute of Technology",
+        "JA": "南昌理工学院"
+      },
+      "degrees": {
+        "CN": "学士学位 (软件工程)",
+        "EN": "B.Eng (Software Engineering)",
+        "JA": "学士（ソフトウェア工学）"
+      }
+    },
+    {
+      "period": "2018.09 - 2021.06",
+      "schools": {
+        "CN": "南昌理工学院",
+        "EN": "Nanchang Institute of Technology",
+        "JA": "南昌理工学院"
+      },
+      "degrees": {
+        "CN": "专科文凭 (软件技术)",
+        "EN": "Diploma (Software Technology)",
+        "JA": "短期大学士（ソフトウェア技術）"
+      }
+    }
+  ],
+  "certifications": [],
+  "skills": [
+    {
+      "category": "Focus Areas",
+      "categories": {
+        "CN": "专注领域",
+        "EN": "Focus Areas",
+        "JA": "専門領域"
+      },
+      "items": [
+        {
+          "name": {
+            "CN": "玩法设计",
+            "EN": "Gameplay Design",
+            "JA": "ゲームプレイデザイン"
+          },
+          "highlight": true
+        },
+        {
+          "name": {
+            "CN": "系统设计",
+            "EN": "System Design",
+            "JA": "システムデザイン"
+          },
+          "highlight": true
+        },
+        {
+          "name": {
+            "CN": "世界观构建",
+            "EN": "World-building",
+            "JA": "世界観構築"
+          }
+        },
+        {
+          "name": {
+            "CN": "叙事设计",
+            "EN": "Narrative Design",
+            "JA": "ナラティブデザイン"
+          }
+        },
+        {
+          "name": {
+            "CN": "玩家参与与留存研究",
+            "EN": "Player Engagement Research",
+            "JA": "プレイヤーの参加・継続の研究"
+          }
+        },
+        {
+          "name": {
+            "CN": "原型制作",
+            "EN": "Prototyping",
+            "JA": "プロトタイピング"
+          }
+        },
+        {
+          "name": {
+            "CN": "文档撰写",
+            "EN": "Documentation",
+            "JA": "ドキュメント作成"
+          }
+        },
+        {
+          "name": {
+            "CN": "数据结构设计",
+            "EN": "Data Structure Design",
+            "JA": "データ構造設計"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Tech Stack",
+      "categories": {
+        "CN": "技术栈",
+        "EN": "Tech Stack",
+        "JA": "技術スタック"
+      },
+      "items": [
+        {
+          "name": "Unreal Engine"
+        },
+        {
+          "name": "Unity"
+        },
+        {
+          "name": "C# / C++"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "TypeScript / React"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "texts": {
+      "CN": "正在寻找玩法 / 系统策划岗位。可远程，英国雇主优先；在读期间每周最多 20 小时。",
+      "EN": "Looking for gameplay or systems design roles. Remote, ideally with a UK-based employer; up to 20 hours a week while studying.",
+      "JA": "ゲームプレイ／システムデザインのポジションを探しています。リモート可、英国の雇用主を優先。在学中は週20時間まで勤務可能です。"
+    },
+    "link": "mailto:yuchenhaoran@prelude.games"
+  }
+}

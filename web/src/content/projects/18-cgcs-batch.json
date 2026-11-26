@@ -1,0 +1,58 @@
+{
+  "id": "cgcs-batch",
+  "titles": {
+    "CN": "CGCS/WGS 坐标转换工具",
+    "EN": "CGCS/WGS Batch Converter",
+    "JA": "CGCS/WGS 座標変換ツール"
+  },
+  "type": "Personal",
+  "collection": "tools",
+  "showPriority": 10,
+  "engine": "Other",
+  "gameType": "Tool",
+  "role": [
+    "Solo Creator"
+  ],
+  "techStack": [
+    "Tool"
+  ],
+  "thumbnail": "",
+  "shortDescriptions": {
+    "CN": "为建筑与测绘领域设计的CGCS2000与WGS84坐标系批量转换桌面工具。",
+    "EN": "Desktop utility for batch converting coordinates between CGCS2000 and WGS84 for architects and surveyors.",
+    "JA": "建築・測量分野向けに設計されたCGCS2000・WGS84座標系のバッチ変換デスクトップツール。"
+  },
+  "workHours": 20,
+  "platforms": {
+    "CN": "Windows 桌面端",
+    "EN": "Windows Desktop",
+    "JA": "Windows デスクトップ"
+  },
+  "durations": {
+    "CN": "约20小时",
+    "EN": "About 20 hours",
+    "JA": "約20時間"
+  },
+  "teamSizes": {
+    "CN": "个人",
+    "EN": "Solo",
+    "JA": "個人"
+  },
+  "startDate": "2025.01",
+  "endDate": "2025.01",
+  "images": [],
+  "links": [
+    {
+      "labels": {
+        "CN": "GitHub发布页",
+        "EN": "GitHub Release",
+        "JA": "GitHubリリース"
+      },
+      "urls": {
+        "CN": "https://github.com/ElectricArc-Yu/CGCS-Simple-Batch-Converter/releases/tag/v1.3",
+        "EN": "https://github.com/ElectricArc-Yu/CGCS-Simple-Batch-Converter/releases/tag/v1.3"
+      },
+      "type": "repo"
+    }
+  ]
+}

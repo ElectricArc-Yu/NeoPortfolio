@@ -1,0 +1,45 @@
+{
+  "id": "detection",
+  "titles": {
+    "CN": "看破 (Detection!)",
+    "EN": "Detection!",
+    "JA": "看破 (Detection!)"
+  },
+  "type": "Personal",
+  "showPriority": 90,
+  "engine": "Other",
+  "gameType": "Strategy",
+  "role": [
+    "Solo Creator"
+  ],
+  "techStack": [
+    "Board Game"
+  ],
+  "thumbnail": "",
+  "shortDescriptions": {
+    "CN": "低表达压力的行为推理实体桌游，通过观察他人行为模式推断隐藏规则。",
+    "EN": "A deduction-based physical board game designed around observing behavioral patterns without speech requirements.",
+    "JA": "発話を必要としない行動推理ボードゲーム。相手の行動パターンから隠されたルールを看破する。"
+  },
+  "workHours": 300,
+  "platforms": {
+    "CN": "实体桌游",
+    "EN": "Physical Board Game",
+    "JA": "ボードゲーム"
+  },
+  "durations": {
+    "CN": "2024.04 - 至今",
+    "EN": "Apr 2024 - Present",
+    "JA": "2024年4月 - 現在"
+  },
+  "startDate": "2024.11",
+  "endDate": "Present",
+  "teamSizes": {
+    "CN": "个人",
+    "EN": "Solo",
+    "JA": "個人"
+  },
+  "images": [],
+  "links": [],
+  "featured": true
+}

@@ -1,0 +1,23 @@
+{
+  "id": "mygo",
+  "titles": {
+    "CN": "A Diagnostic-Oriented Framework for Participatory Systems",
+    "EN": "A Diagnostic-Oriented Framework for Participatory Systems",
+    "JA": "A Diagnostic-Oriented Framework for Participatory Systems"
+  },
+  "descriptions": {
+    "CN": "参与式系统包含设计者、参与者、系统结构与信息之间的非对称关系，然而既有理论模型往往从孤立视角割裂考察这些联系。本文提出了锚点-尺度-生成-结果（MYGO）框架，这是一个统一的认识论架构，用于描述主体如何在有界参与式系统内的各个层级之间处理、转化与重构信息。MYGO区分了锚点（Mooring）、尺度（Yardstick）、生成（Generation）与结果（Outcome）四个相互关联的层级，并形式化了四条分析路径：生成（Generate）、体验（Experience）、诊断（Diagnostic）与解释（Interpret），分别对应设计者与参与者视角的正向与逆向推理，为复杂参与式系统的系统生成、视角切换、反馈解释与问题定位提供了面向过程的分析基础。",
+    "EN": "Participatory systems involve asymmetric relationships among designers, participants, system structures, and information, yet existing theoretical models often examine these relationships from isolated perspectives such as design, interaction, experience, or activity. This paper introduces the Mooring, Yardstick, Generation and Outcome (MYGO) framework, a unified epistemological architecture for describing how agents process, transform, and reconstruct information across hierarchical levels within bounded participatory systems. MYGO distinguishes four interconnected layers—Mooring, Yardstick, Generation, and Outcome—and formalizes four analytical routes: Generate, Experience, Diagnostic, and Interpret, corresponding to forward and reverse reasoning from designer and participant perspectives. Through synthetic cases, the framework demonstrates how these routes can support system generation, perspective switching, feedback interpretation, and problem localisation. The framework further formalizes designer thinking, empathic design, and user thinking as distinct combinations of analytical routes and derives implications concerning baseline superposition, lossy information transfer, cognitive subjectivity, evaluation uncertainty, and route misalignment. MYGO thus provides a process-oriented basis for analyzing and intervening in complex participatory systems.",
+    "JA": "参加型システムにおける設計者、参加者、システム構造、情報の非対称な関係を統合的に捉える認識論的アーキテクチャ「MYGO（Mooring, Yardstick, Generation, Outcome）フレームワーク」を提案する。係留、尺度、生成、結果の4層を定義し、設計者と参加者の順方向・逆方向の推論に対応する4つの分析ルート（生成、体験、診断、解釈）を定式化。合成事例を通じて、システム生成、視点切り替え、フィードバック解釈、問題箇所の特定をどのように支援できるかを実証し、複雑なシステムの分析と介入に向けたプロセス指向の基盤を提供する。"
+  },
+  "category": "Paper",
+  "paperType": "Full Paper",
+  "originalLangs": "EN",
+  "lengths": "10",
+  "isInternal": false,
+  "journal": "Manuscript in Preparation",
+  "publisher": "None",
+  "impactFactor": "0",
+  "preprintUrl": "",
+  "externalUrl": ""
+}

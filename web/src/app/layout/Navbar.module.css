@@ -1,0 +1,178 @@
+/* ---------- Wide screens: fixed left rail ---------- */
+
+.rail {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: var(--rail-width);
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    padding: 2.25rem 1.5rem 1.75rem;
+}
+
+.topRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 2rem;
+    line-height: 1;
+    color: var(--sky);
+}
+
+.menuButton {
+    display: none;
+}
+
+.status {
+    margin-top: -0.75rem;
+}
+
+.statusBadge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.15rem 0.65rem;
+    border-radius: 999px;
+    color: #fff;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.link {
+    --item-hue: var(--sky);
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.55rem 0.75rem;
+    margin-left: -0.75rem;
+    border-radius: var(--border-radius-sm);
+    font-family: var(--font-serif);
+    font-weight: 500;
+    font-size: 0.98rem;
+    color: var(--ink-2);
+    transition: color 0.2s ease;
+}
+
+/* Sliding background behind the current item (framer-motion shared layout). */
+.highlight {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--border-radius-sm);
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+}
+
+.tick,
+.label {
+    position: relative;
+}
+
+.tick {
+    width: 14px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--item-hue);
+    opacity: 0.55;
+    transition: width 0.25s ease, opacity 0.2s ease;
+}
+
+.link:hover {
+    color: var(--ink);
+}
+
+.link:hover .tick {
+    opacity: 1;
+}
+
+.active {
+    color: var(--ink);
+}
+
+.active .tick {
+    width: 22px;
+    opacity: 1;
+}
+
+.controls {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* ---------- Narrow screens: top bar + Menu sheet ---------- */
+
+@media (max-width: 1023px) {
+    .rail {
+        inset: 0 0 auto 0;
+        width: auto;
+        gap: 0;
+        padding: 0.75rem 1rem;
+        background: rgba(248, 251, 252, 0.88);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+        font-size: 1.5rem;
+    }
+
+    .menuButton {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        padding: 0.45rem 0.9rem;
+        min-height: 40px;
+        border: 0;
+        border-radius: 999px;
+        background: var(--surface);
+        box-shadow: var(--shadow-card);
+        color: var(--ink);
+        font-family: var(--font-display);
+        font-size: 1.05rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .status,
+    .links,
+    .controls {
+        display: none;
+    }
+
+    .open .status,
+    .open .links,
+    .open .controls {
+        display: flex;
+    }
+
+    .open .status {
+        margin: 1rem 0 0;
+    }
+
+    .open .links {
+        margin-top: 0.75rem;
+    }
+
+    .open .link {
+        margin-left: 0;
+        min-height: 44px;
+    }
+
+    .open .controls {
+        margin: 1rem 0 0.25rem;
+    }
+}

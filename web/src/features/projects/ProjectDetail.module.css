@@ -1,0 +1,391 @@
+.container {
+    padding-bottom: var(--spacing-xl);
+}
+
+.header {
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.backButton {
+    align-self: flex-start;
+    background: none;
+    border: none;
+    color: var(--ink-3);
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.15rem;
+    cursor: pointer;
+    padding: 0.25rem 0;
+    transition: color 0.2s ease
+}
+
+.backButton:hover {
+    color: var(--sky)
+}
+
+.titleContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem
+}
+
+.engineIcon {
+    width: 2.5rem;
+    height: 2.5rem;
+    color: var(--text-secondary);
+    opacity: 0.8;
+}
+
+.title {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    letter-spacing: 0.03em;
+    color: var(--ink);
+    margin: 0
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tags {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.role {
+    background: var(--accent-color);
+    color: #fff;
+    padding: 0.2rem 0.8rem;
+    border-radius: var(--border-radius-sm);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: start
+}
+
+@media (min-width: 1100px) {
+    .grid {
+        grid-template-columns: minmax(0, 1fr) 320px;
+    }
+}
+
+.mainContent {
+    /* Main area */
+    flex: 1;
+    min-width: 0;
+    /* Prevent overflow issues */
+}
+
+.markdown {
+    font-size: 1rem;
+    color: var(--ink-2);
+    line-height: 1.9;
+    margin: 1.5rem 0 var(--spacing-lg)
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+    color: var(--ink);
+    margin-top: 2em;
+    margin-bottom: 0.6em;
+}
+
+.markdown h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 1.3rem;
+    letter-spacing: 0.04em;
+}
+
+.markdown h2::before {
+    content: '';
+    width: 14px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--coral);
+}
+
+.markdown em {
+    font-style: normal;
+    color: var(--sky-deep);
+}
+
+.markdown li::marker {
+    color: var(--ink-3);
+}
+
+.markdown p {
+    margin-bottom: 1em;
+}
+
+.markdown blockquote {
+    background: rgba(var(--ink-rgb), 0.03);
+    border-left: 4px solid var(--accent-color);
+    padding: 1.25rem 1.5rem;
+    margin: 2rem 0;
+    border-radius: 8px;
+    color: var(--text-secondary);
+    position: relative;
+    border: 1px solid rgba(var(--ink-rgb), 0.05);
+    border-left: 4px solid #ff453a;
+    background: linear-gradient(to right, rgba(255, 69, 58, 0.05), transparent);
+}
+
+.markdown blockquote p {
+    margin: 0;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.markdown ul {
+    list-style: disc;
+    margin-left: 1.5em;
+    margin-bottom: 1em;
+}
+
+.markdown details {
+    background: rgba(var(--ink-rgb), 0.03);
+    border: 1px solid rgba(var(--ink-rgb), 0.08);
+    border-radius: var(--border-radius-sm);
+    margin-bottom: 1.2rem;
+    overflow: visible;
+    /* Important for sticky to work */
+}
+
+.markdown summary {
+    position: sticky;
+    top: 4rem;
+    /* Lowered to avoid being covered by header */
+    z-index: 10;
+    background: var(--bg-color);
+    opacity: 1;
+    padding: 0.8rem 1rem;
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--accent-color);
+    user-select: none;
+    transition: all 0.2s ease;
+    list-style: none;
+    border-bottom: 1px solid transparent;
+    border-radius: var(--border-radius-sm);
+}
+
+.markdown summary:hover {
+    background: var(--accent-color);
+    color: #fff;
+}
+
+.markdown details[open] summary {
+    border-bottom: 1px solid rgba(var(--ink-rgb), 0.1);
+    box-shadow: 0 4px 12px rgba(0, 78, 162, 0.225);
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.markdown details>div,
+.markdown details>p,
+.markdown details>pre {
+    padding: 1rem;
+    margin: 0;
+}
+
+.markdown details pre {
+    margin: 0;
+    background: transparent;
+    border: none;
+}
+
+.markdown pre {
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.markdown code {
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    position: sticky;
+    top: 2rem
+}
+
+.card {
+    background: var(--surface);
+    border-radius: var(--border-radius-md);
+    padding: 1.25rem 1.35rem;
+    box-shadow: var(--shadow-card)
+}
+
+.card h3 {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.35rem;
+    color: var(--sky);
+    margin-bottom: 0.5rem
+}
+
+.infoList {
+    display: flex;
+    flex-direction: column;
+}
+
+.introduceText {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.introduceText p {
+    margin-bottom: 0.8rem;
+}
+
+.introduceText p:last-child {
+    margin-bottom: 0;
+}
+
+.infoList li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-size: 0.95rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--line);
+    user-select: text
+}
+
+.infoList li:last-child {
+    border-bottom: none;
+}
+
+.rowLabel {
+    color: var(--ink-3);
+    font-size: 0.8rem;
+    flex-shrink: 0
+}
+
+.highlight {
+    color: var(--ink);
+    font-weight: 600
+}
+
+.statusHighlight {
+    color: var(--coral);
+    font-weight: 600
+}
+
+.tagList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.teamTable {
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.teamTable td {
+    padding: 0.15rem 0;
+    color: var(--ink);
+}
+
+.teamCount {
+    width: 2.25rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ... existing button styles ... */
+
+.actionButton {
+    display: inline-block;
+    background: transparent;
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    padding: 0.6rem 1.2rem;
+    border-radius: var(--border-radius-sm);
+    text-align: center;
+    transition: all 0.3s;
+    text-decoration: none;
+    font-weight: 600;
+    width: 100%;
+    margin-bottom: var(--spacing-sm);
+}
+
+.actionButton:hover {
+    background: var(--accent-color);
+    color: #fff;
+}
+
+.quickLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.quickLinkItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.6rem 0.8rem;
+    background: rgba(var(--ink-rgb), 0.03);
+    border: 1px solid rgba(var(--ink-rgb), 0.08);
+    border-radius: var(--border-radius-sm);
+    text-decoration: none;
+    transition: all 0.2s ease;
+    /* Interactive links must have pointer-events auto */
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.quickLinkItem:hover {
+    background: rgba(var(--sky-rgb), 0.1);
+    border-color: var(--accent-color);
+}
+
+.linkLabel {
+    color: var(--text-primary);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.linkType {
+    font-size: 0.75rem;
+    color: var(--ink-3)
+}
+
+.infoList li.workDistribution {
+    gap: 0.6rem;
+}
+
+.quickLinkDisabled,
+.quickLinkDisabled:hover {
+    cursor: not-allowed;
+    opacity: 0.45;
+    background: rgba(var(--ink-rgb), 0.03);
+    border-color: rgba(var(--ink-rgb), 0.08);
+}
+
+.childGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+}

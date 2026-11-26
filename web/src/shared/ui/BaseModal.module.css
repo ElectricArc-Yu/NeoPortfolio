@@ -1,0 +1,154 @@
+.container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+    border: none;
+    cursor: default;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.modal {
+    /* Reset dialog defaults */
+    padding: 0;
+    border: none;
+    max-width: none;
+    max-height: none;
+    /* Custom styling */
+    position: relative;
+    background: var(--surface);
+    width: 100%;
+    max-width: 1200px;
+    height: 90vh;
+    border-radius: var(--border-radius-md);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid rgba(var(--ink-rgb), 0.1);
+    box-shadow: 0 25px 50px -12px rgba(0, 78, 162, 0.225);
+    animation: slideUp 0.3s ease;
+    z-index: 2001;
+    /* Ensure modal is above backdrop */
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background: rgba(var(--ink-rgb), 0.05);
+    border-bottom: 1px solid rgba(var(--ink-rgb), 0.1);
+}
+
+.title {
+    margin: 0;
+    font-size: 1.25rem;
+    color: var(--text-primary);
+}
+
+.closeButton {
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.closeButton:hover {
+    background: rgba(var(--ink-rgb), 0.1);
+    color: var(--text-primary);
+}
+
+.content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0;
+    /* CodeLoader has its own margin/padding */
+    background: var(--surface);
+}
+
+.floatingClose {
+    position: fixed;
+    top: 2rem;
+    right: 2rem;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(var(--ink-rgb), 0.3);
+    color: var(--ink);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 3100;
+    transition: all 0.2s ease;
+    backdrop-filter: blur(4px);
+}
+
+.floatingClose:hover {
+    background: var(--accent-color);
+    color: black;
+    transform: rotate(90deg);
+    border-color: var(--accent-color);
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0.5rem;
+    }
+
+    .modal {
+        height: 95vh;
+    }
+
+    .floatingClose {
+        top: 1rem;
+        right: 1rem;
+        width: 40px;
+        height: 40px;
+    }
+}

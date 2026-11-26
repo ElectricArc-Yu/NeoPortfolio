@@ -1,0 +1,94 @@
+{
+  "_comment": "Archived media items (not loaded: files starting with _ are ignored). To publish one, copy it into its own NN-<id>.json file in this folder.",
+  "items": [
+    {
+      "id": "slime-trailer",
+      "titles": {
+        "CN": "怪盗史莱姆 游戏演示 | Slime Game Trailer",
+        "EN": "怪盗史莱姆 游戏演示 | Slime Game Trailer"
+      },
+      "type": "video",
+      "carrier": "Bilibili",
+      "languages": [
+        "Chinese"
+      ],
+      "url": "https://www.bilibili.com/video/BV14g4y1F7Lz",
+      "thumbnail": "/assets/images/SLIME.png",
+      "descriptions": {
+        "CN": "史莱姆关卡设计与机制演示。",
+        "EN": "Slime level design and mechanics showcase."
+      },
+      "date": "2023.11",
+      "isCollection": false,
+      "duration": "02:15"
+    },
+    {
+      "id": "nuclear-survival-showcase",
+      "titles": {
+        "CN": "辐射生存 系统演示 | Nuclear Survival Gameplay",
+        "EN": "辐射生存 系统演示 | Nuclear Survival Gameplay",
+        "JA": "フォールアウト・サバイバル システムデモ | Nuclear Survival Gameplay"
+      },
+      "type": "video",
+      "carrier": "Local",
+      "languages": [
+        "Chinese"
+      ],
+      "url": "/assets/images/FallOut.mp4",
+      "thumbnail": "/assets/images/FOCover.png",
+      "descriptions": {
+        "CN": "展示了后启示录废土生存系统与环境表现。",
+        "EN": "Showcasing the post-apocalyptic survival system and environment.",
+        "JA": "ポスト・アポカリプスな荒野のサバイバルシステムと環境表現を展示。"
+      },
+      "date": "2023.05",
+      "isCollection": false,
+      "duration": "03:45"
+    },
+    {
+      "id": "illegal-assembly-dev",
+      "titles": {
+        "CN": "非法组装 开发演示 | Illegal Assembly Dev Showcase",
+        "EN": "非法组装 开发演示 | Illegal Assembly Dev Showcase",
+        "JA": "不法組み立て 開発デモ | Illegal Assembly Dev Showcase"
+      },
+      "type": "video",
+      "carrier": "Local",
+      "languages": [
+        "Chinese"
+      ],
+      "url": "/assets/images/Illegal Assembly.mp4",
+      "thumbnail": "/assets/images/IllagelAssemblyLogo.PNG",
+      "descriptions": {
+        "CN": "UE5工厂化建设自动化的主要系统演示。",
+        "EN": "Primary system showcase of UE5 factory automation.",
+        "JA": "UE5による工場建設オートメーションの主要システムデモ。"
+      },
+      "date": "2024.04",
+      "isCollection": false,
+      "duration": "05:20"
+    },
+    {
+      "id": "podcast-sample",
+      "titles": {
+        "CN": "游戏设计杂谈 | Game Design Talk",
+        "EN": "游戏设计杂谈 | Game Design Talk",
+        "JA": "ゲームデザイン雑談 | Game Design Talk"
+      },
+      "type": "podcast",
+      "carrier": "XiaoYuZhou",
+      "languages": [
+        "Chinese"
+      ],
+      "url": "https://www.xiaoyuzhoufm.com/",
+      "descriptions": {
+        "CN": "讨论现代MMORPG的关卡构成。",
+        "EN": "Discussing the level structure of modern MMORPGs.",
+        "JA": "現代MMORPGのレベル構成についての議論。"
+      },
+      "date": "2024.01",
+      "isCollection": true,
+      "episodesCount": 12
+    }
+  ]
+}

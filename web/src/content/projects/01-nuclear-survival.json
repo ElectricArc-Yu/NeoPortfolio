@@ -1,0 +1,150 @@
+{
+  "id": "nuclear-survival",
+  "mainProjectId": "netease-minecraft-mod",
+  "titles": {
+    "CN": "辐射生存",
+    "EN": "Nuclear Survival",
+    "JA": "Nuclear Survival"
+  },
+  "type": "Commercial",
+  "showPriority": 95,
+  "engine": "Python",
+  "gameType": [
+    "Survival",
+    "Automation",
+    "Simulation"
+  ],
+  "role": [
+    "Lead Designer"
+  ],
+  "thumbnail": "/assets/images/FOCover.png",
+  "shortDescriptions": {
+    "CN": "后启示录风基地建设模组。核心大循环为“基地整备 → 基地发展 → 探索 → 资源管理”。累计售出 10 万+ 份。",
+    "EN": "A post-apocalyptic base-building mod built on a core loop of base setup → base growth → exploration → resource management. 100K+ copies sold.",
+    "JA": "ポストアポカリプス風の拠点建設MOD。コアループは「拠点の整備 → 拠点の発展 → 探索 → 資源管理」。累計10万本以上を販売。"
+  },
+  "sales": {
+    "CN": "10 万+ 份",
+    "EN": "100K+ copies",
+    "JA": "10万本以上"
+  },
+  "platforms": {
+    "CN": "网易我的世界",
+    "EN": "Minecraft (NetEase)",
+    "JA": "Minecraft（NetEase中国版）"
+  },
+  "durations": {
+    "CN": "2023.03 – 2023.06（约 4 个月）",
+    "EN": "2023.03 – 2023.06 (about 4 months)",
+    "JA": "2023.03 – 2023.06（約4か月）"
+  },
+  "startDate": "2023.03",
+  "endDate": "2023.06",
+  "teamSizes": {
+    "CN": "1 策划、3 美术、3 程序、1 运营、1 管理",
+    "EN": "1 designer, 3 artists, 3 programmers, 1 live ops, 1 manager",
+    "JA": "企画1、アート3、プログラム3、運営1、管理1"
+  },
+  "prices": {
+    "CN": "¥10",
+    "EN": "$1.99",
+    "JA": "¥220"
+  },
+  "images": [
+    "/assets/images/FOCover.png",
+    "/assets/images/Fallout_01.png",
+    "/assets/images/Fallout_02.png"
+  ],
+  "video": "/assets/images/FallOut.mp4",
+  "links": [
+    {
+      "labels": {
+        "CN": "发布页面",
+        "EN": "Release Page",
+        "JA": "リリースページ"
+      },
+      "urls": {
+        "CN": "https://resource-minecraft.h5.163.com/#/detail?id=4664344300463689714",
+        "EN": "https://resource-minecraft.h5.163.com/#/detail?id=4664344300463689714"
+      },
+      "type": "Release Page"
+    }
+  ],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "玩法设计",
+        "EN": "Gameplay design",
+        "JA": "ゲームプレイ設計"
+      },
+      "percentage": 45
+    },
+    {
+      "labels": {
+        "CN": "内容设计",
+        "EN": "Content design",
+        "JA": "コンテンツ設計"
+      },
+      "percentage": 25
+    },
+    {
+      "labels": {
+        "CN": "关卡设计",
+        "EN": "Level design",
+        "JA": "レベルデザイン"
+      },
+      "percentage": 10
+    },
+    {
+      "labels": {
+        "CN": "其他业务",
+        "EN": "Other work",
+        "JA": "その他業務"
+      },
+      "percentage": 20
+    }
+  ],
+  "featured": true,
+  "team": [
+    {
+      "count": 1,
+      "labels": {
+        "CN": "策划",
+        "EN": "Designer",
+        "JA": "企画"
+      }
+    },
+    {
+      "count": 3,
+      "labels": {
+        "CN": "美术",
+        "EN": "Art",
+        "JA": "アート"
+      }
+    },
+    {
+      "count": 3,
+      "labels": {
+        "CN": "程序",
+        "EN": "Programming",
+        "JA": "プログラム"
+      }
+    },
+    {
+      "count": 1,
+      "labels": {
+        "CN": "运营",
+        "EN": "Live ops",
+        "JA": "運営"
+      }
+    },
+    {
+      "count": 1,
+      "labels": {
+        "CN": "管理",
+        "EN": "Management",
+        "JA": "管理"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to NN-<id>.json. A main project groups several projects (they reference it with mainProjectId). Keys starting with _ are notes; delete them.",
+  "id": "my-collection",
+  "titles": { "CN": "项目合集", "EN": "Project Collection", "JA": "プロジェクト集" },
+  "descriptions": { "CN": "合集简介", "EN": "Collection summary", "JA": "コレクションの概要" },
+  "gameType": "Simulation"
+}

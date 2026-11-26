@@ -1,0 +1,101 @@
+{
+  "id": "project-fr",
+  "titles": {
+    "CN": "Project FR",
+    "EN": "Project FR",
+    "JA": "Project FR"
+  },
+  "type": "Commercial",
+  "showPriority": 70,
+  "engine": "Unreal",
+  "gameType": [
+    "RPG"
+  ],
+  "role": [
+    "Creative Director"
+  ],
+  "thumbnail": "/assets/images/FR_SystemDiagram.png",
+  "shortDescriptions": {
+    "CN": "使用不同类型的乐器作为主要武器并且与僚机相互增益、共同战斗的 RPG。",
+    "EN": "An RPG where you fight with weapons modelled on different musical instruments, buffing and battling alongside a companion.",
+    "JA": "さまざまな楽器を主武器とし、僚機と互いに強化し合いながら共に戦うRPG。"
+  },
+  "platforms": {
+    "CN": "PC（键鼠、手柄）",
+    "EN": "PC (keyboard and mouse, controller)",
+    "JA": "PC（キーボード・マウス、コントローラー）"
+  },
+  "durations": {
+    "CN": "2024.08 – 2026.09",
+    "EN": "2024.08 – 2026.09",
+    "JA": "2024.08 – 2026.09"
+  },
+  "startDate": "2024.08",
+  "endDate": "2026.09",
+  "teamSizes": {
+    "CN": "选择不公开",
+    "EN": "Undisclosed",
+    "JA": "非公開"
+  },
+  "images": [
+    "/assets/images/FR_SystemDiagram.png"
+  ],
+  "links": [
+    {
+      "labels": {
+        "CN": "Waitlist",
+        "EN": "Waitlist",
+        "JA": "Waitlist"
+      },
+      "urls": {},
+      "type": "waitlist"
+    }
+  ],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "世界观设计",
+        "EN": "World-building",
+        "JA": "世界観設計"
+      },
+      "percentage": 30
+    },
+    {
+      "labels": {
+        "CN": "剧情设计",
+        "EN": "Story design",
+        "JA": "シナリオ設計"
+      },
+      "percentage": 10
+    },
+    {
+      "labels": {
+        "CN": "玩法设计",
+        "EN": "Gameplay design",
+        "JA": "ゲームプレイ設計"
+      },
+      "percentage": 30
+    },
+    {
+      "labels": {
+        "CN": "其他内部业务",
+        "EN": "Other internal work",
+        "JA": "その他社内業務"
+      },
+      "percentage": 15
+    },
+    {
+      "labels": {
+        "CN": "外部业务",
+        "EN": "External work",
+        "JA": "社外業務"
+      },
+      "percentage": 15
+    }
+  ],
+  "status": {
+    "CN": "未发售",
+    "EN": "Unreleased",
+    "JA": "未発売"
+  }
+}

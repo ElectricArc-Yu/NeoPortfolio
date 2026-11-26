@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>于陈浩然 — 学术简历</title>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --blue-primary: #1a56db;
+            --blue-dark: #1e3a5f;
+            --blue-light: #3b82f6;
+            --blue-accent: #2563eb;
+            --blue-bg: #eff6ff;
+            --blue-border: #bfdbfe;
+            --black-primary: #111827;
+            --black-secondary: #374151;
+            --black-tertiary: #6b7280;
+            --white: #ffffff;
+            --gray-50: #f9fafb;
+            --gray-100: #f3f4f6;
+            --gray-200: #e5e7eb;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--black-primary);
+            background: var(--white);
+            line-height: 1.6;
+            font-size: 10pt;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        @page {
+            size: A4;
+            margin: 16mm 18mm;
+        }
+
+        .resume-container {
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* ── Header ── */
+        .resume-header {
+            border-bottom: 3px solid var(--blue-primary);
+            padding-bottom: 14px;
+            margin-bottom: 18px;
+        }
+
+        .resume-header h1 {
+            font-size: 28pt;
+            font-weight: 800;
+            color: var(--black-primary);
+            letter-spacing: -0.5px;
+            margin-bottom: 2px;
+            line-height: 1.1;
+        }
+
+        .resume-header .role {
+            font-size: 12pt;
+            color: var(--blue-primary);
+            font-weight: 600;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .contact-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 9pt;
+            color: var(--black-tertiary);
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+        }
+
+        .contact-row a {
+            color: var(--blue-accent);
+            text-decoration: none;
+        }
+
+        .contact-row a:hover { text-decoration: underline; }
+
+        .about {
+            font-size: 9.5pt;
+            color: var(--black-secondary);
+            line-height: 1.65;
+            background: var(--blue-bg);
+            border-left: 3px solid var(--blue-primary);
+            padding: 10px 14px;
+            border-radius: 0 6px 6px 0;
+        }
+
+        /* ── Sections ── */
+        .resume-section {
+            margin-bottom: 16px;
+            page-break-inside: avoid;
+        }
+
+        .resume-section h2 {
+            font-size: 12pt;
+            font-weight: 700;
+            color: var(--blue-primary);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            border-bottom: 1.5px solid var(--gray-200);
+            padding-bottom: 4px;
+            margin-bottom: 10px;
+        }
+
+        /* ── Experience ── */
+        .exp-item {
+            margin-bottom: 14px;
+            page-break-inside: avoid;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 6px;
+        }
+
+        .exp-role {
+            font-size: 11pt;
+            font-weight: 700;
+            color: var(--black-primary);
+        }
+
+        .exp-company {
+            font-size: 9.5pt;
+            color: var(--black-secondary);
+            margin-left: 8px;
+            font-weight: 500;
+        }
+
+        .exp-meta {
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .period {
+            font-size: 9pt;
+            color: var(--blue-primary);
+            font-weight: 600;
+        }
+
+        .company-size {
+            font-size: 8pt;
+            color: var(--black-tertiary);
+            display: block;
+        }
+
+        .exp-details {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .exp-details li {
+            position: relative;
+            padding-left: 14px;
+            margin-bottom: 4px;
+            font-size: 9pt;
+            color: var(--black-secondary);
+            line-height: 1.55;
+        }
+
+        .exp-details li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--blue-primary);
+            font-weight: bold;
+        }
+
+        .detail-badge {
+            display: inline-block;
+            background: var(--blue-bg);
+            color: var(--blue-primary);
+            font-size: 7.5pt;
+            font-weight: 700;
+            padding: 1px 6px;
+            border-radius: 3px;
+            margin-right: 4px;
+            letter-spacing: 0.3px;
+            vertical-align: middle;
+        }
+
+        /* ── Education ── */
+        .edu-item {
+            margin-bottom: 10px;
+            padding: 8px 12px;
+            border-left: 2px solid var(--blue-primary);
+            background: var(--gray-50);
+            border-radius: 0 4px 4px 0;
+        }
+
+        .edu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 2px;
+        }
+
+        .edu-header strong {
+            font-size: 10.5pt;
+            color: var(--black-primary);
+        }
+
+        .edu-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .degree {
+            font-size: 9pt;
+            color: var(--black-secondary);
+            font-weight: 500;
+        }
+
+        .gpa {
+            font-size: 8.5pt;
+            color: var(--blue-primary);
+            font-weight: 600;
+        }
+
+        .awards {
+            margin-top: 4px;
+            font-size: 8.5pt;
+            color: var(--blue-dark);
+            font-weight: 500;
+        }
+
+        .edu-in-progress {
+            border-left-color: #10b981;
+            background: linear-gradient(135deg, var(--gray-50) 0%, rgba(16, 185, 129, 0.04) 100%);
+        }
+
+        .offer-badge {
+            font-size: 7.5pt;
+            font-weight: 800;
+            padding: 1px 8px;
+            border-radius: 3px;
+            background: #10b981;
+            color: #fff;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+        }
+
+        /* ── Papers ── */
+        .paper-item {
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--gray-100);
+        }
+
+        .paper-item:last-child { border-bottom: none; }
+
+        .paper-title {
+            font-size: 9.5pt;
+            font-weight: 600;
+            color: var(--black-primary);
+            margin-bottom: 3px;
+            line-height: 1.4;
+        }
+
+        .paper-title a {
+            color: var(--blue-accent);
+            text-decoration: none;
+        }
+
+        .paper-title a:hover { text-decoration: underline; }
+
+        .paper-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            font-size: 8pt;
+            color: var(--black-tertiary);
+        }
+
+        .publisher-badge {
+            background: var(--blue-primary);
+            color: var(--white);
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-size: 7pt;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        .category-tag {
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-size: 7pt;
+            font-weight: 800;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+        }
+
+        .category-paper {
+            background: #fef3c7;
+            color: #92400e;
+            border: 1px solid #fcd34d;
+        }
+
+        .category-lecture {
+            background: #ffedd5;
+            color: #9a3412;
+            border: 1px solid #fdba74;
+        }
+
+        .paper-type-tag {
+            font-style: italic;
+            color: #b45309;
+            font-weight: 500;
+        }
+
+        .journal { font-weight: 500; color: var(--black-secondary); }
+        .date { color: var(--blue-primary); font-weight: 500; }
+
+        /* ── Skills ── */
+        .skill-group {
+            margin-bottom: 8px;
+        }
+
+        .skill-group h4 {
+            font-size: 9pt;
+            color: var(--black-secondary);
+            font-weight: 600;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background: var(--gray-100);
+            border: 1px solid var(--gray-200);
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 8pt;
+            color: var(--black-secondary);
+        }
+
+        .skill-tag.highlight {
+            background: var(--blue-bg);
+            border-color: var(--blue-border);
+            color: var(--blue-primary);
+            font-weight: 600;
+        }
+
+        /* ── Project Cards (List) ── */
+        .proj-card {
+            margin-bottom: 10px;
+            padding: 8px 12px;
+            border: 1px solid var(--gray-200);
+            border-left: 3px solid var(--blue-primary);
+            border-radius: 0 6px 6px 0;
+            background: var(--gray-50);
+            page-break-inside: avoid;
+        }
+
+        .proj-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 4px;
+        }
+
+        .proj-card-main {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .proj-card-title {
+            font-size: 10pt;
+            font-weight: 700;
+            color: var(--black-primary);
+        }
+
+        .proj-card-roles {
+            font-size: 8pt;
+            color: var(--blue-primary);
+            font-weight: 600;
+            background: var(--blue-bg);
+            padding: 1px 6px;
+            border-radius: 3px;
+        }
+
+        .proj-card-period {
+            font-size: 8pt;
+            color: var(--blue-primary);
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        .proj-card-desc {
+            font-size: 8.5pt;
+            color: var(--black-secondary);
+            line-height: 1.5;
+            margin-bottom: 4px;
+        }
+
+        .proj-card-footer {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .proj-card-engine {
+            font-size: 7pt;
+            font-weight: 700;
+            color: var(--white);
+            background: var(--black-secondary);
+            padding: 1px 6px;
+            border-radius: 3px;
+        }
+
+        .proj-card-tech {
+            font-size: 7pt;
+            color: var(--black-tertiary);
+            font-style: italic;
+        }
+
+        /* ── Timeline ── */
+        .timeline-item {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--gray-100);
+            font-size: 8.5pt;
+        }
+
+        .timeline-item:last-child { border-bottom: none; }
+
+        .tl-period {
+            min-width: 110px;
+            color: var(--blue-primary);
+            font-weight: 500;
+            font-size: 8pt;
+        }
+
+        .tl-title {
+            flex: 1;
+            font-weight: 600;
+            color: var(--black-primary);
+        }
+
+        .tl-type {
+            font-size: 7pt;
+            background: var(--blue-bg);
+            color: var(--blue-primary);
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+
+        .tl-roles {
+            font-size: 7.5pt;
+            color: var(--black-tertiary);
+            max-width: 160px;
+            text-align: right;
+        }
+
+        /* ── Certifications ── */
+        .cert-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 0;
+            border-bottom: 1px solid var(--gray-100);
+            font-size: 9pt;
+        }
+
+        .cert-item:last-child { border-bottom: none; }
+
+        .cert-abbr {
+            background: var(--blue-primary);
+            color: var(--white);
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-size: 7pt;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+
+        .cert-title {
+            flex: 1;
+            color: var(--black-primary);
+            font-weight: 500;
+        }
+
+        .cert-date {
+            color: var(--blue-primary);
+            font-weight: 500;
+            font-size: 8pt;
+        }
+
+        /* ── Media ── */
+        .media-series {
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .media-series:last-child { border-bottom: none; }
+
+        .media-series-header {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            margin-bottom: 4px;
+        }
+
+        .media-series-header strong {
+            font-size: 10pt;
+            color: var(--black-primary);
+        }
+
+        .media-type {
+            display: inline-block;
+            font-size: 7.5pt;
+            color: var(--blue-primary);
+            font-weight: 600;
+            background: var(--blue-bg);
+            padding: 1px 6px;
+            border-radius: 3px;
+        }
+
+        .media-desc {
+            font-size: 8.5pt;
+            color: var(--black-tertiary);
+            margin-bottom: 6px;
+            line-height: 1.5;
+        }
+
+        .media-main-links {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-bottom: 6px;
+        }
+
+        .media-main-link {
+            display: inline-block;
+            font-size: 7.5pt;
+            color: var(--blue-accent);
+            text-decoration: none;
+            background: var(--blue-bg);
+            border: 1px solid var(--blue-border);
+            padding: 1px 8px;
+            border-radius: 3px;
+            font-weight: 500;
+        }
+
+        .media-main-link:hover { text-decoration: underline; }
+
+        .media-eps {
+            padding-left: 8px;
+            border-left: 2px solid var(--gray-200);
+        }
+
+        .media-ep {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            padding: 2px 0;
+            font-size: 8pt;
+        }
+
+        .media-ep-num {
+            font-weight: 700;
+            color: var(--blue-primary);
+            min-width: 32px;
+            font-size: 7pt;
+        }
+
+        .media-ep-title {
+            flex: 1;
+            color: var(--black-secondary);
+            font-weight: 500;
+        }
+
+        .media-ep-date {
+            color: var(--black-tertiary);
+            font-size: 7pt;
+        }
+
+        .media-ep-links {
+            font-size: 7pt;
+        }
+
+        .media-ep-links a {
+            color: var(--blue-accent);
+            text-decoration: none;
+            margin: 0 2px;
+        }
+
+        .media-ep-links a:hover { text-decoration: underline; }
+
+        /* ── Footer ── */
+        .resume-footer {
+            margin-top: 20px;
+            padding-top: 10px;
+            border-top: 1px solid var(--gray-200);
+            text-align: center;
+            font-size: 7.5pt;
+            color: var(--black-tertiary);
+        }
+
+        /* ── Print Overrides ── */
+        @media print {
+            body { font-size: 9pt; }
+            .resume-container { padding: 0; max-width: none; }
+            .resume-header h1 { font-size: 24pt; }
+            .resume-section { page-break-inside: avoid; }
+            a { color: var(--blue-primary) !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        
+    <header class="resume-header">
+        <h1>于陈浩然</h1>
+        <p class="role">玩法与系统策划</p>
+        <div class="contact-row">
+            <span class="email">✉ <a href="mailto:yuchenhaoran@prelude.games">yuchenhaoran@prelude.games</a></span>
+            <span class="links"><a href="https://github.com/ElectricArc-Yu" target="_blank">GitHub</a> · <a href="https://linkedin.com/in/yuchenhaoran" target="_blank">LinkedIn</a> · <a href="https://prelude.games" target="_blank">个人网站</a></span>
+        </div>
+        <p class="about">我主攻玩法与系统策划。2019 年起以 Freelancer 身份远程接项目；2023 年在一家我的世界中国版模组公司任主策划，主导 3 款原创付费模组，累计售出 120 万+ 份；2024 年与之前的合作伙伴联合创办 Prelude Games，任创意总监；2026 年完成 4 篇研究论文手稿，并进入提赛德大学攻读游戏设计硕士。主要行事风格为方向未定时，用提案推动方向确认；方向确定后，文档先行，定期同步。</p>
+    </header>
+        
+    <section class="resume-section">
+        <h2>学术论文</h2>
+        
+        <div class="paper-item">
+            <div class="paper-title">A System-Anchored Perceptual Taxonomy for Participatory Systems</div>
+            <div class="paper-meta">
+                <span class="category-tag category-paper">论文</span>
+                
+                <span class="journal">Under Review · IEEE Transactions on Games</span>
+                <span class="paper-type-tag">Full Paper</span>
+                <span class="pages">10页</span>
+                
+            </div>
+        </div>
+        <div class="paper-item">
+            <div class="paper-title">A Closed-Form Operator for Participatory Systems</div>
+            <div class="paper-meta">
+                <span class="category-tag category-paper">论文</span>
+                
+                <span class="journal">Under Review · IEEE Transactions on Games</span>
+                <span class="paper-type-tag">Full Paper</span>
+                <span class="pages">10页</span>
+                
+            </div>
+        </div>
+        <div class="paper-item">
+            <div class="paper-title">A Diagnostic-Oriented Framework for Participatory Systems</div>
+            <div class="paper-meta">
+                <span class="category-tag category-paper">论文</span>
+                
+                <span class="journal">Manuscript in Preparation</span>
+                <span class="paper-type-tag">Full Paper</span>
+                <span class="pages">10页</span>
+                
+            </div>
+        </div>
+        <div class="paper-item">
+            <div class="paper-title">A System-Anchored Perceptual Taxonomy and Closed-Form Operator for Participatory Systems: A Preliminary Empirical Validation</div>
+            <div class="paper-meta">
+                <span class="category-tag category-paper">论文</span>
+                
+                <span class="journal">Manuscript in Preparation</span>
+                <span class="paper-type-tag">Full Paper</span>
+                <span class="pages">10页</span>
+                
+            </div>
+        </div>
+    </section>
+    <section class="resume-section">
+        <h2>教育背景</h2>
+        
+        <div class="edu-item edu-in-progress">
+            <div class="edu-header">
+                <strong>提赛德大学</strong>
+                <span class="period">2026.09 - 2027.09</span>
+            </div>
+            <div class="edu-meta">
+                <span class="degree">文学硕士 (游戏设计)</span>
+                <span class="offer-badge">在读</span>
+            </div>
+            
+        </div>
+        <div class="edu-item ">
+            <div class="edu-header">
+                <strong>上海温哥华电影学院</strong>
+                <span class="period">2023.09 - 2024.09</span>
+            </div>
+            <div class="edu-meta">
+                <span class="degree">硕士预科文凭 (游戏设计)</span>
+                
+            </div>
+            
+        </div>
+        <div class="edu-item ">
+            <div class="edu-header">
+                <strong>南昌理工学院</strong>
+                <span class="period">2021.09 - 2023.06</span>
+            </div>
+            <div class="edu-meta">
+                <span class="degree">学士学位 (软件工程)</span>
+                
+            </div>
+            
+        </div>
+        <div class="edu-item ">
+            <div class="edu-header">
+                <strong>南昌理工学院</strong>
+                <span class="period">2018.09 - 2021.06</span>
+            </div>
+            <div class="edu-meta">
+                <span class="degree">专科文凭 (软件技术)</span>
+                
+            </div>
+            
+        </div>
+    </section>
+    <section class="resume-section">
+        <h2>工作经历</h2>
+        
+        <div class="exp-item">
+            <div class="exp-header">
+                <div class="exp-main">
+                    <strong class="exp-role">联合创始人 / 创意总监</strong>
+                    <span class="exp-company">上海尤古多拉希尔科技有限公司</span>
+                </div>
+                <div class="exp-meta">
+                    <span class="period">2024.05 - 2026.09</span>
+                    <span class="company-size">3-15人</span>
+                </div>
+            </div>
+            <ul class="exp-details"><li><span class="detail-badge">核心设计</span> 负责原创 IP 的核心策划案，覆盖单机 ARPG 预研和先导视觉小说两条产品线；与主程对接实现方案</li><li><span class="detail-badge">设计管理</span> 制定各类策划案模板，评审团队全部策划案，带新人到能独立负责模块</li><li><span class="detail-badge">公司运营</span> 负责对外提案、工作室商业规划和团队稳定性；早期负责招聘和部分 PM 工作；每天与另外两位联合创始人和组员同步进度</li></ul>
+        </div>
+        <div class="exp-item">
+            <div class="exp-header">
+                <div class="exp-main">
+                    <strong class="exp-role">主策划</strong>
+                    <span class="exp-company">湖南诺汐游科技有限公司</span>
+                </div>
+                <div class="exp-meta">
+                    <span class="period">2023.02 - 2023.07</span>
+                    <span class="company-size">12人</span>
+                </div>
+            </div>
+            <ul class="exp-details"><li><span class="detail-badge">全流程负责</span> 任主策划，对 3 款付费模组从早期设想到发售全程负责，主要节点包括方向确定、主体设计、参考调研、核心系统和内容、旁支系统、核心验证、试玩修改；与运营对接、策划资源的索取、做中途的方向确认</li><li><span class="detail-badge">结果</span> 《闪电英雄》100 万+ 份；《辐射生存》《恐怖岛》各 10 万+ 份</li><li><span class="detail-badge">《辐射生存》</span> 设计“建造基地 → 外出探索 → 带回资源 → 自动化”的循环；用怪物攻城给玩家回基地的理由，也给机甲和炮台一个用武之地。首发月进入平台排行榜前列</li><li><span class="detail-badge">《闪电英雄》</span> 从新人程序的练手原型里看出“轻量、不和大型模组冲突”的需求，推动单独上线；范围收在 5 个道具和 5 项能力，3 人 5 天完成</li><li><span class="detail-badge">《恐怖岛》</span> 按玩家期望和资源需求梯度安排岛屿顺序，再给每个阶段套上岛屿主题；7 人 2 个月交付</li></ul>
+        </div>
+        <div class="exp-item">
+            <div class="exp-header">
+                <div class="exp-main">
+                    <strong class="exp-role">创意、UI/UX 与开发</strong>
+                    <span class="exp-company">自由职业（远程）</span>
+                </div>
+                <div class="exp-meta">
+                    <span class="period">2019 - 2022</span>
+                    <span class="company-size">个人</span>
+                </div>
+            </div>
+            <ul class="exp-details"><li><span class="detail-badge">业务范围</span> 远程为小型团队和公司承接创意、UI/UX、C# 和前端开发，主要客户为成都飞鹰跃动科技有限责任公司</li><li><span class="detail-badge">做过的系统</span> 管理系统、CRM、文物保管库系统、古地图在线读写工具、政务内网信息系统</li><li><span class="detail-badge">项目管理</span> 担任过汉化、移植项目的 PM，也参与过若干小型游戏项目的前期设计</li><li><span class="detail-badge">流程适应</span> 适应过从快速迭代到重评审、审计的不同流程</li></ul>
+        </div>
+    </section>
+    <section class="resume-section">
+        <h2>项目时间轴</h2>
+        
+        <div class="timeline-item">
+            <span class="tl-period">2026.01 - 2026.01</span>
+            <span class="tl-title">个人作品集网站</span>
+            <span class="tl-type">Personal</span>
+            <span class="tl-roles">Full Stack Developer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2025.07 - 2025.07</span>
+            <span class="tl-title">All Story</span>
+            <span class="tl-type">Personal</span>
+            <span class="tl-roles">Designer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2025.03 - 2025.03</span>
+            <span class="tl-title">Easy Localization Tool (UE5 插件)</span>
+            <span class="tl-type">Commercial</span>
+            <span class="tl-roles">Solo Creator</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2025.01 - 2025.01</span>
+            <span class="tl-title">CGCS/WGS 坐标转换工具</span>
+            <span class="tl-type">Personal</span>
+            <span class="tl-roles">Solo Creator</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2024.11 - 至今</span>
+            <span class="tl-title">看破 (Detection!)</span>
+            <span class="tl-type">Personal</span>
+            <span class="tl-roles">Solo Creator</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2024.08 - 2026.09</span>
+            <span class="tl-title">Project FR</span>
+            <span class="tl-type">Commercial</span>
+            <span class="tl-roles">Creative Director</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2024.08 - 2026.09</span>
+            <span class="tl-title">Project DT</span>
+            <span class="tl-type">Commercial</span>
+            <span class="tl-roles">Creative Director</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2024.06 - 至今</span>
+            <span class="tl-title">RWP 世界观</span>
+            <span class="tl-type">Commercial</span>
+            <span class="tl-roles">Creative Director</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2024.06 - 2024.08</span>
+            <span class="tl-title">非法组装</span>
+            <span class="tl-type">Personal</span>
+            <span class="tl-roles">Lead Designer, Lead Programmer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2024.05 - 2024.05</span>
+            <span class="tl-title">铲屎官也是官</span>
+            <span class="tl-type">Personal</span>
+            <span class="tl-roles">Programmer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2024.02 - 2024.10</span>
+            <span class="tl-title">魔法麻将 (Magic Mahjong)</span>
+            <span class="tl-type">Personal</span>
+            <span class="tl-roles">Solo Creator</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2024.01 - 2024.03</span>
+            <span class="tl-title">VR 捞金鱼</span>
+            <span class="tl-type">Personal</span>
+            <span class="tl-roles">Designer, Lead Programmer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2023.10 - 2023.12</span>
+            <span class="tl-title">山海</span>
+            <span class="tl-type">Personal</span>
+            <span class="tl-roles">Designer, Lead Programmer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2023.06 - 2023.06</span>
+            <span class="tl-title">怪盗史莱姆</span>
+            <span class="tl-type">Personal</span>
+            <span class="tl-roles">Gameplay Designer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2023.05 - 2023.07</span>
+            <span class="tl-title">恐怖岛</span>
+            <span class="tl-type">Commercial</span>
+            <span class="tl-roles">Lead Designer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2023.05 - 2023.05</span>
+            <span class="tl-title">闪电英雄</span>
+            <span class="tl-type">Commercial</span>
+            <span class="tl-roles">Lead Designer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2023.03 - 2023.06</span>
+            <span class="tl-title">辐射生存</span>
+            <span class="tl-type">Commercial</span>
+            <span class="tl-roles">Lead Designer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2023.02 - 2023.02</span>
+            <span class="tl-title">先锋对决</span>
+            <span class="tl-type">Commercial</span>
+            <span class="tl-roles">Designer</span>
+        </div>
+        <div class="timeline-item">
+            <span class="tl-period">2022.06 - 2022.10</span>
+            <span class="tl-title">夹江县不动产登记信息管理平台</span>
+            <span class="tl-type">Commercial</span>
+            <span class="tl-roles">Full Stack Developer</span>
+        </div>
+    </section>
+        <div class="resume-footer">
+            于陈浩然 · 学术简历 · 导出时间: 2026-01-15
+        </div>
+    </div>
+</body>
+</html>

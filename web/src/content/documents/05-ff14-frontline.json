@@ -1,0 +1,26 @@
+{
+  "id": "ff14-frontline",
+  "titles": {
+    "CN": "FFXIV战场系统设计提案",
+    "EN": "FFXIV Frontline System Design Proposal",
+    "JA": "FFXIVフロントライン システム設計提案書"
+  },
+  "date": "2024.03",
+  "descriptions": {
+    "CN": "申请SE第三工作室系统策划岗位（PVP方向）时撰写的测试题。针对《最终幻想14》现有战场（Frontline）玩法进行深度分析，并提出新规则与系统优化方案。",
+    "EN": "A test assignment written when applying for the System Planner position (PVP direction) at Square Enix Creative Business Unit III. Features in-depth analysis of FFXIV's existing Frontline PVP mode with proposed new rules and system improvements.",
+    "JA": "スクウェア・エニックス第三開発事業本部（CBU III）のシステムプランナー（PVP担当）に応募した際に作成した課題。FFXIVの既存のフロントライン（PVP）を深く分析し、新ルールとシステムの最適化案を提案したもの。"
+  },
+  "url": "/assets/docs/FF14FrontlineDesign.pdf",
+  "category": "GDD",
+  "gddType": "Test",
+  "originalLangs": "JA",
+  "lengths": "44",
+  "isInternal": false,
+  "publisher": "None",
+  "targetPositions": {
+    "CN": "SE第三工作室 系统策划 (PVP向)",
+    "EN": "SE CBU III System Planner (PVP)",
+    "JA": "スクエニ 第三開発事業本部 システムプランナー (PVP担当)"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "validation",
+  "titles": {
+    "CN": "A System-Anchored Perceptual Taxonomy and Closed-Form Operator for Participatory Systems: A Preliminary Empirical Validation",
+    "EN": "A System-Anchored Perceptual Taxonomy and Closed-Form Operator for Participatory Systems: A Preliminary Empirical Validation",
+    "JA": "A System-Anchored Perceptual Taxonomy and Closed-Form Operator for Participatory Systems: A Preliminary Empirical Validation"
+  },
+  "descriptions": {
+    "CN": "探明系统级属性如何塑造玩家的评估及后续参与，始终是游戏研究的核心挑战。本文对两项联合适用的理论构念——系统架构与行为分类学（TSAB）及推拉摩擦比算子（PPFRO）进行了首次实证检验，通过显式解析机制将可解释的系统属性与主观情感及行为留存相连接。基于跨越4个游戏生态与1个生产力软件系统的2,497条用户评价，评估了其结构效度、预测效用、对标注噪声的鲁棒性及外推能力。28维TSAB表征表现出较低的维度间依赖性（平均|rho|=0.2103；平均VIF=2.4337，N=101），能够有效预测情感极性与留存/流失行为。PPFRO在保持相当预测精度的同时捕获了TSAB 96.3%的解释方差，为跨游戏生态与相关参与式领域的系统诊断与机制分析提供了实证支撑。",
+    "EN": "Understanding how system-level properties shape players' evaluations and subsequent participation remains a central challenge in game research. We present the first empirical examination of two jointly applicable theoretical constructs, the Taxonomy of System Architecture and Behaviour (TSAB) and the Push--Pull Friction Ratio Operator (PPFRO), that link interpretable system attributes to subjective sentiment and behavioural retention through a closed-form mechanism. Using 2,497 user reviews spanning four game ecosystems and one productivity-software system, we evaluate structural validity, predictive utility, robustness to annotation noise, and extrapolative reach. The 28-dimensional TSAB representation exhibits low inter-dimensional dependence (mean |rho|=0.2103; mean VIF=2.4337, N=101) and predicts sentiment polarity (AUC 95% CI: TSAB [0.9294,0.9497]; PPFRO [0.9212,0.9497]) and churn/retention (AUC 95% CI: TSAB [0.6424,0.7173]; PPFRO [0.6442,0.6958]). PPFRO captures 96.3% of TSAB's explained variance while maintaining comparable predictive accuracy, and preliminary temporal hold-out and cross-domain tests indicate that its signal persists beyond the training distribution. Perturbation experiments further demonstrate resilience to substantial annotation noise. Together, these results establish an empirical chain from theoretically grounded system structure to prediction, interpretable mechanistic reduction, and preliminary extrapolation, while providing initial evidence for transfer across games, time, and a related participatory domain.",
+    "JA": "システムレベルの属性がプレイヤーの評価やその後の参加行動にどのように影響を与えるかを明らかにすることは、ゲーム研究における中心課題である。本論文では、解釈可能なシステム属性と主観的感情・行動継続を陽形式の数理メカニズムで結びつける2つの理論的構成概念、すなわちシステム構造・行動分類学（TSAB）およびプッシュ・プル摩擦比作用素（PPFRO）に対する初の実証的検証を行う。4つのゲームエコシステムと1つの生産性ソフトウェアにまたがる2,497件のユーザーレビューを用い、構造的妥当性、予測的有用性、アノテーションノイズへの耐性、外挿性を評価。28次元のTSAB表現は低い次元間相関を示し、感情の極性および離脱／継続を有意に予測した。PPFROは同等の予測精度を維持しながらTSABの説明分散の96.3%を捉え、領域横断的なシステム診断のための実証的基盤を確立した。"
+  },
+  "category": "Paper",
+  "paperType": "Full Paper",
+  "originalLangs": "EN",
+  "lengths": "10",
+  "isInternal": false,
+  "journal": "Manuscript in Preparation",
+  "publisher": "None",
+  "impactFactor": "0",
+  "preprintUrl": "",
+  "externalUrl": ""
+}

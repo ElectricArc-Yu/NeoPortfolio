@@ -1,0 +1,119 @@
+{
+  "id": "e-analysis",
+  "seriesNames": {
+    "CN": "E起分析",
+    "EN": "E-Analysis",
+    "JA": "E起分析"
+  },
+  "type": "video-series",
+  "seriesBadges": [
+    "Video",
+    "Article"
+  ],
+  "languages": [
+    "%R%Chinese"
+  ],
+  "descriptions": {
+    "CN": "深度游戏设计分析系列，探讨各类游戏的机制设计、内容规划与用户体验优化。",
+    "EN": "In-depth game design analysis series, exploring mechanics design, content planning, and UX optimization across various games.",
+    "JA": "ディープなゲームデザイン分析シリーズ。様々なゲームのメカニクス設計、コンテンツ企画、ユーザーエクスペリエンスの最適化について探求します。"
+  },
+  "thumbnail": "/assets/images/media/e-analysis-cover.png",
+  "episodes": [
+    {
+      "id": "e-analysis-00",
+      "type": "video",
+      "episodeNumber": "00",
+      "titles": {
+        "CN": "FF14新月岛已知内容分析与猜测",
+        "EN": "FF14 Crescent Isle Known Content Analysis & Speculation",
+        "JA": "FF14 三日月の島 既知の内容分析と予想"
+      },
+      "date": "2025.02",
+      "links": [
+        {
+          "platform": "Bilibili",
+          "urls": {
+            "CN": "https://www.bilibili.com/video/BV1pwKKetEAc",
+            "EN": "https://www.bilibili.com/video/BV1pwKKetEAc",
+            "JA": "https://www.bilibili.com/video/BV1pwKKetEAc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e-analysis-01",
+      "type": "video",
+      "episodeNumber": "01",
+      "titles": {
+        "CN": "FF14 7.2x 永久的探求者 PLL细节与设计分析",
+        "EN": "FF14 7.2x Eternal Seekers PLL Details & Design Analysis",
+        "JA": "FF14 7.2x 永遠の探求者 PLLの詳細とデザイン分析"
+      },
+      "date": "2025.03",
+      "links": [
+        {
+          "platform": "Bilibili",
+          "urls": {
+            "CN": "https://www.bilibili.com/video/BV1M8XHY7EmP",
+            "EN": "https://www.bilibili.com/video/BV1M8XHY7EmP",
+            "JA": "https://www.bilibili.com/video/BV1M8XHY7EmP"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e-analysis-02",
+      "type": [
+        "video",
+        "article"
+      ],
+      "episodeNumber": "02",
+      "titles": {
+        "CN": "如何设计一个高难度的战斗体验？深度解析《燕云十六声》高难度下战斗机制设计的痛点与优化空间",
+        "EN": "How to Design a High-Difficulty Combat Experience? Deep Dive into \"Where Winds Meet\" Combat Mechanics",
+        "JA": "高難易度の戦闘体験をいかに設計するか？『燕雲十六声』の高難易度における戦闘メカニクス設計の課題と最適化の余地を深掘り解析"
+      },
+      "date": "2025.04",
+      "links": [
+        {
+          "platform": "Bilibili",
+          "urls": {
+            "CN": "https://www.bilibili.com/video/BV1CydhYzEv2",
+            "EN": "https://www.bilibili.com/video/BV1CydhYzEv2",
+            "JA": "https://www.bilibili.com/video/BV1CydhYzEv2"
+          }
+        },
+        {
+          "platform": "GameRes",
+          "urls": {
+            "CN": "https://bbs.gameres.com/thread_910271_1_1.html",
+            "EN": "https://bbs.gameres.com/thread_910271_1_1.html",
+            "JA": "https://bbs.gameres.com/thread_910271_1_1.html"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e-analysis-03",
+      "episodeNumber": "03",
+      "type": "article",
+      "titles": {
+        "CN": "什么是认知",
+        "EN": "What is Cognition",
+        "JA": "認知とは何か"
+      },
+      "date": "2025.12",
+      "links": [
+        {
+          "platform": "Gcores",
+          "urls": {
+            "CN": "https://www.gcores.com/articles/207902",
+            "EN": "https://www.gcores.com/articles/207902",
+            "JA": "https://www.gcores.com/articles/207902"
+          }
+        }
+      ]
+    }
+  ]
+}

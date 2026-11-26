@@ -1,0 +1,70 @@
+{
+  "id": "owmc",
+  "mainProjectId": "netease-minecraft-mod",
+  "titles": {
+    "CN": "先锋对决",
+    "EN": "Overwatch in Minecraft",
+    "JA": "オーバーウォッチ in Minecraft"
+  },
+  "type": "Commercial",
+  "showPriority": 67,
+  "engine": "Python",
+  "gameType": [
+    "FPS",
+    "Hero Shooter"
+  ],
+  "role": [
+    "Designer"
+  ],
+  "techStack": [
+    "UX Design"
+  ],
+  "thumbnail": "/assets/images/OWMCCover.png",
+  "shortDescriptions": {
+    "CN": "经典英雄射击机制在MC框架下的玩法移植，聚焦移动端触控UX适配与操作调优。",
+    "EN": "Hero shooter mechanics adaptation in Minecraft, focusing on mobile touch UX and controls tuning.",
+    "JA": "ヒーローシューターのメカニクスをMinecraft向けに移植。モバイル端末のタッチUX適合と操作性調整を担当。"
+  },
+  "sales": "10K+",
+  "platforms": {
+    "CN": "我的世界 (中国版)",
+    "EN": "Minecraft (NetEase)",
+    "JA": "Minecraft (NetEase中国版)"
+  },
+  "durations": {
+    "CN": "约3周",
+    "EN": "About 3 Weeks",
+    "JA": "約3週間"
+  },
+  "teamSizes": {
+    "CN": "4 人",
+    "EN": "4 people",
+    "JA": "4人"
+  },
+  "prices": {
+    "CN": "10 RMB",
+    "EN": "1.99 USD",
+    "JA": "￥220"
+  },
+  "startDate": "2023.02",
+  "endDate": "2023.02",
+  "images": [
+    "/assets/images/OWMCCover.png",
+    "/assets/images/Overwatch.png"
+  ],
+  "video": "/assets/images/OWMC.mp4",
+  "links": [
+    {
+      "labels": {
+        "CN": "发布页面",
+        "EN": "Release Page",
+        "JA": "リリースページ"
+      },
+      "urls": {
+        "CN": "https://resource-minecraft.h5.163.com/#/detail?id=4662108906629006831",
+        "EN": "https://resource-minecraft.h5.163.com/#/detail?id=4662108906629006831"
+      },
+      "type": "Release Page"
+    }
+  ]
+}

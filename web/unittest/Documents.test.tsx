@@ -1,21 +1,23 @@
+import type React from 'react';
 import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, it, expect, vi } from 'vitest';
-import Documents from '../src/pages/Documents';
-import { LanguageProvider } from '../src/context/LanguageContext';
+import Documents from '@/features/documents/Documents';
+import { LanguageProvider } from '@/i18n/LanguageProvider';
 
 // Mock Framer Motion
+type MockProps = React.PropsWithChildren<React.HTMLAttributes<HTMLElement>>;
 vi.mock('framer-motion', () => ({
     motion: {
-        div: ({ children, ...props }: any) => <div {...props}>{children}</div>,
-        header: ({ children, ...props }: any) => <header {...props}>{children}</header>,
-        section: ({ children, ...props }: any) => <section {...props}>{children}</section>,
-        h1: ({ children, ...props }: any) => <h1 {...props}>{children}</h1>,
+        div: ({ children, ...props }: MockProps) => <div {...props}>{children}</div>,
+        header: ({ children, ...props }: MockProps) => <header {...props}>{children}</header>,
+        section: ({ children, ...props }: MockProps) => <section {...props}>{children}</section>,
+        h1: ({ children, ...props }: MockProps) => <h1 {...props}>{children}</h1>,
     },
-    AnimatePresence: ({ children }: any) => <>{children}</>,
+    AnimatePresence: ({ children }: React.PropsWithChildren) => <>{children}</>,
 }));
 
 // Mock Data
-vi.mock('../src/data/documents', () => ({
+vi.mock('@/content', () => ({
     publicDocs: [
         {
             id: 'doc-1',
@@ -44,39 +46,15 @@ vi.mock('../src/data/documents', () => ({
     ]
 }));
 
-// Mock siteConfig
-vi.mock('../src/data/siteConfig', () => ({
-    siteConfig: {
-        i18n: {
-            defaultLanguage: 'EN',
-            languages: [
-                { code: 'EN', label: 'English' },
-                { code: 'CN', label: '简体中文' }
-            ]
-        },
-        pages: {
-            documents: {
-                titles: { EN: 'Writing & Lectures' },
-                subtitles: { EN: 'Collection of documents' }
-            }
-        },
-        brand: {
-            titles: { EN: 'Portfolio' },
-            titleFormat: 'GlobalPage'
-        }
-    }
-}));
-
-// Mock translations
-vi.mock('../src/data/translations', () => ({
-    translations: {
-        EN: {
-            'Academic Papers': 'Academic Papers',
-            'Lectures & Writing': 'Lectures & Writing',
-            'Past Paper Work Examples': 'Past Paper Work Examples',
-            'Full Game Design Documents': 'Full Game Design Documents',
-            'Published': 'Published'
-        }
+// Mock UI messages
+vi.mock('@/i18n/languages', async () =>
+    (await import('./helpers/i18nMock')).languagesModule({
+    EN: {
+        'Academic Papers': 'Academic Papers',
+        'Lectures & Writing': 'Lectures & Writing',
+        'Past Paper Work Examples': 'Past Paper Work Examples',
+        'Full Game Design Documents': 'Full Game Design Documents',
+        'Published': 'Published'
     }
 }));
 

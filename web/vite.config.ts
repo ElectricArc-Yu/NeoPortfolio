@@ -1,10 +1,14 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import path from 'node:path'
 
 // https://vite.dev/config/
-export default defineConfig(({ mode }) => ({
+export default defineConfig({
   plugins: [react()],
-  base: mode === 'production' ? '/' : '/NeoPortfolio/',
+  resolve: {
+    alias: { '@': path.resolve(__dirname, './src') },
+  },
+  base: '/',
   build: {
     rollupOptions: {
       output: {
@@ -16,4 +20,4 @@ export default defineConfig(({ mode }) => ({
       }
     }
   }
-}))
+})

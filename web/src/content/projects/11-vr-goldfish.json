@@ -1,0 +1,62 @@
+{
+  "id": "vr-goldfish",
+  "titles": {
+    "CN": "VR 捞金鱼",
+    "EN": "VR Goldfish Catching",
+    "JA": "VR 金魚すくい"
+  },
+  "type": "Personal",
+  "showPriority": 65,
+  "engine": "Unity",
+  "gameType": "Simulation",
+  "role": [
+    "Designer",
+    "Lead Programmer"
+  ],
+  "techStack": [
+    "Unity",
+    "Oculus VR",
+    "C#"
+  ],
+  "thumbnail": "/assets/images/VRCatchThemAll.jpg",
+  "shortDescriptions": {
+    "CN": "基于Oculus Quest 2的第一人称体感模拟游戏，聚焦手部平稳度判定与物理交互调优。",
+    "EN": "First-person VR simulation for Oculus Quest 2, focusing on motion stability tracking and physics feel tuning.",
+    "JA": "Oculus Quest 2向け一人称視点VR体感ゲーム。手の安定性判定と物理インタラクション調整に注力。"
+  },
+  "workHours": 132,
+  "platforms": {
+    "CN": "Oculus Quest 2",
+    "EN": "Oculus Quest 2",
+    "JA": "Oculus Quest 2"
+  },
+  "durations": {
+    "CN": "2024.01-2024.03",
+    "EN": "Jan 2024 - Mar 2024",
+    "JA": "2024年1月 - 2024年3月"
+  },
+  "startDate": "2024.01",
+  "endDate": "2024.03",
+  "teamSizes": {
+    "CN": "7人",
+    "EN": "7-person",
+    "JA": "7人"
+  },
+  "images": [
+    "/assets/images/VRCatchThemAll.jpg"
+  ],
+  "links": [
+    {
+      "labels": {
+        "CN": "仓库地址",
+        "EN": "Repo",
+        "JA": "リポジトリ"
+      },
+      "urls": {
+        "CN": "https://github.com/ElectricArc-Yu/Portfolio/tree/main/Writerside/downloadable/LFS_Download/GoldFishScrooping",
+        "EN": "https://github.com/ElectricArc-Yu/Portfolio/tree/main/Writerside/downloadable/LFS_Download/GoldFishScrooping"
+      },
+      "type": "repo"
+    }
+  ]
+}

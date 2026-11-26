@@ -1,0 +1,48 @@
+{
+  "id": "rwp-worldview",
+  "titles": {
+    "CN": "RWP 世界观",
+    "EN": "Real World Project (RWP)",
+    "JA": "RWP 世界観"
+  },
+  "type": "Commercial",
+  "showPriority": 68,
+  "engine": "Other",
+  "gameType": [
+    "World-building",
+    "IP Framework"
+  ],
+  "role": [
+    "Creative Director"
+  ],
+  "techStack": [
+    "Narrative Design",
+    "IP Strategy"
+  ],
+  "thumbnail": "",
+  "shortDescriptions": {
+    "CN": "原创IP世界观底层架构构建，支撑多品类游戏产品线与长期内容扩展。",
+    "EN": "Foundational worldbuilding and lore architecture for an original IP, supporting multi-genre games and long-term content expansion.",
+    "JA": "オリジナルIPの基盤となる世界観フレームワーク構築。複数ジャンルの製品展開と長期的なコンテンツ拡張を支える。"
+  },
+  "sales": "IP Foundation",
+  "platforms": {
+    "CN": "IP 基础设施",
+    "EN": "IP Infrastructure",
+    "JA": "IPインフラ"
+  },
+  "durations": {
+    "CN": "约1年 (持续完善)",
+    "EN": "About 1 year (implementing)",
+    "JA": "約1年 (継続的に改善中)"
+  },
+  "startDate": "2024.06",
+  "endDate": "Present",
+  "teamSizes": {
+    "CN": "4人核心团队",
+    "EN": "4-person Core Team",
+    "JA": "コアチーム4名"
+  },
+  "images": [],
+  "links": []
+}

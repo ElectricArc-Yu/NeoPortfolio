@@ -1,0 +1,26 @@
+{
+  "id": "pre-research-test",
+  "titles": {
+    "CN": "预研项目笔试题",
+    "EN": "Pre-Research Project Test",
+    "JA": "先行研究プロジェクト 筆記試験課題"
+  },
+  "date": "2025.11",
+  "descriptions": {
+    "CN": "针对创意型预研项目岗位撰写的攻坚型笔试题，展示从零到一的创意设计能力、系统架构思维以及创新性玩法探索。内容涵盖项目定位、核心玩法设计、系统拆解与技术预研等多个维度。",
+    "EN": "A challenging written test for a creative pre-research project position, demonstrating ability to design from zero to one, system architecture thinking, and innovative gameplay exploration. Covers project positioning, core gameplay design, system breakdown, and technical pre-research.",
+    "JA": "クリエイティブな先行研究プロジェクト職向けの高度な筆記課題。ゼロからイチへのクリエイティブ力、システムアーキテクチャ思考、革新的なゲームプレイ探索を提示。プロジェクトのポジショニング、コアプレイ設計、システム分解、技術的予察など多角的な内容。"
+  },
+  "url": "/assets/docs/Test4.pdf",
+  "category": "GDD",
+  "gddType": "Test",
+  "originalLangs": "CN",
+  "lengths": "36",
+  "isInternal": false,
+  "publisher": "None",
+  "targetPositions": {
+    "CN": "预研项目策划",
+    "EN": "Pre-Research Project Designer",
+    "JA": "先行研究プロジェクトプランナー"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "chanshiyeshiguan",
+  "titles": {
+    "CN": "铲屎官也是官",
+    "EN": "Chan Shi Ye Shi Guan",
+    "JA": "猫の家来も立派な役人"
+  },
+  "type": "Personal",
+  "collection": "jam",
+  "showPriority": 30,
+  "engine": "Unity",
+  "gameType": "RPG",
+  "role": [
+    "Programmer"
+  ],
+  "techStack": [
+    "Unity",
+    "C#"
+  ],
+  "thumbnail": "/assets/images/ChanShiGuanYeShiGuan.png",
+  "shortDescriptions": {
+    "CN": "2D俯视角Roguelike RPG，负责实体交互、合成机制与数据驱动配置的代码实现。",
+    "EN": "Top-down 2D Roguelike RPG; contributed entity interactions, crafting systems, and data-driven configuration.",
+    "JA": "トップダウン視点2D Roguelike RPG。エンティティ操作、調合システム、データ駆動型実装を担当。"
+  },
+  "workHours": 100,
+  "platforms": {
+    "CN": "PC",
+    "EN": "PC",
+    "JA": "PC"
+  },
+  "durations": {
+    "CN": "2024.05",
+    "EN": "May 2024",
+    "JA": "2024年5月"
+  },
+  "startDate": "2024.05",
+  "endDate": "2024.05",
+  "teamSizes": {
+    "CN": "10+ 人",
+    "EN": "10+ People",
+    "JA": "10名以上"
+  },
+  "images": [
+    "/assets/images/ChanShiGuanYeShiGuan.png",
+    "/assets/images/CSYSG_01.png",
+    "/assets/images/CSYSG_02.png"
+  ],
+  "links": [
+    {
+      "labels": {
+        "CN": "游戏页面",
+        "EN": "Game Page",
+        "JA": "ゲームページ"
+      },
+      "urls": {
+        "CN": "https://www.gcores.com/games/126694",
+        "EN": "https://www.gcores.com/games/126694"
+      },
+      "type": "demo"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "professional-communication",
+  "titles": {
+    "CN": "策划专业度提升指南：认知纠偏与沟通技巧",
+    "EN": "Professional Communication Guide for Game Designers",
+    "JA": "ゲームプランナーのためのプロフェッショナル・コミュニケーションガイド"
+  },
+  "date": "2025.11",
+  "descriptions": {
+    "CN": "针对游戏策划行业的认知与沟通实践指南，帮助从业者建立严谨的设计思维，提升与程序、美术、制作人等跨职能协作时的沟通效率与专业素养。",
+    "EN": "A practical guide on design thinking and professional communication in the game industry, helping designers establish structured mindsets and improve cross-functional collaboration with programmers, artists, and producers.",
+    "JA": "ゲーム業界における設計思考とコミュニケーションの実践ガイド。論理的な思考法を身につけ、プログラマーやアーティスト、プロデューサーとの部門間協業における円滑なコミュニケーションを支援する。"
+  },
+  "url": "/assets/docs/Method2.pdf",
+  "category": "GDD",
+  "gddType": "Methodology",
+  "originalLangs": "CN",
+  "lengths": "8",
+  "publisher": "None",
+  "isInternal": true
+}

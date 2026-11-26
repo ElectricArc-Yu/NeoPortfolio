@@ -1,0 +1,102 @@
+{
+  "id": "rwp",
+  "titles": {
+    "CN": "RWP 相关",
+    "EN": "RWP Projects",
+    "JA": "RWP 関連"
+  },
+  "type": "Commercial",
+  "showPriority": 100,
+  "engine": "Other",
+  "gameType": [
+    "World-building",
+    "Visual Novel",
+    "RPG"
+  ],
+  "role": [
+    "Creative Director"
+  ],
+  "thumbnail": "/assets/images/FR_SystemDiagram.png",
+  "shortDescriptions": {
+    "CN": "Prelude Games 原创 IP 相关业务。",
+    "EN": "Work on Prelude Games' original IP.",
+    "JA": "Prelude GamesのオリジナルIPに関する業務。"
+  },
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "世界观",
+        "EN": "World-building",
+        "JA": "世界観"
+      },
+      "percentage": 50
+    },
+    {
+      "labels": {
+        "CN": "视觉小说",
+        "EN": "Visual novel",
+        "JA": "ビジュアルノベル"
+      },
+      "percentage": 10
+    },
+    {
+      "labels": {
+        "CN": "RPG",
+        "EN": "RPG",
+        "JA": "RPG"
+      },
+      "percentage": 20
+    },
+    {
+      "labels": {
+        "CN": "其他内部业务",
+        "EN": "Other internal work",
+        "JA": "その他社内業務"
+      },
+      "percentage": 20
+    },
+    {
+      "labels": {
+        "CN": "外部业务",
+        "EN": "External work",
+        "JA": "社外業務"
+      },
+      "percentage": 10
+    }
+  ],
+  "durations": {
+    "CN": "2024.08 – 2026.09",
+    "EN": "2024.08 – 2026.09",
+    "JA": "2024.08 – 2026.09"
+  },
+  "startDate": "2024.08",
+  "endDate": "2026.09",
+  "teamSizes": {
+    "CN": "最多 15 人",
+    "EN": "Up to 15 people",
+    "JA": "最大15人"
+  },
+  "status": {
+    "CN": "未发售",
+    "EN": "Unreleased",
+    "JA": "未発売"
+  },
+  "children": [
+    "project-fr",
+    "project-dt",
+    "rwp-worldview"
+  ],
+  "images": [],
+  "links": [
+    {
+      "labels": {
+        "CN": "Waitlist",
+        "EN": "Waitlist",
+        "JA": "Waitlist"
+      },
+      "urls": {},
+      "type": "waitlist"
+    }
+  ],
+  "featured": true
+}

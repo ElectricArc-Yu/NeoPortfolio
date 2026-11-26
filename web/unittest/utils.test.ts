@@ -1,29 +1,8 @@
-import { describe, it, expect, vi } from 'vitest';
-import { getAssetPath } from '../src/utils/assetPath';
-import { getLocalizedValue, getFormattedTitle } from '../src/utils/i18n';
-import { getDisplayUrl } from '../src/utils/links';
-import { getRoleCategory } from '../src/utils/projectUtils';
-
-// Mock siteConfig for i18n tests
-vi.mock('../src/data/siteConfig', () => ({
-    siteConfig: {
-        brand: {
-            titles: { EN: 'My Portfolio', CN: '我的作品集' },
-            titleFormat: 'GlobalPage'
-        },
-        pages: {
-            'home': { titles: { EN: 'Home', CN: '主页' } },
-            'resume': { titles: { EN: 'Resume' } }
-        },
-        i18n: {
-            defaultLanguage: 'EN',
-            languages: [
-                { code: 'EN', label: 'English' },
-                { code: 'CN', label: '简体中文' }
-            ]
-        }
-    }
-}));
+import { describe, it, expect } from 'vitest';
+import { getAssetPath } from '@/shared/lib/assetPath';
+import { getLocalizedValue, resolveOriginalLang, resolveLength } from '@/i18n/localize';
+import { formatTitle } from '@/app/layout/usePageMeta';
+import { getRoleCategory } from '@/shared/lib/roles';
 
 describe('Asset Utilities', () => {
     it('getAssetPath should return empty string for empty input', () => {
@@ -75,45 +54,44 @@ describe('I18n Utilities', () => {
         });
     });
 
-    describe('getFormattedTitle', () => {
-        it('should format title in GlobalPage mode', () => {
-            expect(getFormattedTitle('home', 'EN')).toBe('My Portfolio | Home');
+    describe('formatTitle', () => {
+        it('formats GlobalPage and PageGlobal', () => {
+            expect(formatTitle('My Portfolio', 'Home', 'GlobalPage')).toBe('My Portfolio | Home');
+            expect(formatTitle('My Portfolio', 'Home', 'PageGlobal')).toBe('Home | My Portfolio');
         });
 
-        it('should return global title only if page not found', () => {
-            expect(getFormattedTitle('non-existent', 'EN')).toBe('My Portfolio');
+        it('returns the global title when there is no page title', () => {
+            expect(formatTitle('My Portfolio', undefined, 'GlobalPage')).toBe('My Portfolio');
         });
 
-        it('should use custom title if provided', () => {
-            expect(getFormattedTitle('home', 'EN', 'Custom')).toBe('My Portfolio | Custom');
-        });
-
-        it('should handle missing pageKey', () => {
-            expect(getFormattedTitle(undefined, 'EN')).toBe('My Portfolio');
+        it('honours GlobalOnly and PageOnly', () => {
+            expect(formatTitle('My Portfolio', 'Home', 'GlobalOnly')).toBe('My Portfolio');
+            expect(formatTitle('My Portfolio', 'Home', 'PageOnly')).toBe('Home');
         });
     });
-});
 
-describe('Link Utilities', () => {
-    it('getDisplayUrl should return correct language URL', () => {
-        const link = { urls: { EN: 'en.com', CN: 'cn.com' }, labels: { EN: 'Link' }, type: 'demo' as const };
-        expect(getDisplayUrl(link, 'CN')).toBe('cn.com');
+    describe('resolveOriginalLang', () => {
+        const t = (k: string) => ({ 'lang.KR': 'Korean' } as Record<string, string>)[k] ?? k;
+        it('maps a code shorthand through lang.<CODE> keys', () => {
+            expect(resolveOriginalLang('kr', 'EN', t)).toBe('Korean');
+        });
+        it('returns unknown codes unchanged', () => {
+            expect(resolveOriginalLang('XX', 'EN', t)).toBe('XX');
+        });
+        it('resolves a Localized object', () => {
+            expect(resolveOriginalLang({ EN: 'English', CN: '英文' }, 'CN', t)).toBe('英文');
+        });
     });
 
-    it('getDisplayUrl should fall back to CN then EN then first key', () => {
-        const link = { urls: { JA: 'ja.com', CN: 'cn.com' }, labels: { EN: 'Link' }, type: 'demo' as const };
-        expect(getDisplayUrl(link, 'EN')).toBe('cn.com');
-
-        const link2 = { urls: { JA: 'ja.com', EN: 'en.com' }, labels: { EN: 'Link' }, type: 'demo' as const };
-        expect(getDisplayUrl(link2, 'FR')).toBe('en.com');
-
-        const link3 = { urls: { JA: 'ja.com' }, labels: { EN: 'Link' }, type: 'demo' as const };
-        expect(getDisplayUrl(link3, 'FR')).toBe('ja.com');
-    });
-
-    it('getDisplayUrl should handle undefined urls', () => {
-        expect(getDisplayUrl({ urls: undefined as any, type: 'demo' as const } as any, 'EN')).toBeUndefined();
-        expect(getDisplayUrl({ type: 'demo' as const } as any, 'EN')).toBeUndefined();
+    describe('resolveLength', () => {
+        it('generates page counts per language', () => {
+            expect(resolveLength('8', 'CN')).toBe('8页');
+            expect(resolveLength('1', 'EN')).toBe('1 Page');
+            expect(resolveLength('8', 'JA')).toBe('8ページ');
+        });
+        it('returns free text unchanged', () => {
+            expect(resolveLength('45 min', 'EN')).toBe('45 min');
+        });
     });
 });
 

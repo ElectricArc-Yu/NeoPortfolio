@@ -1,0 +1,52 @@
+{
+  "id": "jiajiang-platform",
+  "titles": {
+    "CN": "夹江县不动产登记信息管理平台",
+    "EN": "Intranet Real Estate Platform",
+    "JA": "不動産登記情報管理プラットフォーム"
+  },
+  "type": "Commercial",
+  "collection": "tools",
+  "showPriority": 5,
+  "engine": "Other",
+  "gameType": "Web Site",
+  "role": [
+    "Full Stack Developer"
+  ],
+  "techStack": [
+    "C#",
+    "SQL"
+  ],
+  "thumbnail": "",
+  "shortDescriptions": {
+    "CN": "政务内网不动产登记信息管理系统，负责前端构建与后端功能协助。",
+    "EN": "Government intranet real estate management system; contributed frontend development and backend assistance.",
+    "JA": "政府内線ネットワーク向け不動産登記情報管理システム。フロントエンド構築とバックエンド支援を担当。"
+  },
+  "workHours": 200,
+  "platforms": {
+    "CN": "Web (政务内网)",
+    "EN": "Web (Intranet)",
+    "JA": "Web (イントラネット)"
+  },
+  "durations": {
+    "CN": "2022.06 - 2022.10",
+    "EN": "Jun 2022 - Oct 2022",
+    "JA": "2022年6月 - 2022年10月"
+  },
+  "startDate": "2022.06",
+  "endDate": "2022.10",
+  "prices": {
+    "CN": "保密",
+    "EN": "Confidential",
+    "JA": "非公開"
+  },
+  "sales": "1 Unit",
+  "teamSizes": {
+    "CN": "3人",
+    "EN": "3 People",
+    "JA": "3名"
+  },
+  "images": [],
+  "links": []
+}

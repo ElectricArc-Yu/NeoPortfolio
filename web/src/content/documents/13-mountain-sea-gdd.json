@@ -1,0 +1,21 @@
+{
+  "id": "mountain-sea-gdd",
+  "titles": {
+    "CN": "山海 - 游戏设计文档",
+    "EN": "The Mountain Sea - GDD",
+    "JA": "山海 - ゲーム設計書"
+  },
+  "date": "2023.10",
+  "descriptions": {
+    "CN": "2D动作平台游戏的完整策划文档，包含核心双形态战斗系统拆解、关卡机制与数值规划。",
+    "EN": "Complete GDD for a 2D action platformer, detailing dual-form combat systems, level design mechanics, and progression pacing.",
+    "JA": "2Dアクションプラットフォーマーの完全なゲーム設計書。双形態戦闘システム、ステージギミック、レベル設計を網羅。"
+  },
+  "url": "/assets/docs/TheMountainSeaGDD.pdf",
+  "category": "GDD",
+  "gddType": "GDD",
+  "originalLangs": "CN",
+  "lengths": "17",
+  "publisher": "None",
+  "isInternal": false
+}

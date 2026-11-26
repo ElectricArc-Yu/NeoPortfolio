@@ -1,0 +1,99 @@
+{
+  "id": "project-dt",
+  "titles": {
+    "CN": "Project DT",
+    "EN": "Project DT",
+    "JA": "Project DT"
+  },
+  "type": "Commercial",
+  "showPriority": 69,
+  "engine": "Other",
+  "gameType": [
+    "Visual Novel"
+  ],
+  "role": [
+    "Creative Director"
+  ],
+  "thumbnail": "",
+  "shortDescriptions": {
+    "CN": "同世界观下带有解谜玩法的视觉小说。",
+    "EN": "A visual novel with puzzle gameplay, set in the same world.",
+    "JA": "同じ世界観を舞台にした、謎解き要素のあるビジュアルノベル。"
+  },
+  "platforms": {
+    "CN": "PC（键鼠）",
+    "EN": "PC (keyboard and mouse)",
+    "JA": "PC（キーボード・マウス）"
+  },
+  "durations": {
+    "CN": "2024.08 – 2026.09",
+    "EN": "2024.08 – 2026.09",
+    "JA": "2024.08 – 2026.09"
+  },
+  "startDate": "2024.08",
+  "endDate": "2026.09",
+  "teamSizes": {
+    "CN": "选择不公开",
+    "EN": "Undisclosed",
+    "JA": "非公開"
+  },
+  "images": [],
+  "links": [
+    {
+      "labels": {
+        "CN": "Waitlist",
+        "EN": "Waitlist",
+        "JA": "Waitlist"
+      },
+      "urls": {},
+      "type": "waitlist"
+    }
+  ],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "世界观设计",
+        "EN": "World-building",
+        "JA": "世界観設計"
+      },
+      "percentage": 30
+    },
+    {
+      "labels": {
+        "CN": "剧情设计",
+        "EN": "Story design",
+        "JA": "シナリオ設計"
+      },
+      "percentage": 20
+    },
+    {
+      "labels": {
+        "CN": "玩法设计",
+        "EN": "Gameplay design",
+        "JA": "ゲームプレイ設計"
+      },
+      "percentage": 10
+    },
+    {
+      "labels": {
+        "CN": "其他内部业务",
+        "EN": "Other internal work",
+        "JA": "その他社内業務"
+      },
+      "percentage": 30
+    },
+    {
+      "labels": {
+        "CN": "外部业务",
+        "EN": "External work",
+        "JA": "社外業務"
+      },
+      "percentage": 10
+    }
+  ],
+  "status": {
+    "CN": "未发售",
+    "EN": "Unreleased",
+    "JA": "未発売"
+  }
+}

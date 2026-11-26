@@ -1,0 +1,26 @@
+{
+  "id": "quest-design-test",
+  "titles": {
+    "CN": "任务策划测试题",
+    "EN": "Quest Design Test",
+    "JA": "クエストプランナー 試験課題"
+  },
+  "date": "2024.06",
+  "descriptions": {
+    "CN": "求职过程中撰写的任务策划岗位测试题，展示任务系统设计与叙事整合能力。",
+    "EN": "A quest design test written during job application, demonstrating quest system design and narrative integration capabilities.",
+    "JA": "就職活動中に作成したクエストプランナー職の試験課題。クエストシステムの設計とナラティブの統合能力を提示。"
+  },
+  "url": "/assets/docs/Test3.pdf",
+  "category": "GDD",
+  "gddType": "Test",
+  "originalLangs": "CN",
+  "lengths": "6",
+  "isInternal": false,
+  "publisher": "None",
+  "targetPositions": {
+    "CN": "任务策划",
+    "EN": "Quest Designer",
+    "JA": "クエストプランナー"
+  }
+}

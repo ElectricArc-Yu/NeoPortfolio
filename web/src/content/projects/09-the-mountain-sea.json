@@ -1,0 +1,94 @@
+{
+  "id": "the-mountain-sea",
+  "titles": {
+    "CN": "山海",
+    "EN": "The Mountain Sea",
+    "JA": "山海 (The Mountain Sea)"
+  },
+  "type": "Personal",
+  "showPriority": 66,
+  "engine": "Unity",
+  "gameType": "Platformer",
+  "role": [
+    "Designer",
+    "Lead Programmer"
+  ],
+  "techStack": [
+    "Unity",
+    "C#"
+  ],
+  "thumbnail": "/assets/images/MountainSea.png",
+  "shortDescriptions": {
+    "CN": "2D动作平台游戏，核心为近战引爆与远程叠层的双形态切换机制。",
+    "EN": "2D action platformer featuring dynamic switching between ranged stacking and melee detonation.",
+    "JA": "2Dアクションプラットフォーマー。遠距離スタックと近接爆破の双形態切り替えが特徴。"
+  },
+  "workHours": 132,
+  "platforms": {
+    "CN": "PC",
+    "EN": "PC",
+    "JA": "PC"
+  },
+  "durations": {
+    "CN": "2023.10 - 2023.12",
+    "EN": "Oct 2023 - Dec 2023",
+    "JA": "2023年10月 - 2023年12月"
+  },
+  "startDate": "2023.10",
+  "endDate": "2023.12",
+  "teamSizes": {
+    "CN": "4人",
+    "EN": "4-person",
+    "JA": "4人"
+  },
+  "images": [
+    "/assets/images/MountainSea.png",
+    "/assets/images/Shanhai_01.png",
+    "/assets/images/Shanhai_02.png"
+  ],
+  "gddPdfUrl": "/assets/docs/TheMountainSeaGDD.pdf",
+  "links": [
+    {
+      "labels": {
+        "CN": "下载试玩",
+        "EN": "Download Demo",
+        "JA": "デモ版をダウンロード"
+      },
+      "urls": {
+        "CN": "https://shvfs-game-design.itch.io/the-mountain-sea",
+        "EN": "https://shvfs-game-design.itch.io/the-mountain-sea"
+      },
+      "type": "demo"
+    },
+    {
+      "labels": {
+        "CN": "查看GDD",
+        "EN": "View GDD",
+        "JA": "GDDを見る"
+      },
+      "urls": {
+        "CN": "/assets/docs/TheMountainSeaGDD.pdf",
+        "EN": "/assets/docs/TheMountainSeaGDD.pdf"
+      },
+      "type": "doc"
+    }
+  ],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "Design",
+        "EN": "Design",
+        "JA": "デザイン"
+      },
+      "percentage": 50
+    },
+    {
+      "labels": {
+        "CN": "Programming",
+        "EN": "Programming",
+        "JA": "プログラミング"
+      },
+      "percentage": 50
+    }
+  ]
+}

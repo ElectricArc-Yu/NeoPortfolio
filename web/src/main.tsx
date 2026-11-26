@@ -1,21 +1,15 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.tsx'
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import './index.css';
+import App from '@/app/App';
+import { installCopyGuard } from '@/boot/copyGuard';
+import { redirectLegacyHashUrl } from '@/boot/legacyHashRedirect';
+
+redirectLegacyHashUrl();
+installCopyGuard();
 
 createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
-
-// Prevent right-click and copy
-window.addEventListener('contextmenu', (e) => e.preventDefault());
-window.addEventListener('copy', (e) => e.preventDefault());
-window.addEventListener('keydown', (e) => {
-  // Prevent Ctrl+C, Ctrl+Shift+I, etc.
-  if ((e.ctrlKey || e.metaKey) && (e.key === 'c' || e.key === 'C')) {
-    e.preventDefault();
-  }
-});
-
+    <StrictMode>
+        <App />
+    </StrictMode>,
+);

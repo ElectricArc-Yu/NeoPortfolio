@@ -1,0 +1,36 @@
+.backToTop {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    align-self: flex-start;
+    padding: 0.45rem 1rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+    color: var(--ink-2);
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    cursor: pointer;
+    transition: opacity 0.3s ease, transform 0.3s ease, color 0.2s ease;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+}
+
+.backToTop.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.backToTop:hover {
+    color: var(--sky);
+}
+
+.backToTop svg {
+    width: 1rem;
+    height: 1rem;
+}

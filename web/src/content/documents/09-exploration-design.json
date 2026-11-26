@@ -1,0 +1,21 @@
+{
+  "id": "exploration-design",
+  "titles": {
+    "CN": "FFXIV特殊场景探索玩法设计分析",
+    "EN": "FFXIV Special Zone Exploration Design Analysis",
+    "JA": "FFXIV 特殊フィールド探索コンテンツ 設計分析"
+  },
+  "date": "2024.03",
+  "descriptions": {
+    "CN": "2023年完成、2024年公开的《最终幻想14》特殊场景探索玩法设计分析。深入探讨禁地优雷卡、博兹雅等大型探索内容的设计理念、系统架构与玩家体验，涵盖场景交互设计、动态事件系统、长线留存机制等核心议题。",
+    "EN": "A detailed analysis of FFXIV special zone exploration gameplay design, completed in 2023 and published in 2024. Deep-dives into the design philosophy, system architecture, and player experience of large-scale exploratory content like Eureka and Bozja, covering scene interaction design, dynamic event systems, and long-term retention mechanisms.",
+    "JA": "2023年に作成、2024年に公開された『ファイナルファンタジーXIV』の特殊フィールド探索コンテンツに関する設計分析。エウレカやボズヤなどの大規模探索コンテンツの設計理念、システムアーキテクチャ、プレイヤー体験を深く掘り下げ、フィールド内のインタラクション設計、ダイナミックイベントシステム、長期継続メカニズムなどの核心的なトピックを網羅。"
+  },
+  "url": "/assets/docs/SpecialExplorationDesign.pdf",
+  "category": "GDD",
+  "gddType": "Analysis",
+  "originalLangs": "CN",
+  "lengths": "28",
+  "publisher": "None",
+  "isInternal": false
+}

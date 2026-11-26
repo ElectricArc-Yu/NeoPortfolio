@@ -1,0 +1,90 @@
+{
+  "id": "illegal-assembly",
+  "titles": {
+    "CN": "非法组装",
+    "EN": "Illegal Assembly",
+    "JA": "違法構築"
+  },
+  "type": "Personal",
+  "showPriority": 85,
+  "engine": "Unreal",
+  "gameType": "Simulation",
+  "role": [
+    "Lead Designer",
+    "Lead Programmer"
+  ],
+  "techStack": [
+    "Unreal Engine 5",
+    "C++",
+    "Blueprint"
+  ],
+  "thumbnail": "/assets/images/IllagelAssemblyLogo.PNG",
+  "shortDescriptions": {
+    "CN": "俯视角3D工厂建设与自动化模拟游戏，验证核心生产循环与模块化系统架构。",
+    "EN": "Top-down 3D factory automation simulation validating core production loops and modular system architecture.",
+    "JA": "トップダウン視点の3D工場建設・自動化シミュレーション。コア生産ループとモジュール設計を検証。"
+  },
+  "workHours": 462,
+  "platforms": {
+    "CN": "PC",
+    "EN": "PC",
+    "JA": "PC"
+  },
+  "durations": {
+    "CN": "2024.06 - 2024.08",
+    "EN": "Jun 2024 - Aug 2024",
+    "JA": "2024年6月 - 2024年8月"
+  },
+  "startDate": "2024.06",
+  "endDate": "2024.08",
+  "teamSizes": {
+    "CN": "8人",
+    "EN": "8 People",
+    "JA": "8人"
+  },
+  "images": [
+    "/assets/images/IllagelAssemblyLogo.PNG",
+    "/assets/images/IA_06.png",
+    "/assets/images/IA_01.png",
+    "/assets/images/IA_02.png",
+    "/assets/images/IA_03.png",
+    "/assets/images/IA_04.png",
+    "/assets/images/IA_05.png",
+    "/assets/images/IA_07.png",
+    "/assets/images/IA_08.png"
+  ],
+  "video": "/assets/images/Illegal Assembly.mp4",
+  "links": [
+    {
+      "labels": {
+        "CN": "下载试玩",
+        "EN": "Download Demo",
+        "JA": "デモ版をダウンロード"
+      },
+      "urls": {
+        "CN": "https://github.com/ElectricArc-Yu/GD10Final/releases",
+        "EN": "https://github.com/ElectricArc-Yu/GD10Final/releases"
+      },
+      "type": "demo"
+    }
+  ],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "Design",
+        "EN": "Design",
+        "JA": "デザイン"
+      },
+      "percentage": 50
+    },
+    {
+      "labels": {
+        "CN": "Programming",
+        "EN": "Programming",
+        "JA": "プログラミング"
+      },
+      "percentage": 50
+    }
+  ],
+  "featured": true
+}

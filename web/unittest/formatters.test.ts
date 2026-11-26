@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { formatUnit, formatCurrency, formatDate, formatTeamSize, formatDuration } from '../src/utils/formatters';
+import { formatUnit, formatCurrency, formatDate, formatTeamSize, formatDuration } from '@/shared/lib/formatters';
 
 // Mock translation function
 const t = (key: string) => {

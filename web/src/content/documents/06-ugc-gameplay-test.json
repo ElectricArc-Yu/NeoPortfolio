@@ -1,0 +1,26 @@
+{
+  "id": "ugc-gameplay-test",
+  "titles": {
+    "CN": "UGC玩法策划测试题",
+    "EN": "UGC Gameplay Planner Test",
+    "JA": "UGCゲームプレイプランナー 試験課題"
+  },
+  "date": "2026.01",
+  "descriptions": {
+    "CN": "申请UGC玩法策划岗位时完成的设计测试题，涉及用户生成内容的系统设计与玩法创新。",
+    "EN": "A design test completed when applying for a UGC Gameplay Planner position, covering user-generated content system design and gameplay innovation.",
+    "JA": "UGCゲームプレイプランナー職への応募時に完成させた設計テスト。ユーザー生成コンテンツ（UGC）のシステム設計とゲームプレイの革新に関する内容。"
+  },
+  "url": "/assets/docs/Test1.pdf",
+  "category": "GDD",
+  "gddType": "Test",
+  "originalLangs": "CN",
+  "lengths": "38",
+  "isInternal": false,
+  "publisher": "None",
+  "targetPositions": {
+    "CN": "UGC玩法策划",
+    "EN": "UGC Gameplay Planner",
+    "JA": "UGCゲームプレイプランナー"
+  }
+}

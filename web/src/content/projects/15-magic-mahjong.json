@@ -1,0 +1,209 @@
+{
+  "id": "magic-mahjong",
+  "titles": {
+    "CN": "魔法麻将 (Magic Mahjong)",
+    "EN": "Magic Mahjong",
+    "JA": "魔法麻雀 (Magic Mahjong)"
+  },
+  "type": "Personal",
+  "status": {
+    "CN": "已搁浅",
+    "EN": "Shelved",
+    "JA": "休止中"
+  },
+  "showPriority": 64,
+  "engine": "Unity",
+  "gameType": [
+    "Strategy"
+  ],
+  "role": [
+    "Solo Creator"
+  ],
+  "techStack": [
+    "Unity",
+    "C#",
+    "Networking",
+    "GOAP",
+    "DOD"
+  ],
+  "thumbnail": "",
+  "workHours": 170,
+  "shortDescriptions": {
+    "CN": "面向竞技麻将的确定性同步与高性能服务器/客户端底层架构原型。",
+    "EN": "Deterministic synchronization and high-performance server/client architecture prototype for competitive Mahjong.",
+    "JA": "競技麻雀向けの高パフォーマンス・決定論的同期サーバー／クライアント基盤プロトタイプ。"
+  },
+  "durations": {
+    "CN": "8个月",
+    "EN": "8 Months",
+    "JA": "8ヶ月"
+  },
+  "startDate": "2024.02",
+  "endDate": "2024.10",
+  "teamSizes": {
+    "CN": "个人",
+    "EN": "Solo",
+    "JA": "個人"
+  },
+  "images": [],
+  "links": [
+    {
+      "labels": {
+        "CN": "手牌管理 (HandList.cs)",
+        "EN": "Hand Management (HandList.cs)",
+        "JA": "手牌管理 (HandList.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/HandList.cs",
+        "EN": "/assets/info/HandList.cs"
+      },
+      "type": "code"
+    },
+    {
+      "labels": {
+        "CN": "事件派发器 (EventDispatcher.cs)",
+        "EN": "Event Dispatcher (EventDispatcher.cs)",
+        "JA": "イベントディスパッチャ (EventDispatcher.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/EventDispatcher.cs",
+        "EN": "/assets/info/EventDispatcher.cs"
+      },
+      "type": "code"
+    },
+    {
+      "labels": {
+        "CN": "GOAP 行动类 (GOAPAction.cs)",
+        "EN": "GOAP Action (GOAPAction.cs)",
+        "JA": "GOAP アクション (GOAPAction.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/GoalOrientedActionPlanningAction.cs",
+        "EN": "/assets/info/GoalOrientedActionPlanningAction.cs"
+      },
+      "type": "code"
+    },
+    {
+      "labels": {
+        "CN": "GOAP 接口 (IGOAP.cs)",
+        "EN": "GOAP Interface (IGOAP.cs)",
+        "JA": "GOAP インターフェース (IGOAP.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/IGoalOrientedActionPlanning.cs",
+        "EN": "/assets/info/IGoalOrientedActionPlanning.cs"
+      },
+      "type": "code"
+    },
+    {
+      "labels": {
+        "CN": "牌面压缩 (PaiCompressor.cs)",
+        "EN": "Tile Compressor (PaiCompressor.cs)",
+        "JA": "牌圧縮 (PaiCompressor.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/SimplePaiCompressorAndDecompressor.cs",
+        "EN": "/assets/info/SimplePaiCompressorAndDecompressor.cs"
+      },
+      "type": "code"
+    },
+    {
+      "labels": {
+        "CN": "规则 DTO (MatchRuleDTO.cs)",
+        "EN": "Match Rule DTO (MatchRuleDTO.cs)",
+        "JA": "ルール DTO (MatchRuleDTO.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/MatchRuleDTO.cs",
+        "EN": "/assets/info/MatchRuleDTO.cs"
+      },
+      "type": "code"
+    },
+    {
+      "labels": {
+        "CN": "主机匹配管理 (HostManager.cs)",
+        "EN": "Host Match Manager (HostManager.cs)",
+        "JA": "ホストマッチ管理 (HostManager.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/HostMatchManager.cs",
+        "EN": "/assets/info/HostMatchManager.cs"
+      },
+      "type": "code"
+    },
+    {
+      "labels": {
+        "CN": "单张牌定义 (SPai.cs)",
+        "EN": "Single Tile Info (SPai.cs)",
+        "JA": "牌定義 (SPai.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/SPai.cs",
+        "EN": "/assets/info/SPai.cs"
+      },
+      "type": "code"
+    },
+    {
+      "labels": {
+        "CN": "数据单元测试 (SerializationTests.cs)",
+        "EN": "Serialization Unit Tests (SerializationTests.cs)",
+        "JA": "シリアライズ単体テスト (SerializationTests.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/DrawAndDiscardDtoTests.cs",
+        "EN": "/assets/info/DrawAndDiscardDtoTests.cs"
+      },
+      "type": "code"
+    },
+    {
+      "labels": {
+        "CN": "日志生成器 (LogGenerator.cs)",
+        "EN": "Log Generator (LogGenerator.cs)",
+        "JA": "ログ生成器 (LogGenerator.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/LogGenerator.cs",
+        "EN": "/assets/info/LogGenerator.cs"
+      },
+      "type": "code"
+    },
+    {
+      "labels": {
+        "CN": "摸牌信息 DTO (MultiDrawInfoDto.cs)",
+        "EN": "Draw Info DTO (MultiDrawInfoDto.cs)",
+        "JA": "ツモ情報 DTO (MultiDrawInfoDto.cs)"
+      },
+      "urls": {
+        "CN": "/assets/info/MultiDrawInfoDto.cs",
+        "EN": "/assets/info/MultiDrawInfoDto.cs"
+      },
+      "type": "code"
+    }
+  ],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "Architecture",
+        "EN": "Architecture",
+        "JA": "アーキテクチャ"
+      },
+      "percentage": 60
+    },
+    {
+      "labels": {
+        "CN": "AI",
+        "EN": "AI",
+        "JA": "AI"
+      },
+      "percentage": 20
+    },
+    {
+      "labels": {
+        "CN": "Network",
+        "EN": "Network",
+        "JA": "ネットワーク"
+      },
+      "percentage": 20
+    }
+  ]
+}

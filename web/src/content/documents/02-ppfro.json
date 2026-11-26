@@ -1,0 +1,23 @@
+{
+  "id": "ppfro",
+  "titles": {
+    "CN": "A Closed-Form Operator for Participatory Systems",
+    "EN": "A Closed-Form Operator for Participatory Systems",
+    "JA": "A Closed-Form Operator for Participatory Systems"
+  },
+  "descriptions": {
+    "CN": "探究游戏设计如何影响玩家的进入、体验、留存与流失，是游戏设计研究的核心议题。既有研究通常将宏观解释性理论与任务特定的预测能力视为固有的权衡，鲜有研究提供形式上明确的机制将理论假设转化为可解释的计算结构。在此，我们提出了推拉摩擦比算子（PPFRO），这是一个从系统端视角对参与倾向进行形式化表达的现象学方程。该算子建立在动机、价值与摩擦三个核心构念之上，其本体论抽象层级支持在同一分析目标内进行多粒度推理。结合模块化调节变量扩展与系统架构行为分类学（TSAB），通过约登指数最大化进行了初步校准，为后续实证研究与系统设计评估提供了数理分析工具。",
+    "EN": "Understanding how design influences player entry, experience, retention, and departure remains a central challenge in game design research. Existing approaches generally treat explanatory macro-level theory and task-specific predictive capacity as an inherent trade-off, with few studies offering a formally explicit mechanism for translating theoretical assumptions into interpretable computational structures. Here, we introduce the Push--Pull Friction Ratio Operator (PPFRO), a phenomenological equation that formalises participation propensity from a system-side perspective. The operator is defined over three core constructs---motivation, value, and friction---whose ontological level of abstraction affords reasoning at multiple granularities within the same analytical target. To accommodate influence factors beyond the system's direct control, we further propose a modular moderator extension. We adopt the Taxonomy of System Architecture and Behaviour as an operationalisation taxonomy for the operator and conduct a preliminary calibration of PPFRO performance through Youden's-index maximisation on player positive-review classification, in which a distinct bimodal separation was observed. Finally, we advance seven hypothetical propositions as directions for subsequent empirical investigation.",
+    "JA": "ゲームデザインがプレイヤーの参加、体験、定着、離脱にどのように影響するかを理解することは、ゲームデザイン研究における重要課題である。従来のアプローチではマクロ理論と特定タスクの予測能力はトレードオフとして扱われてきた。本研究では、システム側の視点から参加傾向を数式化する現象学的方程式「プッシュ・プル摩擦比作用素（PPFRO）」を提案する。本作用素は動機、価値、摩擦の3つの核となる構成概念で定義され、同一の分析対象に対して多層的な粒度での推論を可能にする。TSABを操作化タクソノミーとして採用し、好意的なレビュー分類におけるYouden指数の最大化を通じて予備的キャリブレーションを実施。今後の実証研究に向けた数理的基盤を提示する。"
+  },
+  "category": "Paper",
+  "paperType": "Full Paper",
+  "originalLangs": "EN",
+  "lengths": "10",
+  "isInternal": false,
+  "journal": "Under Review · IEEE Transactions on Games",
+  "publisher": "None",
+  "impactFactor": "0",
+  "preprintUrl": "",
+  "externalUrl": ""
+}

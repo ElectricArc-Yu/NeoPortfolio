@@ -1,0 +1,70 @@
+{
+  "id": "easy-l10n",
+  "titles": {
+    "CN": "Easy Localization Tool (UE5 插件)",
+    "EN": "Easy Localization Tool",
+    "JA": "Easy Localization Tool (UE5プラグイン)"
+  },
+  "type": "Commercial",
+  "collection": "tools",
+  "showPriority": 45,
+  "engine": "Unreal",
+  "gameType": "Tool",
+  "role": [
+    "Solo Creator"
+  ],
+  "techStack": [
+    "Unreal Engine",
+    "Plugin"
+  ],
+  "thumbnail": "/assets/images/Nodes.png",
+  "shortDescriptions": {
+    "CN": "UE5轻量本地化插件，支持通过数据表与单个蓝图节点实现快速多语言切换。",
+    "EN": "Lightweight UE5 localization plugin enabling rapid language switching via Data Tables and single Blueprint nodes.",
+    "JA": "UE5向けの軽量多言語化プラグイン。Data Tableと単一ノードによる迅速な言語切り替えを実現。"
+  },
+  "workHours": 100,
+  "platforms": {
+    "CN": "虚幻引擎插件",
+    "EN": "Unreal Engine Plugin",
+    "JA": "Unreal Engineプラグイン"
+  },
+  "prices": {
+    "CN": "9.99 美元",
+    "EN": "$9.99",
+    "JA": "9.99ドル"
+  },
+  "sales": "5+",
+  "durations": {
+    "CN": "2025.03",
+    "EN": "Mar 2025",
+    "JA": "2025年3月"
+  },
+  "startDate": "2025.03",
+  "endDate": "2025.03",
+  "teamSizes": {
+    "CN": "1 人",
+    "EN": "Solo",
+    "JA": "1名 (個人)"
+  },
+  "images": [
+    "/assets/images/Nodes.png",
+    "/assets/images/Nodes2.png",
+    "/assets/images/Nodes3.png",
+    "/assets/images/Nodes4.png"
+  ],
+  "links": [
+    {
+      "labels": {
+        "CN": "Fab商店",
+        "EN": "Fab Store",
+        "JA": "Fabストア"
+      },
+      "urls": {
+        "CN": "https://www.fab.com/listings/4415394c-b086-4c56-bc63-e3325f70e592",
+        "EN": "https://www.fab.com/listings/4415394c-b086-4c56-bc63-e3325f70e592"
+      },
+      "type": "Release Page"
+    }
+  ]
+}

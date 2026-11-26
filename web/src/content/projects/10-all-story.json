@@ -1,0 +1,73 @@
+{
+  "id": "all-story",
+  "titles": {
+    "CN": "All Story",
+    "EN": "All Story",
+    "JA": "All Story"
+  },
+  "type": "Personal",
+  "collection": "jam",
+  "showPriority": 80,
+  "engine": "Other",
+  "gameType": "RPG",
+  "role": [
+    "Designer"
+  ],
+  "techStack": [
+    "AI",
+    "TRPG"
+  ],
+  "thumbnail": "/assets/images/AllStory.png",
+  "shortDescriptions": {
+    "CN": "基于大语言模型驱动的TRPG跑团原型，探索AI扮演动态世界与多角色的叙事交互。",
+    "EN": "LLM-driven TRPG prototype exploring dynamic world generation and multi-character roleplay.",
+    "JA": "LLM駆動のTRPGプロトタイプ。動的な世界生成と複数NPCのロールプレイ対話を検証。"
+  },
+  "workHours": 25,
+  "platforms": {
+    "CN": "网页 / App",
+    "EN": "Web / App",
+    "JA": "Web / App"
+  },
+  "durations": {
+    "CN": "5 天",
+    "EN": "5 days",
+    "JA": "5日間"
+  },
+  "startDate": "2025.07",
+  "endDate": "2025.07",
+  "teamSizes": {
+    "CN": "5 人",
+    "EN": "5-person",
+    "JA": "5人"
+  },
+  "images": [
+    "/assets/images/AllStory.png"
+  ],
+  "links": [
+    {
+      "labels": {
+        "CN": "探索者キャラクターSchema",
+        "EN": "Explorer Character Schema",
+        "JA": "探索者キャラクターSchema"
+      },
+      "urls": {
+        "CN": "/assets/docs/Break.json",
+        "EN": "/assets/docs/Break.json",
+        "JA": "/assets/docs/Break.json"
+      },
+      "type": "code"
+    }
+  ],
+  "workDistribution": [
+    {
+      "labels": {
+        "CN": "Design",
+        "EN": "Design",
+        "JA": "デザイン"
+      },
+      "percentage": 100
+    }
+  ],
+  "featured": true
+}

@@ -1,29 +1,14 @@
 import { render, screen, act } from '@testing-library/react';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { LanguageProvider, useLanguage } from '../src/context/LanguageContext';
-import React from 'react';
+import { LanguageProvider } from '@/i18n/LanguageProvider';
+import { useLanguage } from '@/i18n/LanguageContext';
 
-// Mock siteConfig
-vi.mock('../src/data/siteConfig', () => ({
-    siteConfig: {
-        i18n: {
-            defaultLanguage: 'EN',
-            languages: [
-                { code: 'EN', label: 'English' },
-                { code: 'CN', label: '简体中文' },
-                { code: 'JA', label: '日本語' }
-            ]
-        }
-    }
-}));
-
-// Mock translations
-vi.mock('../src/data/translations', () => ({
-    translations: {
-        EN: { 'hello': 'Hello' },
-        CN: { 'hello': '你好' },
-        JA: { 'hello': 'こんにちは' }
-    }
+// Mock UI messages
+vi.mock('@/i18n/languages', async () =>
+    (await import('./helpers/i18nMock')).languagesModule({
+    EN: { 'hello': 'Hello' },
+    CN: { 'hello': '你好' },
+    JA: { 'hello': 'こんにちは' }
 }));
 
 const TestComponent = () => {

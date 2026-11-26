@@ -1,0 +1,17 @@
+{
+  "_comment": "Copy to NN-<id>.json. A stand-alone video/podcast/analysis outside any series. Archived examples live in _archived.json (ignored). Keys starting with _ are notes; delete them.",
+  "id": "my-video",
+  "titles": { "CN": "视频标题", "EN": "Video Title", "JA": "動画タイトル" },
+  "type": "video",
+  "_type": "video | podcast | analysis",
+  "carrier": "Bilibili",
+  "_carrier": "Bilibili | YouTube | Local | XiaoYuZhou | Other",
+  "languages": ["CN"],
+  "url": "https://www.bilibili.com/video/...",
+  "thumbnail": "/assets/images/MyVideo.png",
+  "descriptions": { "CN": "简介", "EN": "Summary", "JA": "概要" },
+  "date": "2025.01",
+  "isCollection": false,
+  "duration": "10:00",
+  "episodesCount": 1
+}

@@ -1,0 +1,686 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: var(--spacing-xxl);
+}
+
+.header {
+    margin-bottom: var(--spacing-xl);
+    text-align: center;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-primary);
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+/* Section Styles */
+.section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.paperSection {
+    margin-bottom: calc(var(--spacing-xxl) * 3);
+    padding-bottom: var(--spacing-xxl);
+    border-bottom: 1px solid rgba(var(--ink-rgb), 0.08);
+}
+
+.lectureSection {
+    padding-top: 20px;
+}
+
+.lectureSectionTitle svg {
+    color: #ef4444 !important;
+}
+
+/* ─── Lecture Card ─── */
+.lectureCard {
+    border-left-color: #ef4444 !important;
+    background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(239, 68, 68, 0.03) 100%) !important;
+}
+
+.lectureCard:hover {
+    border-color: #ef4444 !important;
+    box-shadow: 0 5px 25px rgba(239, 68, 68, 0.15) !important;
+}
+
+.lectureTopRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.lectureVenueArea {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.lectureTypeBadge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    background: linear-gradient(135deg, #ef4444 0%, #f87171 100%);
+    color: #fff;
+    letter-spacing: 0.5px;
+}
+
+.lectureVenue {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: 0.3px;
+}
+
+.lectureLinkBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.35rem 0.75rem;
+    border-radius: 4px;
+    background: rgba(239, 68, 68, 0.12);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.lectureLinkBtn:hover {
+    background: rgba(239, 68, 68, 0.22);
+    border-color: #ef4444;
+}
+
+.lectureTitle {
+    font-size: 1.35rem;
+    color: var(--text-primary);
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.deckLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: #ef4444;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.85rem;
+    transition: opacity 0.2s;
+}
+
+.deckLink:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+.gddSection {
+    padding-top: 30px;
+}
+
+.sectionTitle {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 2px solid rgba(var(--ink-rgb), 0.1);
+}
+
+.sectionTitle svg {
+    color: var(--accent-color);
+}
+
+.grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    align-items: center;
+}
+
+.card {
+    background: var(--bg-secondary);
+    border: 1px solid rgba(var(--ink-rgb), 0.05);
+    border-radius: var(--border-radius-md);
+    padding: var(--spacing-lg);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    width: 100%;
+    max-width: 1150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    text-decoration: none;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent-color);
+    box-shadow: 0 5px 20px rgba(0, 78, 162, 0.09);
+}
+
+/* Paper Card - New Layout */
+.paperCard {
+    background: var(--bg-secondary);
+    border: 1px solid rgba(var(--ink-rgb), 0.05);
+    border-left: 3px solid #f7931e;
+    border-radius: var(--border-radius-md);
+    padding: var(--spacing-lg);
+    position: relative;
+    width: 100%;
+    max-width: 1150px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(247, 147, 30, 0.03) 100%);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.paperCard:hover {
+    transform: translateY(-2px);
+    border-color: #f7931e;
+    box-shadow: 0 5px 25px rgba(247, 147, 30, 0.15);
+}
+
+.paperCard {
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Paper Top Row - Badges Left, Links Right */
+.paperTopRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.paperInfoBadges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.paperTypeBadge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    background: linear-gradient(135deg, #f7931e 0%, #ffcc00 100%);
+    color: var(--ink);
+    letter-spacing: 0.5px;
+}
+
+.journalBadge {
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    background: rgba(var(--ink-rgb), 0.08);
+    color: var(--text-secondary);
+    border: 1px solid rgba(var(--ink-rgb), 0.1);
+}
+
+.impactFactorBadge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    background: rgba(74, 222, 128, 0.15);
+    color: #4ade80;
+    border: 1px solid rgba(74, 222, 128, 0.3);
+}
+
+/* Paper Links */
+.paperLinks {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.paperLinkBtn {
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    background: rgba(var(--ink-rgb), 0.05);
+    color: var(--text-secondary);
+    border: 1px solid rgba(var(--ink-rgb), 0.1);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.paperLinkBtn:hover {
+    background: rgba(var(--ink-rgb), 0.1);
+    color: var(--text-primary);
+    border-color: rgba(var(--ink-rgb), 0.2);
+}
+
+.paperLinkBtn.primaryLink {
+    background: rgba(247, 147, 30, 0.15);
+    color: #f7931e;
+    border-color: rgba(247, 147, 30, 0.3);
+}
+
+.paperLinkBtn.primaryLink:hover {
+    background: rgba(247, 147, 30, 0.25);
+    border-color: #f7931e;
+}
+
+.paperLinkBtn.disabled {
+    background: rgba(var(--ink-rgb), 0.03) !important;
+    color: rgba(var(--ink-rgb), 0.2) !important;
+    border-color: rgba(var(--ink-rgb), 0.05) !important;
+    cursor: not-allowed;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+/* Paper Title */
+.paperTitle {
+    font-size: 1.4rem;
+    color: var(--text-primary);
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* Paper Basic Info */
+.paperBasicInfo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    font-family: monospace;
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 1px solid rgba(var(--ink-rgb), 0.05);
+}
+
+/* Category Badge */
+.categoryBadge {
+    position: absolute;
+    top: var(--spacing-md);
+    right: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+.categoryBadge[data-category="Paper"] {
+    background: linear-gradient(135deg, #f7931e 0%, #ffcc00 100%);
+    color: var(--ink);
+}
+
+.categoryBadge[data-category="GDD"] {
+    background: rgba(var(--ink-rgb), 0.1);
+    color: var(--text-secondary);
+}
+
+.cardHeader {
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    padding-right: 80px;
+    /* Space for badge */
+}
+
+.docTitle {
+    font-size: 1.4rem;
+    color: var(--text-primary);
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.externalIcon {
+    color: var(--accent-color);
+    flex-shrink: 0;
+    margin-top: 0.3rem;
+}
+
+.metaRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 1px solid rgba(var(--ink-rgb), 0.05);
+}
+
+.separator {
+    color: rgba(var(--ink-rgb), 0.2);
+    font-size: 0.8rem;
+}
+
+.metaItem {
+    font-family: monospace;
+}
+
+.internalTag {
+    color: var(--accent-color);
+}
+
+.description {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.7;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--spacing-sm);
+}
+
+.abstractText {
+    flex: 1;
+    min-width: 0;
+}
+
+.abstractLabel {
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-right: 0.5rem;
+}
+
+/* Expand/Collapse Button - Positioned right */
+.expandBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: rgba(var(--ink-rgb), 0.05);
+    border: 1px solid rgba(var(--ink-rgb), 0.1);
+    border-radius: 4px;
+    color: var(--accent-color);
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0.4rem 0.8rem;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+    align-self: flex-start;
+    margin-top: 0.2rem;
+}
+
+.expandBtn:hover {
+    background: rgba(var(--ink-rgb), 0.1);
+    border-color: var(--accent-color);
+}
+
+.expandBtn svg {
+    transition: transform 0.2s ease;
+}
+
+@media (max-width: 768px) {
+    .cardHeader {
+        padding-right: 0;
+        flex-direction: column;
+    }
+
+    .categoryBadge {
+        position: static;
+        align-self: flex-start;
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .docTitle {
+        font-size: 1.2rem;
+    }
+
+    .metaRow {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .separator {
+        display: none;
+    }
+}
+
+/* ========== GDD Type Grouping Styles ========== */
+.gddTypeGroup {
+    margin-bottom: var(--spacing-md);
+}
+
+.gddTypeGroup:last-child {
+    margin-bottom: 0;
+}
+
+.gddTypeHeader {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md) var(--spacing-lg);
+    background: linear-gradient(135deg, rgba(var(--ink-rgb), 0.03) 0%, rgba(var(--ink-rgb), 0.01) 100%);
+    border: 1px solid rgba(var(--ink-rgb), 0.06);
+    border-radius: var(--border-radius-md);
+    margin-bottom: 0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    user-select: none;
+}
+
+.gddTypeHeader:hover {
+    border-color: rgba(var(--ink-rgb), 0.15);
+    background: linear-gradient(135deg, rgba(var(--ink-rgb), 0.06) 0%, rgba(var(--ink-rgb), 0.03) 100%);
+}
+
+.gddTypeHeader:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+.gddTypeGroup.expanded .gddTypeHeader {
+    margin-bottom: 5px;
+    border-color: var(--accent-color);
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.08) 0%, rgba(168, 85, 247, 0.02) 100%);
+    position: sticky;
+    top: 80px;
+    /* Account for main navigation header height */
+    z-index: 10;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.expandIndicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: rgba(var(--ink-rgb), 0.05);
+    color: var(--text-secondary);
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.gddTypeHeader:hover .expandIndicator {
+    background: rgba(var(--ink-rgb), 0.1);
+    color: var(--text-primary);
+}
+
+.gddTypeGroup.expanded .expandIndicator {
+    background: rgba(168, 85, 247, 0.2);
+    color: var(--accent-color);
+}
+
+/* Collapsible cards container */
+.gddTypeCards {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-left: 0;
+    padding-top: 10px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gddGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cardsCollapsed {
+    max-height: 0;
+    opacity: 0;
+    margin-top: 0;
+    pointer-events: none;
+}
+
+.cardsExpanded {
+    max-height: 2000px;
+    opacity: 1;
+    margin-top: 5px;
+    pointer-events: auto;
+}
+
+.gddTypeIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--accent-color) 0%, rgba(168, 85, 247, 0.8) 100%);
+    color: white;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(168, 85, 247, 0.25);
+}
+
+.gddTypeInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.gddTypeTitle {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 0.25rem 0;
+}
+
+.gddTypeDesc {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin: 0;
+    line-height: 1.5;
+}
+
+.gddTypeCount {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    padding: 0 8px;
+    background: rgba(var(--ink-rgb), 0.08);
+    border-radius: 14px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    flex-shrink: 0;
+}
+
+/* Target Position Styling */
+.targetPosition {
+    color: var(--accent-color);
+    font-weight: 500;
+}
+
+/* Enhanced Category Badge for different GDD types */
+.categoryBadge[data-category="Test"] {
+    background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+    color: white;
+}
+
+.categoryBadge[data-category="Analysis"] {
+    background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+    color: white;
+}
+
+.categoryBadge[data-category="Methodology"] {
+    background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+    color: var(--ink);
+}
+
+.categoryBadge[data-category="GDD"] {
+    background: rgba(var(--ink-rgb), 0.1);
+    color: var(--text-secondary);
+}
+
+/* Card hover effects for different types */
+.card:hover .categoryBadge[data-category="Test"] {
+    box-shadow: 0 0 12px rgba(59, 130, 246, 0.5);
+}
+
+.card:hover .categoryBadge[data-category="Analysis"] {
+    box-shadow: 0 0 12px rgba(16, 185, 129, 0.5);
+}
+
+.card:hover .categoryBadge[data-category="Methodology"] {
+    box-shadow: 0 0 12px rgba(245, 158, 11, 0.5);
+}
+
+/* Responsive adjustments for GDD type headers */
+@media (max-width: 768px) {
+    .gddTypeHeader {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+
+    .gddTypeIcon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .gddTypeCount {
+        position: absolute;
+        top: var(--spacing-md);
+        right: var(--spacing-md);
+    }
+
+    .gddTypeHeader {
+        position: relative;
+    }
+
+    .gddTypeTitle {
+        font-size: 1.05rem;
+    }
+
+    .gddTypeDesc {
+        font-size: 0.8rem;
+    }
+}

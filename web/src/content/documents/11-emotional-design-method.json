@@ -1,0 +1,21 @@
+{
+  "id": "emotional-design-method",
+  "titles": {
+    "CN": "游戏情感设计方法论",
+    "EN": "Game Emotional Design Methodology",
+    "JA": "ゲーム感情設計メソッド"
+  },
+  "date": "2025.09",
+  "descriptions": {
+    "CN": "一套旨在规范与提升设计下限的游戏情感设计方法论。从宏观视角梳理情感体验的构建逻辑，帮助初学者快速建立情感设计的系统框架，规范基础体验设计流程。",
+    "EN": "A game emotional design methodology aimed at raising the design floor and standardizing fundamentals. Provides a high-level framework to help designers establish structured emotional design workflows.",
+    "JA": "デザインの下限を底上げし、基礎を標準化することを目的としたゲーム感情設計メソッド。マクロな視点から感情体験の構築ロジックを整理し、体系的な感情設計フレームワークの構築を支援する。"
+  },
+  "url": "/assets/docs/Method1.pdf",
+  "category": "GDD",
+  "gddType": "Methodology",
+  "originalLangs": "CN",
+  "lengths": "47",
+  "publisher": "None",
+  "isInternal": true
+}

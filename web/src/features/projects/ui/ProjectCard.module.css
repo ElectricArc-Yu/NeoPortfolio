@@ -1,0 +1,168 @@
+.wrapper {
+    --card-hue: var(--sky);
+    height: 100%;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border-radius: var(--border-radius-md);
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-lift);
+    transform: translateY(-3px);
+}
+
+/* ---------- Media ---------- */
+
+.media {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--wash-sky);
+}
+
+.image {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.6s ease;
+}
+
+.card:hover .image {
+    transform: scale(1.03);
+}
+
+.placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    background:
+        radial-gradient(70% 90% at 100% 0%, color-mix(in srgb, var(--card-hue) 22%, transparent), transparent 70%),
+        radial-gradient(60% 80% at 0% 100%, var(--wash-peach), transparent 70%),
+        var(--wash-sky);
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    color: var(--card-hue);
+    text-align: center;
+}
+
+.gddBadge {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: var(--shadow-card);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.gddIcon {
+    width: 12px;
+    height: 12px;
+}
+
+/* ---------- Text ---------- */
+
+.body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.15rem 1.35rem 1.3rem;
+}
+
+.header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.title {
+    font-size: 1.2rem;
+    letter-spacing: 0.03em;
+}
+
+.metric {
+    flex-shrink: 0;
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: var(--card-hue)
+}
+
+.status {
+    flex-shrink: 0;
+    font-size: 0.78rem;
+    color: var(--ink-3);
+}
+
+.rule {
+    width: 2.5rem;
+    height: 2px;
+    margin: 0.5rem 0 0.75rem;
+    border-radius: 2px;
+    background: linear-gradient(90deg, var(--card-hue), transparent);
+}
+
+.description {
+    color: var(--ink-2);
+    font-size: 0.93rem;
+    line-height: 1.7;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: auto;
+    padding-top: 1rem;
+}
+
+/* ---------- Featured: image beside the text ---------- */
+
+@media (min-width: 900px) {
+    .featured {
+        flex-direction: row;
+    }
+
+    .featured .media {
+        flex: 0 0 46%;
+        aspect-ratio: auto;
+        min-height: 300px;
+    }
+
+    .featured .body {
+        padding: 1.75rem 2rem;
+        justify-content: center;
+    }
+
+    .featured .title {
+        font-size: 1.6rem;
+    }
+
+    .featured .metric {
+        font-size: 1rem;
+    }
+
+    .featured .description {
+        font-size: 1rem;
+    }
+}

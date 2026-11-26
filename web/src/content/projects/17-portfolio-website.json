@@ -1,0 +1,61 @@
+{
+  "id": "portfolio-website",
+  "titles": {
+    "CN": "个人作品集网站",
+    "EN": "Portfolio Website",
+    "JA": "ポートフォリオサイト"
+  },
+  "type": "Personal",
+  "collection": "tools",
+  "showPriority": 60,
+  "engine": "Other",
+  "gameType": "Web Site",
+  "role": [
+    "Full Stack Developer"
+  ],
+  "techStack": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "CSS"
+  ],
+  "thumbnail": "",
+  "shortDescriptions": {
+    "CN": "基于React 18与TypeScript构建的响应式现代化作品集，支持多语言与结构化项目检索。",
+    "EN": "Modern responsive portfolio built with React 18 and TypeScript, featuring multi-language support and structured project filtering.",
+    "JA": "React 18とTypeScriptで構築されたレスポンシブなポートフォリオサイト。多言語と構造化検索に対応。"
+  },
+  "workHours": 40,
+  "platforms": {
+    "CN": "Web",
+    "EN": "Web",
+    "JA": "Web"
+  },
+  "durations": {
+    "CN": "2026.01",
+    "EN": "Jan 2026",
+    "JA": "2026年1月"
+  },
+  "startDate": "2026.01",
+  "endDate": "2026.01",
+  "teamSizes": {
+    "CN": "个人",
+    "EN": "Solo",
+    "JA": "個人"
+  },
+  "images": [],
+  "links": [
+    {
+      "labels": {
+        "CN": "GitHub 仓库",
+        "EN": "GitHub Repo",
+        "JA": "GitHubリポジトリ"
+      },
+      "urls": {
+        "CN": "https://github.com/ElectricArc-Yu/Portfolio",
+        "EN": "https://github.com/ElectricArc-Yu/Portfolio"
+      },
+      "type": "repo"
+    }
+  ]
+}

@@ -590,22 +590,25 @@
 
 /* ---------- Event rules ---------- */
 
-/* Key facts at the top, as a compact grid of label + value. */
+/* Key facts at the top: a strip of label + value between two hairlines; items stretch to fill each row. */
 .prose :global(.ev-facts),
 .prose :global(.doc-facts) {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
-    gap: 1px;
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 0.9rem;
     overflow: hidden;
-    border: 1px solid var(--line);
-    border-radius: var(--border-radius-sm);
-    background: var(--line);
+    padding: 0.85rem 0;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--line);
 }
 
+/* Dividers sit on each item's left edge; the first one in every row is clipped by the container. */
 .prose :global(.ev-facts) > div,
 .prose :global(.doc-facts) > div {
-    padding: 0.6rem 0.85rem;
-    background: var(--surface);
+    flex: 1 1 9rem;
+    margin-left: -1px;
+    padding: 0 1rem;
+    border-left: 1px solid var(--line);
     color: var(--ink);
     font-size: 0.9rem;
     line-height: 1.5;

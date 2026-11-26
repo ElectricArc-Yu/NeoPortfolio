@@ -1,4 +1,6 @@
-<div class="doc-facts"><div><span>Goal</span>Work out as many of the other players' secret rules as you can, and give away as few of your own</div><div><span>Players</span>2–6</div><div><span>Length</span>30 minutes to 2 hours; 15–20 minutes in Sudden Death</div><div><span>Modes</span>Basic · Sudden Death</div></div>
+**Goal**: work out as many of the other players' secret rules as you can, and give away as few of your own.
+
+<div class="doc-facts"><div><span>Players</span>2–6</div><div><span>Length</span>30 minutes to 2 hours; 15–20 minutes in Sudden Death</div><div><span>Modes</span>Basic · Sudden Death</div></div>
 
 ## Components
 

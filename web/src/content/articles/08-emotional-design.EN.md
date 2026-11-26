@@ -4,13 +4,7 @@
 
 Unlike film, novels and other traditional narrative media, games build emotional experience largely on **interaction**. Film, prose and even stage plays have almost no interaction with their audience; games have every tool those media have, plus interaction.
 
-That does not make games better storytellers. Without concrete images, good prose leaves the reader endless room to imagine and draws on the Gestalt effect (we perceive information as a whole rather than as separate parts, so a dotted triangle is completed in the mind), as in this passage:
-
-> She looked at me and lifted a cloth. Beneath it lay two pale balls of dough. She took my hand, laid it on them and pressed lightly; my fingers left a print in the dough.
->
-> She whispered in my ear: haven't you eaten?
->
-> Kneading is like this. Before you start you think of a hundred and eighty ways: how much water, how much flour, which way to turn it, how hard to press. Then your hands are in it, and you know there is only one way.
+That does not make games better storytellers. Without concrete images, good prose leaves the reader endless room to imagine and draws on the Gestalt effect (we perceive information as a whole rather than as separate parts, so a dotted triangle is completed in the mind).
 
 Film is dense with information. A single frame can deliver a great deal of key information quickly: surplus detail in the image and fast plot turns fill the audience's cognitive load and pull them along with the story.
 

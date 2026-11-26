@@ -29,6 +29,17 @@
     }
 }
 
+/* Narrow screens: the buttons go on their own line under the title. */
+@media (max-width: 720px) {
+    .head > .headMain {
+        flex-basis: 100%;
+    }
+
+    .headActions {
+        margin-top: 0;
+    }
+}
+
 .headMain {
     flex: 1;
     display: flex;

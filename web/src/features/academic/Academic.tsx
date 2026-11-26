@@ -27,8 +27,6 @@ const RESEARCH_INTERESTS: Localized[] = [
     { CN: '游戏设计理论', EN: 'Game design theory', JA: 'ゲームデザイン理論' },
 ];
 
-/** Analysis & Guide: web documents, shown in development only for now. */
-const GUIDE_DOCS = ['emotional-design', 'professional-communication'];
 /** The community event, shown in full from Work Examples; here it is one row. */
 const EVENT_DOC = 'highball-saturday';
 
@@ -36,7 +34,6 @@ const papers: PublicDoc[] = publicDocs
     .filter(d => d.category === 'Paper')
     .sort((a, b) => PAPER_ORDER.indexOf(a.id) - PAPER_ORDER.indexOf(b.id));
 const gdl100 = mediaSeries.find(s => s.id === 'gdl100');
-const guides = GUIDE_DOCS.flatMap(id => articles.find(a => a.id === id) ?? []);
 
 /** Splits "Under Review · IEEE Transactions on Games" into a localized status plus the venue. */
 function paperStatus(journal: string | undefined, t: (key: string) => string) {
@@ -153,8 +150,6 @@ const Academic: React.FC = () => {
                             </button>
                         </li>
                     )}
-                    {/* Drafts: only in development until it is decided where they go. */}
-                    {guides.map(doc => <ArticleRow key={doc.id} article={doc} onOpen={setOpenArticle} />)}
                 </ul>
             </section>
 

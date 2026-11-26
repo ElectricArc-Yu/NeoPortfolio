@@ -33,16 +33,17 @@ export interface PageRoute {
 export const PAGE_ROUTES: PageRoute[] = [
     { key: 'home', path: '', component: Home, nav: { icon: LayoutGrid, labelKey: 'Portfolio' }, enabled: true },
     { key: 'workExamples', path: 'work-examples', component: WorkExamples, nav: { icon: FileStack, labelKey: 'Work Examples' }, enabled: true },
-    { key: 'services', path: 'services', component: Services, nav: { icon: Briefcase, labelKey: 'Services' }, enabled: true },
+    { key: 'services', path: 'services', component: Services, nav: { icon: Briefcase, labelKey: 'Services' }, enabled: import.meta.env.DEV },
     { key: 'resume', path: 'resume', component: Resume, nav: { icon: FileText, labelKey: 'Resume' }, enabled: true },
     { key: 'academic', path: 'academic', component: Academic, nav: { icon: GraduationCap, labelKey: 'Academic' }, enabled: true },
+    // Services, Community and Contact are not in the release build yet (development only).
     // The document list is a working page: only in development. Single documents stay public (Work Examples opens them).
     { key: 'docs', path: 'docs', component: Docs, nav: { icon: BookOpenText, labelKey: 'Docs' }, enabled: import.meta.env.DEV },
     { key: 'doc', path: 'docs/:id', component: DocPage, enabled: true },
     { key: 'documents', path: 'documents', component: Documents, nav: { icon: Library, labelKey: 'Paper Work' }, enabled: false },
     { key: 'media', path: 'media', component: Media, nav: { icon: Play, labelKey: 'Media' }, enabled: false },
-    { key: 'community', path: 'community', component: Community, nav: { icon: Users, labelKey: 'Community' }, enabled: true },
-    { key: 'contact', path: 'contact', component: Contact, nav: { icon: Mail, labelKey: 'Contact Me' }, enabled: true },
+    { key: 'community', path: 'community', component: Community, nav: { icon: Users, labelKey: 'Community' }, enabled: import.meta.env.DEV },
+    { key: 'contact', path: 'contact', component: Contact, nav: { icon: Mail, labelKey: 'Contact Me' }, enabled: import.meta.env.DEV },
     { key: 'project', path: 'project/:id', component: ProjectDetail, enabled: true },
 ];
 

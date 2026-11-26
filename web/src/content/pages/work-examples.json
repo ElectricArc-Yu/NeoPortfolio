@@ -9,9 +9,11 @@
     { "id": "ldd-rescue-part", "titles": { "CN": "任务设计文档（Mission Design Document）", "EN": "Mission Design Document", "JA": "ミッション設計書（Mission Design Document）" }, "doc": "ldd-rescue-part" },
     { "id": "iteration-design", "titles": { "CN": "修改型设计", "EN": "Iteration design", "JA": "改修型の設計" }, "doc": "update-design-document-example" },
     { "id": "design-proposal", "titles": { "CN": "设计提案", "EN": "Design proposal", "JA": "設計提案" } },
+    { "id": "tabletop-proposal", "titles": { "CN": "设计提案（实体）", "EN": "Design proposal (tabletop)", "JA": "設計提案（アナログゲーム）" }, "doc": "detection-rules" },
     { "id": "gameplay-proposal", "titles": { "CN": "玩法 Proposal", "EN": "Gameplay proposal", "JA": "ゲームプレイ提案" } },
-    { "id": "rulebook", "titles": { "CN": "规则书", "EN": "Rulebook", "JA": "ルールブック" }, "doc": "detection-rules" },
     { "id": "story-script", "titles": { "CN": "剧情脚本", "EN": "Story script", "JA": "シナリオ脚本" }, "doc": "card-please-script" },
-    { "id": "review-annotations", "titles": { "CN": "原文节选 + 批注节选", "EN": "Review excerpt with annotations", "JA": "原文と添削コメントの抜粋" }, "doc": "review-excerpt" }
+    { "id": "review-annotations", "titles": { "CN": "原文节选 + 批注节选", "EN": "Review excerpt with annotations", "JA": "原文と添削コメントの抜粋" }, "doc": "review-excerpt" },
+    { "id": "training-1", "titles": { "CN": "培训文件样本 1", "EN": "Training document sample 1", "JA": "研修資料サンプル 1" }, "doc": "professional-communication" },
+    { "id": "training-2", "titles": { "CN": "培训文件样本 2", "EN": "Training document sample 2", "JA": "研修資料サンプル 2" }, "doc": "emotional-design" }
   ]
 }

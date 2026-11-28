@@ -41,33 +41,7 @@ Every mode uses the same five phases:
 
 2–4 players.
 
-1. **Start**
-   1. Refill your hand to 6 cards.
-2. **Detect**
-   1. You may call "Detected!" on one player and name a set of three rules.
-      1. If at least one is right:
-         1. That player puts each rule card you named correctly face up in front of you.
-         2. They draw a new rule card of the same type.
-         3. You may detect again.
-      2. If all three are wrong:
-         1. In the Place phase you must place as many word cards as your rules allow.
-3. **Take back**: choose one.
-   1. Discard 2 cards from inside.
-   2. Discard 3 cards from your hand and draw 1.
-   3. Move 2 cards from outside to inside, following your rules.
-4. **Place**
-   1. If you cannot place the cards your rules require:
-      1. Put one rule card you cannot satisfy face down in front of the previous player.
-      2. Draw a new rule card of the same type.
-   2. If you can:
-      1. Place 2–4 cards inside, following your rules.
-      2. Place 1–2 cards outside, following your rules.
-   3. If you need to place more cards than you hold:
-      1. Refill your hand to 6.
-      2. Give (number of players − 1) cards from your hand, one face down in front of each other player.
-      3. Your turn ends.
-5. **End**
-   1. Discard down to 6 cards.
+<div class="flow"><div class="flow-step"><div class="flow-head"><span>1</span>Start</div><div class="flow-body"><div class="flow-box"><p>Refill your hand to 6 cards.</p></div></div></div><div class="flow-step"><div class="flow-head"><span>2</span>Detect</div><div class="flow-body"><div class="flow-box"><p>You may call "Detected!" on one player and name a set of three rules.</p></div><div class="flow-box"><span class="flow-tag">At least one right</span><ol><li>That player puts each rule card you named correctly face up in front of you.</li><li>They draw a new rule card of the same type.</li><li>You may detect again.</li></ol></div><div class="flow-box is-fail"><span class="flow-tag">All three wrong</span><ol><li>In the Place phase you must place as many word cards as your rules allow.</li></ol></div></div></div><div class="flow-step"><div class="flow-head"><span>3</span>Take back</div><div class="flow-body"><p class="flow-note">Choose one</p><div class="flow-box"><p>Discard 2 cards from inside.</p></div><div class="flow-box"><p>Discard 3 cards from your hand and draw 1.</p></div><div class="flow-box"><p>Move 2 cards from outside to inside, following your rules.</p></div></div></div><div class="flow-step"><div class="flow-head"><span>4</span>Place</div><div class="flow-body"><div class="flow-box"><span class="flow-tag">You can</span><ol><li>Place 2–4 cards inside, following your rules.</li><li>Place 1–2 cards outside, following your rules.</li></ol></div><div class="flow-box is-fail"><span class="flow-tag">You cannot</span><ol><li>Put one rule card you cannot satisfy face down in front of the previous player.</li><li>Draw a new rule card of the same type.</li></ol></div><div class="flow-box is-fail"><span class="flow-tag">You need more cards than you hold</span><ol><li>Refill your hand to 6.</li><li>Give (players − 1) cards from your hand, one face down in front of each other player.</li><li>Your turn ends.</li></ol></div></div></div><div class="flow-step"><div class="flow-head"><span>5</span>End</div><div class="flow-body"><div class="flow-box"><p>Discard down to 6 cards.</p></div></div></div></div>
 
 **The game ends** when any of these happens:
 
@@ -82,35 +56,10 @@ Every mode uses the same five phases:
 
 3–6 players.
 
-1. **Start**
-   1. Refill your hand to 4 cards.
-2. **Detect**
-   1. You may call "Detected!" on one player and name a set of three rules. That player shows their three rule cards.
-      1. If at least one is right:
-         1. That player is out.
-      2. If all three are wrong:
-         1. That player puts their three rule cards face down in front of you.
-         2. They draw one new card of each rule type.
-3. **Take back**: choose one.
-   1. Discard 1 card from inside.
-   2. Discard 1 card from outside.
-4. **Place**
-   1. If you cannot place the cards your rules require:
-      1. Discard the rule card you cannot follow, face down in front of you.
-      2. Draw a new rule card of the same type.
-      3. Skip the rest of this turn.
-   2. If you can:
-      1. Place 2 cards inside, following your rules.
-      2. Place 1 card outside, following your rules.
-5. **End**
-   1. If the outside is full (16 cards), move every card outside to the discard area; then everyone draws one rule card and puts it face down in front of them.
-   2. A player with more than 5 rule cards in front of them is out.
+<div class="flow"><div class="flow-step"><div class="flow-head"><span>1</span>Start</div><div class="flow-body"><div class="flow-box"><p>Refill your hand to 4 cards.</p></div></div></div><div class="flow-step"><div class="flow-head"><span>2</span>Detect</div><div class="flow-body"><div class="flow-box"><p>You may call "Detected!" on one player and name a set of three rules. That player shows their three rule cards.</p></div><div class="flow-box"><span class="flow-tag">At least one right</span><ol><li>That player is out.</li></ol></div><div class="flow-box is-fail"><span class="flow-tag">All three wrong</span><ol><li>That player puts their three rule cards face down in front of you.</li><li>They draw one new card of each rule type.</li></ol></div></div></div><div class="flow-step"><div class="flow-head"><span>3</span>Take back</div><div class="flow-body"><p class="flow-note">Choose one</p><div class="flow-box"><p>Discard 1 card from inside.</p></div><div class="flow-box"><p>Discard 1 card from outside.</p></div></div></div><div class="flow-step"><div class="flow-head"><span>4</span>Place</div><div class="flow-body"><div class="flow-box"><span class="flow-tag">You can</span><ol><li>Place 2 cards inside, following your rules.</li><li>Place 1 card outside, following your rules.</li></ol></div><div class="flow-box is-fail"><span class="flow-tag">You cannot</span><ol><li>Discard the rule card you cannot follow, face down in front of you.</li><li>Draw a new rule card of the same type.</li><li>Skip the rest of this turn.</li></ol></div></div></div><div class="flow-step"><div class="flow-head"><span>5</span>End</div><div class="flow-body"><div class="flow-box"><p>If the outside is full (16 cards), move every card outside to the discard area; everyone draws one rule card and puts it face down in front of them.</p></div><div class="flow-box is-fail"><p>A player with more than 5 rule cards in front of them is out.</p></div></div></div></div>
 
 **The game ends** when any of these happens:
 
 1. There is no free space inside or outside for a word card.
 2. Any deck runs out.
 
-## Thanks
-
-Art support: 泠晔, 蚂蚁花呗催款助手.

@@ -1,7 +1,6 @@
 import { useCallback, useMemo, useState } from 'react';
 import { mainProjects, projects, resumeData } from '@/content';
 import type { MainProject, Project } from '@/content';
-import { site } from '@/config/site';
 import { localizeText } from '@/i18n/localize';
 import { useLocalized } from '@/i18n/useLocalized';
 import { splitDetailPoint } from './detailPoint';
@@ -91,7 +90,6 @@ export function useResumeView() {
         title: t('page.resume.title'),
         subtitle: t('page.resume.subtitle'),
         about: l(resumeData.about),
-        email: site.contact.email,
         phone: resumeData.header.phone,
         links: (resumeData.header.links ?? []).flatMap(link => {
             const url = l(link.urls);

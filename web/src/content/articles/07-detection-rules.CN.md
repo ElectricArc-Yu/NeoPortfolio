@@ -39,33 +39,7 @@
 
 玩家人数：2–4 人。
 
-1. **回合开始阶段**
-   1. 将手牌补满至 6 张
-2. **看破阶段**
-   1. 选择是否进行看破。看破时需要声明自己“看破”了某一玩家的规则牌，并说出一组三个规则
-      1. 如果猜对至少一个
-         1. 被看破玩家需要将猜中的规则牌正面朝上置于你的面前
-         2. 并再抽取一张对应种类的规则牌
-         3. 重复看破阶段流程
-      2. 如果猜错
-         1. 放置阶段中你必须放置规则允许内最大数量的词牌
-3. **取回阶段**：在下列行为中选择一种执行
-   1. 将场内的 2 张牌弃置
-   2. 丢弃 3 张手牌并抽取 1 张手牌
-   3. 将场外的 2 张卡按照规则移至场内
-4. **放置阶段**
-   1. 如果你不能按照你的规则放下所需的牌
-      1. 将你无法达成的一张规则牌正面朝下放置在你上一个玩家的面前
-      2. 并再抽取一张对应种类的规则牌
-   2. 如果你可以按照规则放下所需的牌
-      1. 根据你的规则放置 2 至 4 张牌至场内
-      2. 根据你的规则放置 1 至 2 张牌至场外
-   3. 如果你需要放下的牌超过你现有的牌
-      1. 将手牌补满至 6 张
-      2. 从你的手牌中取出（玩家人数 − 1）张牌，正面朝下放置在每一位其他玩家的面前
-      3. 结束你的回合
-5. **回合结束阶段**
-   1. 将手牌弃置至 6 张
+<div class="flow"><div class="flow-step"><div class="flow-head"><span>1</span>回合开始</div><div class="flow-body"><div class="flow-box"><p>将手牌补满至 6 张。</p></div></div></div><div class="flow-step"><div class="flow-head"><span>2</span>看破</div><div class="flow-body"><div class="flow-box"><p>选择是否进行看破：声明自己“看破”了某一玩家的规则牌，并说出一组三个规则。</p></div><div class="flow-box"><span class="flow-tag">猜对至少一个</span><ol><li>被看破玩家将猜中的规则牌正面朝上置于你的面前。</li><li>并再抽取一张对应种类的规则牌。</li><li>重复看破阶段流程。</li></ol></div><div class="flow-box is-fail"><span class="flow-tag">猜错</span><ol><li>放置阶段中你必须放置规则允许内最大数量的词牌。</li></ol></div></div></div><div class="flow-step"><div class="flow-head"><span>3</span>取回</div><div class="flow-body"><p class="flow-note">选择一种执行</p><div class="flow-box"><p>将场内的 2 张牌弃置。</p></div><div class="flow-box"><p>丢弃 3 张手牌并抽取 1 张手牌。</p></div><div class="flow-box"><p>将场外的 2 张卡按照规则移至场内。</p></div></div></div><div class="flow-step"><div class="flow-head"><span>4</span>放置</div><div class="flow-body"><div class="flow-box"><span class="flow-tag">可以按规则放下</span><ol><li>根据你的规则放置 2 至 4 张牌至场内。</li><li>根据你的规则放置 1 至 2 张牌至场外。</li></ol></div><div class="flow-box is-fail"><span class="flow-tag">不能按规则放下</span><ol><li>将你无法达成的一张规则牌正面朝下放置在你上一个玩家的面前。</li><li>并再抽取一张对应种类的规则牌。</li></ol></div><div class="flow-box is-fail"><span class="flow-tag">需要放下的牌超过现有的牌</span><ol><li>将手牌补满至 6 张。</li><li>从手牌中取出（玩家人数 − 1）张牌，正面朝下放置在每一位其他玩家的面前。</li><li>结束你的回合。</li></ol></div></div></div><div class="flow-step"><div class="flow-head"><span>5</span>回合结束</div><div class="flow-body"><div class="flow-box"><p>将手牌弃置至 6 张。</p></div></div></div></div>
 
 **游戏结束**：当以下任意一条或多条达成时，游戏结束：
 
@@ -80,35 +54,9 @@
 
 玩家人数：3–6 人。
 
-1. **回合开始阶段**
-   1. 将手牌补满至 4 张
-2. **看破阶段**
-   1. 选择是否进行看破。看破时需要声明自己“看破”了某一玩家的规则牌，并说出一组三个规则，被看破玩家展示三张规则牌
-      1. 如果猜对至少一个
-         1. 被看破玩家淘汰
-      2. 如果猜错
-         1. 被看破玩家三张规则牌正面朝下放置于看破人面前
-         2. 被看破玩家重新补充每种规则牌各一张
-3. **取回阶段**：在下列行为中选择一种执行
-   1. 将场内的 1 张牌弃置
-   2. 将场外的 1 张卡弃置
-4. **放置阶段**
-   1. 如果你不能按照你的规则放下所需的牌
-      1. 将不能执行的规则牌正面朝下弃置于面前
-      2. 再抽取一张对应种类的规则牌
-      3. 跳过这一回合
-   2. 如果你可以按照规则放下所需的牌
-      1. 根据你的规则放置 2 张牌至场内
-      2. 根据你的规则放置 1 张牌至场外
-5. **回合结束阶段**
-   1. 如果场外被填满（放满 16 张），所有当前在场外的牌移入弃牌区，所有人正面朝下抽取一张规则牌放置在自己的面前
-   2. 如果你的面前有超过 5 张规则牌，被淘汰
+<div class="flow"><div class="flow-step"><div class="flow-head"><span>1</span>回合开始</div><div class="flow-body"><div class="flow-box"><p>将手牌补满至 4 张。</p></div></div></div><div class="flow-step"><div class="flow-head"><span>2</span>看破</div><div class="flow-body"><div class="flow-box"><p>选择是否进行看破：声明自己“看破”了某一玩家的规则牌，并说出一组三个规则，被看破玩家展示三张规则牌。</p></div><div class="flow-box"><span class="flow-tag">猜对至少一个</span><ol><li>被看破玩家淘汰。</li></ol></div><div class="flow-box is-fail"><span class="flow-tag">猜错</span><ol><li>被看破玩家三张规则牌正面朝下放置于看破人面前。</li><li>被看破玩家重新补充每种规则牌各一张。</li></ol></div></div></div><div class="flow-step"><div class="flow-head"><span>3</span>取回</div><div class="flow-body"><p class="flow-note">选择一种执行</p><div class="flow-box"><p>将场内的 1 张牌弃置。</p></div><div class="flow-box"><p>将场外的 1 张卡弃置。</p></div></div></div><div class="flow-step"><div class="flow-head"><span>4</span>放置</div><div class="flow-body"><div class="flow-box"><span class="flow-tag">可以按规则放下</span><ol><li>根据你的规则放置 2 张牌至场内。</li><li>根据你的规则放置 1 张牌至场外。</li></ol></div><div class="flow-box is-fail"><span class="flow-tag">不能按规则放下</span><ol><li>将不能执行的规则牌正面朝下弃置于面前。</li><li>再抽取一张对应种类的规则牌。</li><li>跳过这一回合。</li></ol></div></div></div><div class="flow-step"><div class="flow-head"><span>5</span>回合结束</div><div class="flow-body"><div class="flow-box"><p>如果场外被填满（放满 16 张），所有当前在场外的牌移入弃牌区，所有人正面朝下抽取一张规则牌放置在自己的面前。</p></div><div class="flow-box is-fail"><p>如果你的面前有超过 5 张规则牌，被淘汰。</p></div></div></div></div>
 
 **游戏结束**：当以下任意一条或多条达成时，游戏结束：
 
 1. 场内或场外已无空位放置单词牌
 2. 有任意一类卡牌抽完
-
-## 美术支持特别鸣谢
-
-泠晔、蚂蚁花呗催款助手

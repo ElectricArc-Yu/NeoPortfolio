@@ -19,7 +19,7 @@ export function buildHeader({ lang, t }: ExportContext): string {
     const about = getLocalizedValue(resumeData.about, lang) ?? '';
     const email = site.contact.email;
     const links = [
-        ...resumeData.header.links.map(l => {
+        ...resumeData.header.links.filter(l => !l.webOnly).map(l => {
             const label = getLocalizedValue(l.labels, lang) ?? '';
             const url = getLocalizedValue(l.urls, lang) ?? '';
             if (!url) return '';

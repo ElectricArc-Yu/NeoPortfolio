@@ -149,7 +149,8 @@ export interface ResumeData {
         email: string;
         phone?: string;
         roles: Localized;
-        links: { labels: Localized; urls: Localized }[];
+        /** `webOnly`: shown on the site's resume page but left out of the downloaded resume. */
+        links: { labels: Localized; urls: Localized; webOnly?: boolean }[];
     };
     about: Localized;
     experience: {

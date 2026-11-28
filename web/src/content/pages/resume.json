@@ -14,6 +14,18 @@
     "links": [
       {
         "labels": {
+          "CN": "ElectricArc",
+          "EN": "ElectricArc",
+          "JA": "ElectricArc"
+        },
+        "urls": {
+          "CN": "https://steamcommunity.com/id/ElectricArc/",
+          "EN": "https://steamcommunity.com/id/ElectricArc/"
+        },
+        "webOnly": true
+      },
+      {
+        "labels": {
           "CN": "ElectricArc-Yu",
           "EN": "ElectricArc-Yu",
           "JA": "ElectricArc-Yu"

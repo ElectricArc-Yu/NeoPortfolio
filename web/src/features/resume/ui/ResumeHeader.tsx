@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ExternalLink, Github, Linkedin, Mail, Phone } from 'lucide-react';
+import { ExternalLink, Gamepad2, Github, Linkedin, Phone } from 'lucide-react';
 import { fadeInUp } from '@/shared/lib/variants';
 import styles from '../Resume.module.css';
 
@@ -8,9 +8,8 @@ interface ResumeHeaderProps {
     title: string;
     subtitle: string;
     about?: string;
-    email: string;
     phone?: string;
-    /** Profile links (GitHub, LinkedIn, ...). */
+    /** Profile links (Steam, GitHub, LinkedIn, ...). The email is reached through the Contact Me button. */
     links?: { label: string; url: string }[];
     /** Rendered next to the subtitle (the export menu). */
     actions?: React.ReactNode;
@@ -20,10 +19,11 @@ interface ResumeHeaderProps {
 function linkIcon(url: string): React.ReactNode {
     if (/github\.com/i.test(url)) return <Github size={16} aria-label="GitHub" />;
     if (/linkedin\.com/i.test(url)) return <Linkedin size={16} aria-label="LinkedIn" />;
+    if (/steamcommunity\.com|steampowered\.com/i.test(url)) return <Gamepad2 size={16} aria-label="Steam" />;
     return <ExternalLink size={16} />;
 }
 
-const ResumeHeader: React.FC<ResumeHeaderProps> = ({ title, subtitle, about, email, phone, links = [], actions }) => (
+const ResumeHeader: React.FC<ResumeHeaderProps> = ({ title, subtitle, about, phone, links = [], actions }) => (
     <motion.header className={styles.header} variants={fadeInUp} initial="hidden" animate="visible">
         <h1 className={styles.name}>{title}</h1>
         <div className={styles.subtitleRow}>
@@ -32,7 +32,6 @@ const ResumeHeader: React.FC<ResumeHeaderProps> = ({ title, subtitle, about, ema
         </div>
         <p className={styles.about}>{about}</p>
         <div className={styles.contactInfo}>
-            <div className={styles.contactItem}><Mail size={16} /><a href={`mailto:${email}`}>{email}</a></div>
             {phone && <div className={styles.contactItem}><Phone size={16} />{phone}</div>}
             {links.map(link => (
                 <div key={link.url} className={styles.contactItem}>

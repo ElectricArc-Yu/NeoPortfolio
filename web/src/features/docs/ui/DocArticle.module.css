@@ -883,6 +883,22 @@
     color: color-mix(in srgb, var(--coral) 80%, var(--ink));
 }
 
+/* A track with its own sub-schedule (Highball's programming track). */
+.prose :global(.flow-box.is-prog) {
+    flex-basis: 100%;
+    border-color: color-mix(in srgb, var(--hue-6) 45%, var(--line));
+    background: color-mix(in srgb, var(--hue-6) 5%, var(--surface));
+}
+
+.prose :global(.flow-box.is-prog) :global(.flow-tag) {
+    color: color-mix(in srgb, var(--hue-6) 85%, var(--ink));
+}
+
+.prose :global(.flow-box.is-prog) ol {
+    list-style: none;
+    padding-left: 0;
+}
+
 @media (max-width: 560px) {
     .prose :global(.flow-step) {
         grid-template-columns: 1fr;
@@ -898,20 +914,6 @@
     .prose :global(.flow-body)::before {
         display: none;
     }
-}
-
-/* Timeline rows only the programming track has. */
-.prose :global(tr.ev-prog) td {
-    background: color-mix(in srgb, var(--hue-6) 8%, transparent);
-}
-
-.prose :global(tr.ev-prog) td:first-child {
-    box-shadow: inset 3px 0 0 var(--hue-6);
-}
-
-.prose :global(tr.ev-prog) td:last-child {
-    color: color-mix(in srgb, var(--hue-6) 80%, var(--ink));
-    font-weight: 600;
 }
 
 .prose :global(.ev-tracks) {
@@ -1011,8 +1013,3 @@
     margin-top: 0.5rem;
 }
 
-.prose :global(.ev-timeline) td:first-child,
-.prose :global(.ev-timeline) td:last-child {
-    white-space: nowrap;
-    font-variant-numeric: tabular-nums;
-}

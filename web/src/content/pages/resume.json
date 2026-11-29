@@ -49,9 +49,9 @@
     ]
   },
   "about": {
-    "CN": "我主攻玩法与系统策划。2019 年起以 Freelancer 身份远程接项目；2023 年在一家我的世界中国版模组公司任主策划，主导 3 款原创付费模组，累计售出 120 万+ 份；2024 年与之前的合作伙伴联合创办 Prelude Games，任创意总监；2026 年完成 4 篇研究论文手稿，并进入提赛德大学攻读游戏设计硕士。主要行事风格为方向未定时，用提案推动方向确认；方向确定后，文档先行，定期同步。",
-    "EN": "I specialise in gameplay and systems design. I have freelanced remotely since 2019. In 2023 I became lead designer at a Minecraft China Edition mod studio, leading three original paid mods to 1.2M+ copies sold. In 2024 I co-founded Prelude Games with former collaborators and became its creative director. In 2026 I completed four research manuscripts and began an MA in Games Design at Teesside University. Before a direction is set, I drive it with proposals; once it is set, I write the docs first and sync regularly.",
-    "JA": "ゲームプレイとシステムデザインを専門としています。2019年からフリーランスとしてリモートで案件を担当。2023年にMinecraft中国版のMOD制作会社でリードデザイナーを務め、オリジナル有料MOD 3作を主導し、累計120万本以上を販売。2024年に以前の協業者とPrelude Gamesを共同設立し、クリエイティブディレクターに就任。2026年に研究論文の原稿4本を完成させ、ティーズサイド大学大学院（ゲームデザイン）に進学。方向性が定まる前は企画提案で方向を固め、定まった後はドキュメントを先に整え、定期的に同期を取ります。"
+    "CN": "我主攻玩法与系统策划。2019 年起以 Freelancer 身份远程接项目；2023 年在一家我的世界中国版模组公司任主策划，主导 3 款原创付费模组，累计售出 120 万+ 份；2024 年与之前的合作伙伴联合创办 Prelude Games，任创意总监；2026 年完成 4 篇研究论文手稿，并进入提赛德大学攻读游戏设计硕士。",
+    "EN": "I specialise in gameplay and systems design. I have freelanced remotely since 2019. In 2023 I became lead designer at a Minecraft China Edition mod studio, leading three original paid mods to 1.2M+ copies sold. In 2024 I co-founded Prelude Games with former collaborators and became its creative director. In 2026 I completed four research manuscripts and began an MA in Games Design at Teesside University.",
+    "JA": "ゲームプレイとシステムデザインを専門としています。2019年からフリーランスとしてリモートで案件を担当。2023年にMinecraft中国版のMOD制作会社でリードデザイナーを務め、オリジナル有料MOD 3作を主導し、累計120万本以上を販売。2024年に以前の協業者とPrelude Gamesを共同設立し、クリエイティブディレクターに就任。2026年に研究論文の原稿4本を完成させ、ティーズサイド大学大学院（ゲームデザイン）に進学。"
   },
   "experience": [
     {
@@ -109,24 +109,24 @@
       "details": {
         "CN": [
           "全流程负责：任主策划，对 3 款付费模组从早期设想到发售全程负责，主要节点包括方向确定、主体设计、参考调研、核心系统和内容、旁支系统、核心验证、试玩修改；与运营对接、策划资源的索取、做中途的方向确认",
-          "结果：《闪电英雄》100 万+ 份；《辐射生存》《恐怖岛》各 10 万+ 份",
-          "《辐射生存》：设计“建造基地 → 外出探索 → 带回资源 → 自动化”的循环；用怪物攻城给玩家回基地的理由，也给机甲和炮台一个用武之地。首发月进入平台排行榜前列",
-          "《闪电英雄》：从新人程序的练手原型里看出“轻量、不和大型模组冲突”的需求，推动单独上线；范围收在 5 个道具和 5 项能力，3 人 5 天完成",
-          "《恐怖岛》：按玩家期望和资源需求梯度安排岛屿顺序，再给每个阶段套上岛屿主题；7 人 2 个月交付"
+          "结果：总销量超过100万份，发售版本评分超过4.5",
+          "《辐射生存》：野外探索、基地建设模拟经营与自动化建设",
+          "《闪电英雄》：轻量变身RPG",
+          "《恐怖岛》：线性RPG恐怖主题战斗生存探索"
         ],
         "EN": [
           "End-to-end Ownership: As lead designer, owned three paid mods from early concept to release: direction and main design, reference research, core systems and content, side systems, core validation, playtesting and revision; worked with live ops, secured design resources and ran mid-course direction checks.",
-          "Results: Lightning Hero 1M+ copies; Nuclear Survival and Horror Isle 100K+ each.",
-          "Nuclear Survival: Designed the build → explore → haul back → automate loop; base sieges give players a reason to return home and give mechs and turrets a job. Top platform rankings in launch month.",
-          "Lightning Hero: Spotted demand for a lightweight mod that won't clash with heavy modpacks in a new programmer's practice prototype, and pushed it to release scoped to 5 items and 5 abilities; shipped in 5 days with 3 people.",
-          "Horror Isle: Ordered islands by player expectation and resource-demand gradient, then gave each stage an island theme; shipped in 2 months with 7 people."
+          "Results: 1M+ copies sold in total; release versions rated above 4.5.",
+          "Nuclear Survival: Wilderness exploration, base-building management sim and automation.",
+          "Lightning Hero: A lightweight transformation RPG.",
+          "Horror Isle: A linear horror RPG of combat, survival and exploration."
         ],
         "JA": [
           "全工程の統括：リードデザイナーとして有料MOD 3作を初期構想から配信まで担当。方向性の決定、主要設計、リファレンス調査、コアシステムとコンテンツ、サブシステム、コア検証、テストプレイと修正を主導し、運営との連携、企画リソースの確保、途中での方向性確認を実施",
-          "成果：『ライトニング・ヒーロー』100万本以上、『Nuclear Survival』『恐怖の島』各10万本以上",
-          "『Nuclear Survival』：「拠点建設 → 探索 → 資源の持ち帰り → 自動化」のループを設計。襲撃イベントで拠点へ戻る理由を作り、メカと砲台に活躍の場を与えた。配信初月にプラットフォームのランキング上位入り",
-          "『ライトニング・ヒーロー』：新人プログラマーの練習用プロトタイプから「軽量で大型MODと競合しない」需要を見出し、単独リリースを推進。アイテム5種・能力5種に範囲を絞り、3人5日で完成",
-          "『恐怖の島』：プレイヤーの期待と資源需要の勾配に沿って島の順番を設計し、各段階に島のテーマを当てはめた。7人2か月で納品"
+          "成果：累計100万本以上を販売、配信版の評価は4.5以上",
+          "『Nuclear Survival』：フィールド探索、拠点建設の経営シミュレーションと自動化",
+          "『ライトニング・ヒーロー』：軽量な変身RPG",
+          "『恐怖の島』：ホラーテーマのリニアRPG（戦闘・サバイバル・探索）"
         ]
       }
     },
@@ -149,20 +149,20 @@
       },
       "details": {
         "CN": [
-          "业务范围：远程为小型团队和公司承接创意、UI/UX、C# 和前端开发，主要客户为成都飞鹰跃动科技有限责任公司",
-          "做过的系统：管理系统、CRM、文物保管库系统、古地图在线读写工具、政务内网信息系统",
+          "业务范围：远程为小型团队和公司承接创意、UI/UX、C# 和前端开发，主要客户为成都飞鹰跃动科技有限责任公司与上海尤古多拉希尔科技有限公司",
+          "实现项目：管理系统、CRM、文物保管库系统、古地图在线读写编辑工具、政务内网信息系统",
           "项目管理：担任过汉化、移植项目的 PM，也参与过若干小型游戏项目的前期设计",
           "流程适应：适应过从快速迭代到重评审、审计的不同流程"
         ],
         "EN": [
-          "Scope: Remote freelance creative, UI/UX, C# and front-end work for small studios and companies, mainly Chengdu Eagle Jump Technology Co., Ltd.",
-          "Systems Built: Management systems, a CRM, a cultural-relic storage system, an online tool for reading and annotating historical maps, and a government intranet system.",
+          "Scope: Remote freelance creative, UI/UX, C# and front-end work for small studios and companies, mainly Chengdu Eagle Jump Technology Co., Ltd. and Shanghai Yggdrasill Technology Co., Ltd.",
+          "Projects Delivered: Management systems, a CRM, a cultural-relic storage system, an online tool for reading, annotating and editing historical maps, and a government intranet system.",
           "Project Management: Involved localisation and porting projects, and contributed early design to several small game projects.",
           "Process: Worked under processes ranging from rapid iteration to heavy review and audit."
         ],
         "JA": [
-          "業務範囲：小規模チームや企業向けに、企画、UI/UX、C#、フロントエンド開発をリモートで担当。主なクライアントは成都イーグルジャンプテクノロジー有限責任公司",
-          "担当システム：管理システム、CRM、文化財保管庫システム、古地図のオンライン閲覧・編集ツール、行政内部ネットワーク情報システム",
+          "業務範囲：小規模チームや企業向けに、企画、UI/UX、C#、フロントエンド開発をリモートで担当。主なクライアントは成都イーグルジャンプテクノロジー有限責任公司と上海ユグドラシルテクノロジー有限公司",
+          "実装プロジェクト：管理システム、CRM、文化財保管庫システム、古地図のオンライン閲覧・編集ツール、行政内部ネットワーク情報システム",
           "プロジェクト管理：ローカライズ・移植プロジェクトのPMを務め、複数の小規模ゲームプロジェクトの初期設計にも参加",
           "プロセス対応：高速な反復開発から厳格なレビュー・監査まで、異なる開発プロセスに対応"
         ]
@@ -313,9 +313,6 @@
         },
         {
           "name": "Python"
-        },
-        {
-          "name": "TypeScript / React"
         }
       ]
     }

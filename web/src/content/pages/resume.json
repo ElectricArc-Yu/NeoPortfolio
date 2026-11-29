@@ -73,18 +73,18 @@
       },
       "details": {
         "CN": [
-          "核心设计：负责原创 IP 的核心策划案，覆盖单机 ARPG 预研和先导视觉小说两条产品线；与主程对接实现方案",
-          "设计管理：制定各类策划案模板，评审团队全部策划案，带新人到能独立负责模块",
+          "核心设计：负责原创 IP 的核心策划，覆盖单机 ARPG 预研和先导视觉小说两条产品线",
+          "设计管理：制定各类策划案模板，Mentor新人并验收产出",
           "公司运营：负责对外提案、工作室商业规划和团队稳定性；早期负责招聘和部分 PM 工作；每天与另外两位联合创始人和组员同步进度"
         ],
         "EN": [
-          "Core Design: Owned the core design docs for an original IP across two product lines, a single-player ARPG in pre-production and a precursor visual novel; worked with the lead programmer on implementation.",
-          "Design Management: Set design-doc templates, reviewed every design doc on the team, and mentored juniors until they could own modules.",
+          "Core Design: Owned core design for an original IP across two product lines, a single-player ARPG in pre-production and a precursor visual novel.",
+          "Design Management: Set design-doc templates, mentored junior designers and signed off their work.",
           "Studio Operations: Led external pitches, business planning and team stability; handled early hiring and some PM work; synced daily with the other two co-founders and the team."
         ],
         "JA": [
-          "コア設計：オリジナルIPのコア企画書を担当。単体ARPGのプリプロダクションと先行ビジュアルノベルの2ラインをカバーし、リードプログラマーと実装方針を調整",
-          "設計マネジメント：各種企画書テンプレートを策定し、チームの全企画書をレビュー。新人がモジュールを単独で担当できるまで育成",
+          "コア設計：オリジナルIPのコア企画を担当。単体ARPGのプリプロダクションと先行ビジュアルノベルの2ラインをカバー",
+          "設計マネジメント：各種企画書テンプレートを策定し、新人のメンターとして成果物の検収を担当",
           "スタジオ運営：社外への提案、事業計画、チームの安定化を担当。初期は採用と一部PM業務も担い、他の共同創業者2名およびメンバーと毎日進捗を同期"
         ]
       }

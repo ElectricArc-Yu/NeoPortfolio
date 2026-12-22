@@ -1,0 +1,73 @@
+{
+  "id": "ppd-quick-editor",
+  "titles": {
+    "CN": "PPD Quick Editor",
+    "EN": "PPD Quick Editor",
+    "JA": "PPD Quick Editor"
+  },
+  "type": "Personal",
+  "collection": "tools",
+  "showPriority": 19,
+  "engine": "Other",
+  "gameType": "Tool",
+  "role": [
+    "Owner"
+  ],
+  "techStack": [
+    "Tool"
+  ],
+  "thumbnail": "/assets/projects/ppd-quick-editor/cover.webp",
+  "shortDescriptions": {
+    "CN": "一个纯浏览器端的项目计划文档（Project Planning Document, PPD）快速编辑器。",
+    "EN": "A browser-only quick editor for Project Planning Documents (PPD).",
+    "JA": "ブラウザだけで動くプロジェクト計画書（Project Planning Document, PPD）のクイックエディター。"
+  },
+  "platforms": {
+    "CN": "浏览器",
+    "EN": "Web browser",
+    "JA": "ブラウザ"
+  },
+  "teamSizes": {
+    "CN": "个人项目",
+    "EN": "Solo project",
+    "JA": "ソロプロジェクト"
+  },
+  "startDate": "2026.12",
+  "endDate": "2026.12",
+  "images": [
+    "/assets/projects/ppd-quick-editor/cover.webp"
+  ],
+  "links": [
+    {
+      "labels": {
+        "CN": "在线使用",
+        "EN": "Open editor",
+        "JA": "エディターを開く"
+      },
+      "urls": {
+        "CN": "https://ppd.prelude.games/",
+        "EN": "https://ppd.prelude.games/",
+        "JA": "https://ppd.prelude.games/"
+      },
+      "type": "demo"
+    },
+    {
+      "labels": {
+        "CN": "GitHub",
+        "EN": "GitHub",
+        "JA": "GitHub"
+      },
+      "urls": {
+        "CN": "https://github.com/ElectricArc-Yu/ProjectPlanningDocumentFastEditor",
+        "EN": "https://github.com/ElectricArc-Yu/ProjectPlanningDocumentFastEditor",
+        "JA": "https://github.com/ElectricArc-Yu/ProjectPlanningDocumentFastEditor"
+      },
+      "type": "repo"
+    }
+  ],
+  "durations": {
+    "CN": "2026.12",
+    "EN": "2026.12",
+    "JA": "2026.12"
+  }
+}

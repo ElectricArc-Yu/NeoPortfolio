@@ -41,3 +41,15 @@ export const DEFAULT_LANGUAGE: Language = 'EN';
 export const FALLBACK_LANGUAGES: readonly Language[] = ['EN', 'CN'];
 
 export const findLanguage = (code: string) => LANGUAGES.find(l => l.code === code);
+
+/**
+ * Languages whose content is still being prepared. They stay listed in the switcher, but choosing one
+ * shows a notice in that language instead of switching, and a stored or browser preference for one
+ * falls back to the default. Empty this list to turn them back on.
+ */
+export const PREPARING_LANGUAGES: Record<Language, { message: string; ok: string }> = {
+    CN: { message: '目前相关页面正在准备中。', ok: '知道了' },
+    JA: { message: '現在、関連ページは準備中です。', ok: '閉じる' },
+};
+
+export const isPreparing = (code: string) => Object.hasOwn(PREPARING_LANGUAGES, code);

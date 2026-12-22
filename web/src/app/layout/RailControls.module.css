@@ -75,3 +75,45 @@
     color: var(--sky-deep);
     font-weight: 700;
 }
+
+/* Notice shown when a language that is still being prepared is chosen. */
+.noticeOverlay :global(button[aria-label="Close modal overlay"]) {
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.notice {
+    max-width: 22rem;
+    height: auto;
+}
+
+.noticeBody {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1.25rem;
+    padding: 1.5rem;
+}
+
+.noticeBody p {
+    align-self: stretch;
+    margin: 0;
+    color: var(--ink);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.noticeButton {
+    min-height: 40px;
+    padding: 0.45rem 1.1rem;
+    border: 0;
+    border-radius: var(--border-radius-sm);
+    background: var(--ink);
+    color: var(--surface);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.noticeButton:hover {
+    background: var(--sky-deep);
+}

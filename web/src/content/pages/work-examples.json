@@ -5,7 +5,7 @@
     "JA": ""
   },
   "items": [
-    { "id": "ldd-editor", "titles": { "CN": "关卡文档编辑器（在线模板）", "EN": "Level design document editor (live template)", "JA": "レベル設計書エディター（オンラインテンプレート）" }, "link": "https://electricarc-yu.github.io/MissionDesignDocumentFastEditor/" },
+    { "id": "ldd-editor", "titles": { "CN": "关卡文档编辑器（在线模板）", "EN": "Level design document editor (live template)", "JA": "レベル設計書エディター（オンラインテンプレート）" }, "link": "https://mdd.prelude.games/" },
     { "id": "ldd-rescue-part", "titles": { "CN": "任务设计文档（Mission Design Document）", "EN": "Mission Design Document", "JA": "ミッション設計書（Mission Design Document）" }, "doc": "ldd-rescue-part" },
     { "id": "iteration-design", "titles": { "CN": "修改型设计", "EN": "Iteration design", "JA": "改修型の設計" }, "doc": "update-design-document-example" },
     { "id": "design-proposal", "titles": { "CN": "设计提案", "EN": "Design proposal", "JA": "設計提案" } },

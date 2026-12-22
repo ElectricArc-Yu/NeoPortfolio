@@ -7,7 +7,10 @@ const LABELS: Record<string, string> = { EN: 'English', CN: '简体中文', JA: 
 const HTML_LANG: Record<string, string> = { EN: 'en', CN: 'zh-CN', JA: 'ja' };
 const PREFIXES: Record<string, string[]> = { EN: ['en'], CN: ['zh'], JA: ['ja'] };
 
-export function languagesModule(messages: Record<string, Record<string, string>>) {
+export function languagesModule(
+    messages: Record<string, Record<string, string>>,
+    preparing: Record<string, { message: string; ok: string }> = {},
+) {
     const LANGUAGES = Object.entries(messages).map(([code, msgs]) => ({
         code,
         label: LABELS[code] ?? code,
@@ -20,5 +23,7 @@ export function languagesModule(messages: Record<string, Record<string, string>>
         DEFAULT_LANGUAGE: 'EN',
         FALLBACK_LANGUAGES: ['EN', 'CN'],
         findLanguage: (code: string) => LANGUAGES.find(l => l.code === code),
+        PREPARING_LANGUAGES: preparing,
+        isPreparing: (code: string) => Object.hasOwn(preparing, code),
     };
 }

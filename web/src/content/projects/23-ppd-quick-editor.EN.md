@@ -1,0 +1,1 @@
+A browser-only quick editor for Project Planning Documents (PPD). The template covers scope, schedule, budget, quality, risk, communication, procurement and approvals, and exports to Word, PPT and PDF.

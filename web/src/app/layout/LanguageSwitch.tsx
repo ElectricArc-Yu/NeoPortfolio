@@ -2,13 +2,16 @@ import React, { useCallback, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Check, Globe } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { PREPARING_LANGUAGES, findLanguage } from '@/i18n/languages';
 import { useClickOutside } from '@/shared/hooks/useClickOutside';
+import BaseModal from '@/shared/ui/BaseModal';
 import styles from './RailControls.module.css';
 
 /** Language button at the bottom of the rail; its list opens upward as a drawer. */
 const LanguageSwitch: React.FC = () => {
     const { language, setLanguage, supportedLanguages } = useLanguage();
     const [isOpen, setIsOpen] = useState(false);
+    const [notice, setNotice] = useState<string | null>(null);
     const ref = useRef<HTMLDivElement>(null);
 
     const close = useCallback(() => setIsOpen(false), []);
@@ -38,7 +41,8 @@ const LanguageSwitch: React.FC = () => {
                                     aria-selected={language === lang.code}
                                     className={`${styles.drawerItem} ${language === lang.code ? styles.drawerItemActive : ''}`}
                                     onClick={() => {
-                                        setLanguage(lang.code);
+                                        if (lang.code in PREPARING_LANGUAGES) setNotice(lang.code);
+                                        else setLanguage(lang.code);
                                         setIsOpen(false);
                                     }}
                                 >
@@ -60,6 +64,22 @@ const LanguageSwitch: React.FC = () => {
                 <Globe size={16} />
                 <span>{current?.label ?? language}</span>
             </button>
+            {notice && (
+                <BaseModal
+                    noHeader
+                    onClose={() => setNotice(null)}
+                    className={styles.notice}
+                    overlayClassName={styles.noticeOverlay}
+                    lockBodyScroll={false}
+                >
+                    <div lang={findLanguage(notice)?.htmlLang} className={styles.noticeBody}>
+                        <p>{PREPARING_LANGUAGES[notice].message}</p>
+                        <button type="button" className={styles.noticeButton} onClick={() => setNotice(null)} autoFocus>
+                            {PREPARING_LANGUAGES[notice].ok}
+                        </button>
+                    </div>
+                </BaseModal>
+            )}
         </div>
     );
 };

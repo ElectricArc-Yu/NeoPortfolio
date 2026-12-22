@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react';
-import { DEFAULT_LANGUAGE, LANGUAGES, findLanguage, type Language } from './languages';
+import { DEFAULT_LANGUAGE, LANGUAGES, findLanguage, isPreparing, type Language } from './languages';
 
 export type { Language } from './languages';
 
@@ -22,10 +22,10 @@ const readStored = (): string | null => {
 /** Stored preference → browser language → default. */
 export const detectInitialLanguage = (): Language => {
     const stored = readStored();
-    if (stored && findLanguage(stored)) return stored;
+    if (stored && findLanguage(stored) && !isPreparing(stored)) return stored;
 
     const browserLang = navigator.language.toLowerCase();
-    const match = LANGUAGES.find(l => l.browserPrefixes.some(p => browserLang.startsWith(p)));
+    const match = LANGUAGES.find(l => !isPreparing(l.code) && l.browserPrefixes.some(p => browserLang.startsWith(p)));
     return match ? match.code : DEFAULT_LANGUAGE;
 };
 

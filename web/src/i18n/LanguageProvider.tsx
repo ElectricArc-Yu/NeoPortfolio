@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
-import { LANGUAGES, findLanguage, type Language } from './languages';
+import { LANGUAGES, findLanguage, isPreparing, type Language } from './languages';
 import { LanguageContext, STORAGE_KEY, detectInitialLanguage, type LanguageContextType } from './LanguageContext';
 
 const supportedLanguages = LANGUAGES.map(({ code, label }) => ({ code, label }));
@@ -8,7 +8,7 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
     const [language, setLanguageState] = useState<Language>(detectInitialLanguage);
 
     const setLanguage = useCallback((lang: Language) => {
-        if (!findLanguage(lang)) return;
+        if (!findLanguage(lang) || isPreparing(lang)) return;
         setLanguageState(lang);
         try { localStorage.setItem(STORAGE_KEY, lang); } catch { /* storage unavailable */ }
     }, []);
